@@ -638,7 +638,7 @@ function HomePage({
             className="inline-flex items-center gap-2 bg-[rgba(249,69,45,0.12)] border border-[rgba(249,69,45,0.25)] rounded-full px-4 py-1.5 text-[0.8rem] font-medium text-accent tracking-[0.06em] uppercase mb-7"
           >
             <span className="w-1.5 h-1.5 bg-accent rounded-full animate-pulse"></span>
-            Launching Brands Beyond Boundaries
+            Shine Across the Digital Galaxy
           </motion.div>
           
           <motion.h1 
@@ -657,7 +657,7 @@ function HomePage({
             transition={{ duration: 0.8, delay: 0.35 }}
             className="text-[clamp(0.95rem,1.8vw,1.15rem)] text-muted leading-[1.75] max-w-[540px] mb-10"
           >
-            DigiStellar is a full-spectrum digital marketing agency that transforms bold ideas into measurable growth — through strategy, design, and data-driven execution.
+            Digistellar Digital Marketing is a full-spectrum digital marketing agency that transforms bold ideas into measurable growth — through strategy, design, and data-driven execution.
           </motion.p>
           
           <motion.div 
@@ -1221,7 +1221,7 @@ function HomePage({
         </div>
         
         <div className="flex flex-wrap justify-between items-center gap-4 pt-6 text-[0.8rem] text-muted">
-          <span>© 2026 DigiStellar Agency. All rights reserved.</span>
+          <span>© 2026 Digistellar Digital Marketing. All rights reserved.</span>
           <span>Crafted with ✦ in Hyderabad, Telangana</span>
         </div>
       </footer>
