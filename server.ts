@@ -2,6 +2,7 @@ import express from "express";
 import { createServer as createViteServer } from "vite";
 import path from "path";
 import nodemailer from "nodemailer";
+import { Resend } from "resend";
 import dotenv from "dotenv";
 
 dotenv.config();
@@ -22,7 +23,33 @@ async function startServer() {
     }
 
     try {
-      // Create a transporter
+      // Check for Resend API Key first
+      if (process.env.RESEND_API_KEY) {
+        const resend = new Resend(process.env.RESEND_API_KEY);
+        const { data, error } = await resend.emails.send({
+          from: 'DigiStellar <onboarding@resend.dev>', // Resend default for unverified domains
+          to: 'digistellar.in@gmail.com',
+          subject: `New Contact Form Submission from ${name}`,
+          html: `
+            <h3>New Contact Form Submission</h3>
+            <p><strong>Name:</strong> ${name}</p>
+            <p><strong>Email:</strong> ${email}</p>
+            <p><strong>Mobile:</strong> ${mobile || 'Not provided'}</p>
+            <p><strong>Service:</strong> ${service || 'Not specified'}</p>
+            <p><strong>Message:</strong> ${message}</p>
+          `,
+        });
+
+        if (error) {
+          console.error("Resend Error:", error);
+          return res.status(500).json({ error: "Failed to send email via Resend" });
+        }
+
+        console.log("Email sent successfully via Resend:", data);
+        return res.json({ success: true, message: "Email sent successfully via Resend" });
+      }
+
+      // Fallback to Nodemailer/SMTP
       const transporter = nodemailer.createTransport({
         host: process.env.SMTP_HOST || "smtp.gmail.com",
         port: parseInt(process.env.SMTP_PORT || "587"),
