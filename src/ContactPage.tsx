@@ -6,7 +6,6 @@ import {
   MapPin, 
   ArrowLeft, 
   Send, 
-  CheckCircle2, 
   Instagram, 
   Linkedin, 
   Facebook, 
@@ -18,15 +17,11 @@ import { Link } from 'react-router-dom';
 export default function ContactPage({ 
   handleMouseEnter, 
   handleMouseLeave,
-  handleSubmit,
-  formStatus,
   selectedService,
   setSelectedService
 }: { 
   handleMouseEnter: () => void, 
   handleMouseLeave: () => void,
-  handleSubmit: (e: React.FormEvent<HTMLFormElement>) => Promise<void>,
-  formStatus: 'idle' | 'sending' | 'sent',
   selectedService: string,
   setSelectedService: (val: string) => void
 }) {
@@ -111,7 +106,8 @@ export default function ContactPage({
             className="bg-bg-secondary p-10 md:p-14 rounded-[3rem] border border-border-soft relative"
           >
             <form
-              onSubmit={handleSubmit}
+              action="https://formspree.io/f/xlgpkden"
+              method="POST"
               className="space-y-6"
             >
               <div className="space-y-2">
@@ -186,24 +182,12 @@ export default function ContactPage({
               </div>
               <button 
                 type="submit"
-                disabled={formStatus !== 'idle'}
-                className="w-full bg-accent text-white-soft py-5 rounded-2xl font-bold text-lg hover:bg-[#e33420] transition-all flex items-center justify-center gap-3 group disabled:opacity-70 cursor-pointer"
+                className="w-full bg-accent text-white-soft py-5 rounded-2xl font-bold text-lg hover:bg-[#e33420] transition-all flex items-center justify-center gap-3 group cursor-pointer"
                 onMouseEnter={handleMouseEnter}
                 onMouseLeave={handleMouseLeave}
               >
-                {formStatus === 'sending' ? (
-                  <div className="w-6 h-6 border-2 border-white-soft/30 border-t-white-soft rounded-full animate-spin"></div>
-                ) : formStatus === 'sent' ? (
-                  <>
-                    <CheckCircle2 size={20} />
-                    Message Sent!
-                  </>
-                ) : (
-                  <>
-                    Send Message
-                    <Send size={20} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-                  </>
-                )}
+                Send Message
+                <Send size={20} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
               </button>
             </form>
           </motion.div>

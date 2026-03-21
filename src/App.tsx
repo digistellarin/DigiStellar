@@ -22,7 +22,6 @@ import {
   Phone,
   Menu,
   X,
-  CheckCircle2,
   Lightbulb,
   Target,
   Rocket,
@@ -42,53 +41,11 @@ export default function App() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   
   // Contact Modal State
-  const [formStatus, setFormStatus] = useState<'idle' | 'sending' | 'sent'>('idle');
-  const [showThankYouPopup, setShowThankYouPopup] = useState(false);
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
   const [selectedService, setSelectedService] = useState('');
 
   const ringX = useSpring(0, { stiffness: 150, damping: 20 });
   const ringY = useSpring(0, { stiffness: 150, damping: 20 });
-
-  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    setFormStatus('sending');
-    
-    const formData = new FormData(e.currentTarget);
-    const data = {
-      name: formData.get('name'),
-      email: formData.get('email'),
-      mobile: formData.get('mobile'),
-      service: formData.get('service'),
-      message: formData.get('message'),
-    };
-
-    console.log('Submitting form with data:', data);
-
-    try {
-      const response = await fetch('/api/contact', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(data),
-      });
-
-      if (response.ok) {
-        setFormStatus('sent');
-        setShowThankYouPopup(true);
-        setIsContactModalOpen(false);
-        setTimeout(() => setFormStatus('idle'), 5000);
-      } else {
-        const errorData = await response.json().catch(() => ({}));
-        throw new Error(errorData.error || 'Failed to send message');
-      }
-    } catch (error) {
-      console.error('Error submitting form:', error);
-      setFormStatus('idle');
-      alert(error instanceof Error ? error.message : 'Failed to send message. Please try again later.');
-    }
-  };
 
   const openContactModal = (serviceTitle?: string) => {
     if (serviceTitle) {
@@ -274,8 +231,6 @@ export default function App() {
             handleMouseEnter={handleMouseEnter} 
             handleMouseLeave={handleMouseLeave} 
             openContactModal={openContactModal}
-            formStatus={formStatus}
-            handleSubmit={handleSubmit}
             selectedService={selectedService}
             setSelectedService={setSelectedService}
           />
@@ -305,8 +260,6 @@ export default function App() {
           <ContactPage 
             handleMouseEnter={handleMouseEnter} 
             handleMouseLeave={handleMouseLeave} 
-            handleSubmit={handleSubmit}
-            formStatus={formStatus}
             selectedService={selectedService}
             setSelectedService={setSelectedService}
           />
@@ -402,7 +355,7 @@ export default function App() {
                 
                 <div className="md:col-span-3 p-8">
                   <h4 className="font-display text-xl font-bold mb-6 text-white-soft">Get Started</h4>
-                  <form onSubmit={handleSubmit} className="space-y-4">
+                  <form action="https://formspree.io/f/xlgpkden" method="POST" className="space-y-4">
                     <div className="space-y-1.5">
                       <label className="text-[0.75rem] text-muted uppercase tracking-wider font-semibold">Full Name</label>
                       <input name="name" type="text" placeholder="Arjun Sharma" className="w-full bg-bg-tertiary border border-border-soft rounded-xl px-4 py-3 text-white-soft text-[0.85rem] outline-none focus:border-accent transition-colors" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave} required />
@@ -440,59 +393,15 @@ export default function App() {
                     
                     <button 
                       type="submit" 
-                      disabled={formStatus !== 'idle'}
                       className="w-full py-3 bg-accent text-white-soft rounded-full text-[0.9rem] font-bold hover:shadow-[0_0_20px_rgba(249,69,45,0.3)] transition-all flex items-center justify-center gap-2"
                       onMouseEnter={handleMouseEnter}
                       onMouseLeave={handleMouseLeave}
                     >
-                      {formStatus === 'idle' && <>Send Message <ArrowRight size={16} /></>}
-                      {formStatus === 'sending' && <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>}
-                      {formStatus === 'sent' && <><CheckCircle2 size={16} /> Thank You!</>}
+                      Send Message <ArrowRight size={16} />
                     </button>
                   </form>
                 </div>
               </div>
-            </motion.div>
-          </div>
-        )}
-      </AnimatePresence>
-
-      {/* Thank You Popup */}
-      <AnimatePresence>
-        {showThankYouPopup && (
-          <div className="fixed inset-0 z-[200] flex items-center justify-center px-6">
-            <motion.div 
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              onClick={() => setShowThankYouPopup(false)}
-              className="absolute inset-0 bg-bg/80 backdrop-blur-sm"
-            />
-            <motion.div 
-              initial={{ opacity: 0, scale: 0.9, y: 20 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.9, y: 20 }}
-              className="relative bg-bg-secondary border border-border-soft p-10 rounded-[2rem] max-w-md w-full text-center shadow-2xl"
-            >
-              <button 
-                onClick={() => setShowThankYouPopup(false)}
-                className="absolute top-6 right-6 text-muted hover:text-white-soft transition-colors"
-              >
-                <X size={24} />
-              </button>
-              <div className="w-20 h-20 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-6">
-                <CheckCircle2 className="text-accent" size={40} />
-              </div>
-              <h3 className="font-display text-2xl font-bold text-white-soft mb-3">Message Received!</h3>
-              <p className="text-muted leading-relaxed">
-                Thank you for reaching out to DigiStellar. Our agent will get back to you shortly.
-              </p>
-              <button 
-                onClick={() => setShowThankYouPopup(false)}
-                className="mt-8 bg-accent text-white-soft px-8 py-3 rounded-full font-medium hover:bg-[#e33420] transition-colors w-full"
-              >
-                Close
-              </button>
             </motion.div>
           </div>
         )}
@@ -610,16 +519,12 @@ function HomePage({
   handleMouseEnter, 
   handleMouseLeave, 
   openContactModal,
-  formStatus,
-  handleSubmit,
   selectedService,
   setSelectedService
 }: { 
   handleMouseEnter: () => void, 
   handleMouseLeave: () => void,
   openContactModal: (serviceTitle?: string) => void,
-  formStatus: 'idle' | 'sending' | 'sent',
-  handleSubmit: (e: React.FormEvent<HTMLFormElement>) => Promise<void>,
   selectedService: string,
   setSelectedService: (val: string) => void
 }) {
@@ -1109,7 +1014,7 @@ function HomePage({
             </div>
           </div>
           
-          <form onSubmit={handleSubmit} className="p-10 lg:p-16">
+          <form action="https://formspree.io/f/xlgpkden" method="POST" className="p-10 lg:p-16">
             <div className="space-y-5.5">
               <div className="space-y-2">
                 <label className="text-[0.82rem] text-muted tracking-wide">Full Name</label>
@@ -1147,16 +1052,11 @@ function HomePage({
               
               <button 
                 type="submit" 
-                disabled={formStatus !== 'idle'}
-                className={`w-full py-[0.85rem] rounded-full text-[0.95rem] font-medium transition-all flex items-center justify-center gap-2 ${
-                  formStatus === 'sent' ? 'bg-green-600 text-white' : 'bg-accent text-white-soft hover:shadow-[0_0_32px_rgba(249,69,45,0.35)]'
-                }`}
+                className="w-full py-[0.85rem] rounded-full text-[0.95rem] font-medium transition-all flex items-center justify-center gap-2 bg-accent text-white-soft hover:shadow-[0_0_32px_rgba(249,69,45,0.35)]"
                 onMouseEnter={handleMouseEnter} 
                 onMouseLeave={handleMouseLeave}
               >
-                {formStatus === 'idle' && <>Send Message <ArrowRight size={18} /></>}
-                {formStatus === 'sending' && <div className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>}
-                {formStatus === 'sent' && <><CheckCircle2 size={18} /> Thank You!</>}
+                Send Message <ArrowRight size={18} />
               </button>
             </div>
           </form>
