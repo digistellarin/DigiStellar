@@ -14,6 +14,7 @@ async function startServer() {
 
   // API routes
   app.post("/api/contact", async (req, res) => {
+    console.log("Received contact form submission:", req.body);
     const { name, email, mobile, service, message } = req.body;
 
     if (!name || !email || !message) {
@@ -30,6 +31,14 @@ async function startServer() {
           user: process.env.SMTP_USER,
           pass: process.env.SMTP_PASS,
         },
+      });
+
+      console.log("Attempting to send email with config:", {
+        host: process.env.SMTP_HOST || "smtp.gmail.com",
+        port: parseInt(process.env.SMTP_PORT || "587"),
+        secure: process.env.SMTP_SECURE === "true",
+        user: process.env.SMTP_USER ? "SET" : "NOT SET",
+        pass: process.env.SMTP_PASS ? "SET" : "NOT SET",
       });
 
       const mailOptions = {

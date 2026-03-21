@@ -63,6 +63,8 @@ export default function App() {
       message: formData.get('message'),
     };
 
+    console.log('Submitting form with data:', data);
+
     try {
       const response = await fetch('/api/contact', {
         method: 'POST',
@@ -78,12 +80,13 @@ export default function App() {
         setIsContactModalOpen(false);
         setTimeout(() => setFormStatus('idle'), 5000);
       } else {
-        throw new Error('Failed to send message');
+        const errorData = await response.json().catch(() => ({}));
+        throw new Error(errorData.error || 'Failed to send message');
       }
     } catch (error) {
       console.error('Error submitting form:', error);
       setFormStatus('idle');
-      alert('Failed to send message. Please try again later.');
+      alert(error instanceof Error ? error.message : 'Failed to send message. Please try again later.');
     }
   };
 
