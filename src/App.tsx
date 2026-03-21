@@ -919,9 +919,9 @@ function HomePage({
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
-            { name: 'Sarah Jenkins', role: 'CEO, NovaTech', text: 'DigiStellar transformed our online presence. Our organic traffic skyrocketed by 400% in just six months. They are true partners in our growth.' },
-            { name: 'David Chen', role: 'Marketing Director, Zephyr', text: 'The social media strategy they deployed was a game-changer. We went from a small niche brand to a household name in our industry.' },
-            { name: 'Elena Rodriguez', role: 'Founder, GreenRoot', text: 'Their attention to detail in brand design and email marketing is unmatched. Our ROI has never been higher. Highly recommend!' }
+            { name: 'Rajesh Sharma', role: 'Director, Reymedic', text: 'DigiStellar\'s expertise in pharma marketing helped Reymedic reach a wider audience. Their digital strategies are precise and highly effective for our industry.' },
+            { name: 'Priya Iyer', role: 'Marketing Head, Reyanova', text: 'The brand transformation for Reyanova was exceptional. Their team understands the nuances of the pharmaceutical sector and delivers stellar results.' },
+            { name: 'Amit Patel', role: 'Founder, Webscynix', text: 'Partnering with DigiStellar for our digital marketing solutions was the best decision. Their innovative approach and technical skill have significantly boosted our client engagement.' }
           ].map((item, i) => (
             <motion.div 
               key={i}
