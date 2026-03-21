@@ -114,19 +114,19 @@ export default function ContactPage({
               onSubmit={handleSubmit}
               className="space-y-6"
             >
+              <div className="space-y-2">
+                <label className="text-[0.8rem] font-bold uppercase tracking-wider text-muted ml-1">Full Name</label>
+                <input 
+                  required
+                  name="name"
+                  type="text" 
+                  placeholder="John Doe"
+                  className="w-full bg-bg border border-border-soft rounded-2xl px-6 py-4 focus:outline-none focus:border-accent transition-colors cursor-pointer"
+                  onMouseEnter={handleMouseEnter}
+                  onMouseLeave={handleMouseLeave}
+                />
+              </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <label className="text-[0.8rem] font-bold uppercase tracking-wider text-muted ml-1">Full Name</label>
-                  <input 
-                    required
-                    name="name"
-                    type="text" 
-                    placeholder="John Doe"
-                    className="w-full bg-bg border border-border-soft rounded-2xl px-6 py-4 focus:outline-none focus:border-accent transition-colors cursor-pointer"
-                    onMouseEnter={handleMouseEnter}
-                    onMouseLeave={handleMouseLeave}
-                  />
-                </div>
                 <div className="space-y-2">
                   <label className="text-[0.8rem] font-bold uppercase tracking-wider text-muted ml-1">Email Address</label>
                   <input 
@@ -134,6 +134,18 @@ export default function ContactPage({
                     name="email"
                     type="email" 
                     placeholder="john@example.com"
+                    className="w-full bg-bg border border-border-soft rounded-2xl px-6 py-4 focus:outline-none focus:border-accent transition-colors cursor-pointer"
+                    onMouseEnter={handleMouseEnter}
+                    onMouseLeave={handleMouseLeave}
+                  />
+                </div>
+                <div className="space-y-2">
+                  <label className="text-[0.8rem] font-bold uppercase tracking-wider text-muted ml-1">Mobile Number</label>
+                  <input 
+                    required
+                    name="mobile"
+                    type="tel" 
+                    placeholder="+91 99511 12341"
                     className="w-full bg-bg border border-border-soft rounded-2xl px-6 py-4 focus:outline-none focus:border-accent transition-colors cursor-pointer"
                     onMouseEnter={handleMouseEnter}
                     onMouseLeave={handleMouseLeave}

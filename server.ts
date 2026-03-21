@@ -16,14 +16,12 @@ async function startServer() {
   app.post("/api/contact", async (req, res) => {
     const { name, email, mobile, service, message } = req.body;
 
-    if (!name || !email || !mobile || !message) {
-      return res.status(400).json({ error: "Missing required fields" });
+    if (!name || !email || !message) {
+      return res.status(400).json({ error: "Missing required fields (name, email, message)" });
     }
 
     try {
       // Create a transporter
-      // Note: In a real app, you'd use environment variables for SMTP config
-      // For this demo, we'll use a placeholder or a common service if provided
       const transporter = nodemailer.createTransport({
         host: process.env.SMTP_HOST || "smtp.gmail.com",
         port: parseInt(process.env.SMTP_PORT || "587"),
@@ -41,27 +39,32 @@ async function startServer() {
         text: `
           Name: ${name}
           Email: ${email}
-          Mobile: ${mobile}
-          Service: ${service}
+          Mobile: ${mobile || 'Not provided'}
+          Service: ${service || 'Not specified'}
           Message: ${message}
         `,
         html: `
           <h3>New Contact Form Submission</h3>
           <p><strong>Name:</strong> ${name}</p>
           <p><strong>Email:</strong> ${email}</p>
-          <p><strong>Mobile:</strong> ${mobile}</p>
-          <p><strong>Service:</strong> ${service}</p>
+          <p><strong>Mobile:</strong> ${mobile || 'Not provided'}</p>
+          <p><strong>Service:</strong> ${service || 'Not specified'}</p>
           <p><strong>Message:</strong> ${message}</p>
         `,
       };
 
       if (process.env.SMTP_USER && process.env.SMTP_PASS) {
         await transporter.sendMail(mailOptions);
+        console.log(`Email sent successfully to digistellar.in@gmail.com from ${email}`);
         res.json({ success: true, message: "Email sent successfully" });
       } else {
         // If no SMTP config, we'll just log it and return success for the demo
-        console.log("Form submission received (No SMTP configured):", req.body);
-        res.json({ success: true, message: "Form submitted successfully (Demo mode)" });
+        console.warn("ATTENTION: Form submission received but SMTP is NOT configured. Email was NOT sent.");
+        console.log("Form Data:", { name, email, mobile, service, message });
+        res.json({ 
+          success: true, 
+          message: "Form submitted successfully (Demo mode: SMTP not configured, so no email was actually sent. Please set SMTP_USER and SMTP_PASS in environment variables.)" 
+        });
       }
     } catch (error) {
       console.error("Error sending email:", error);
