@@ -578,7 +578,7 @@ export default function LeadPopup({
                       </>
                     ) : (
                       <>
-                        <span>Send Me My Free Audit</span>
+                        <span>Submit Request</span>
                         <ArrowRight size={16} />
                       </>
                     )}

@@ -16,11 +16,9 @@ import {
   ExternalLink,
   MessageCircle,
   BarChart3,
-  Layers,
-  Globe
+  Layers
 } from 'lucide-react';
 import AnimatedCounter from '../components/AnimatedCounter';
-import BrowserMockup from '../components/BrowserMockup';
 import ServicesCarousel from '../components/ServicesCarousel';
 import MarqueeStrip from '../components/MarqueeStrip';
 
@@ -360,157 +358,242 @@ export default function HomePage({
         className="bg-bg px-[5vw] py-24 sm:py-28 lg:py-32 text-white-soft border-b border-border-soft"
       >
         <div className="max-w-7xl mx-auto">
-          {/* Eyebrow Label */}
-          <div className="max-w-2xl mb-14 sm:mb-16">
-            <p className="text-[11px] sm:text-xs uppercase tracking-[0.25em] font-semibold text-accent mb-3">
-              OUR WORK
-            </p>
-            <h2 className="font-display font-extrabold text-[clamp(2rem,4.5vw,3.5rem)] leading-[0.98] tracking-tight text-white-soft mb-4">
-              HONEST DELIVERABLES & MEASURABLE IMPACT
-            </h2>
-            <p className="text-muted text-base sm:text-lg leading-relaxed">
-              We showcase verifiable projects built for healthcare, pharmaceutical, and technology partners. Real execution speaks louder than fabricated stats.
+          {/* Header */}
+          <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12 sm:mb-16">
+            <div className="max-w-2xl">
+              <div className="flex items-center gap-2.5 mb-3">
+                <span className="w-5 h-[2px] bg-[#FF3D2B] inline-block" aria-hidden="true" />
+                <span className="text-[11px] sm:text-xs uppercase tracking-[0.25em] font-semibold text-[#FF3D2B]">
+                  OUR WORK
+                </span>
+              </div>
+              <h2 className="font-display font-extrabold text-[clamp(2rem,4.5vw,3.5rem)] leading-[1.05] tracking-tight text-white-soft">
+                Real projects. Live links.{' '}
+                <span className="text-[#FF3D2B]">No fabricated stats.</span>
+              </h2>
+            </div>
+            <p className="text-muted text-base sm:text-lg leading-relaxed max-w-md lg:text-right">
+              We build verifiable, high-performance web systems and production dashboards. Inspect the live deliverables and architecture behind each deployment.
             </p>
           </div>
 
-          {/* Real Work Highlights - 5 Verified Projects */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+          {/* FEATURED CARD — Cravio (Full width, split ~57% screenshot / ~43% content, min 392px) */}
+          <Link
+            to="/portfolio/cravio-food-delivery-platform"
+            id="homepage-featured-cravio"
+            onMouseEnter={handleMouseEnter}
+            onMouseLeave={handleMouseLeave}
+            className="group block bg-[#121216] border border-[rgba(255,255,255,0.09)] rounded-[15px] overflow-hidden transition-all duration-300 motion-safe:hover:-translate-y-[5px] hover:border-[rgba(255,61,43,0.55)] hover:shadow-[0_16px_36px_rgba(255,61,43,0.12)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF3D2B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0b0b0e] mb-6 sm:mb-8"
+          >
+            <div className="flex flex-col lg:flex-row min-h-[392px]">
+              {/* Screenshot left (~57%) */}
+              <div className="relative w-full lg:w-[57%] min-h-[250px] lg:min-h-[392px] overflow-hidden bg-[#0a0a0d]">
+                <img
+                  src="https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225231.png"
+                  alt="Cravio multi-city food delivery operations console and dispatch dashboard"
+                  width={1200}
+                  height={750}
+                  loading="lazy"
+                  className="w-full h-full object-cover object-top transition-transform duration-[600ms] ease-out motion-safe:group-hover:scale-[1.045]"
+                />
+                <div 
+                  className="absolute inset-0 bg-gradient-to-t from-[#121216] via-[#121216]/20 to-transparent pointer-events-none" 
+                  aria-hidden="true" 
+                />
+              </div>
+
+              {/* Content right (~43%) */}
+              <div className="w-full lg:w-[43%] p-6 sm:p-8 lg:p-10 flex flex-col justify-between">
+                <div>
+                  <div className="mb-3.5">
+                    <span className="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold tracking-wide uppercase text-white bg-gradient-to-r from-[#FF3D2B] to-[#FF6E4A] shadow-[0_2px_10px_rgba(255,61,43,0.3)]">
+                      Flagship project
+                    </span>
+                  </div>
+
+                  <h3 className="font-display text-2xl sm:text-3xl lg:text-[2rem] font-bold text-white-soft tracking-tight mb-2 group-hover:text-[#FF3D2B] transition-colors duration-200">
+                    Cravio
+                  </h3>
+
+                  <div className="text-[#FF3D2B] font-semibold text-xs tracking-wider uppercase mb-3.5">
+                    Food Delivery Platform · Full Stack
+                  </div>
+
+                  <p className="text-muted text-sm sm:text-[15px] leading-relaxed mb-6">
+                    Multi-city operations management console with role-based access control, live driver tracking, and merchant settlement automation. Engineered for high-throughput food logistics across Pune, Mumbai, Delhi NCR, and Chennai.
+                  </p>
+
+                  {/* 3 Facts Row */}
+                  <div className="flex flex-wrap items-center gap-x-4 sm:gap-x-6 gap-y-2 py-3.5 border-y border-white/[0.08] mb-6">
+                    <div className="flex items-baseline gap-1.5">
+                      <span className="text-lg sm:text-xl font-bold font-display text-white-soft">12</span>
+                      <span className="text-xs text-muted font-medium">Admin modules</span>
+                    </div>
+                    <span className="text-white/20 hidden sm:inline" aria-hidden="true">/</span>
+                    <div className="flex items-baseline gap-1.5">
+                      <span className="text-lg sm:text-xl font-bold font-display text-white-soft">4</span>
+                      <span className="text-xs text-muted font-medium">Cities live</span>
+                    </div>
+                    <span className="text-white/20 hidden sm:inline" aria-hidden="true">/</span>
+                    <div className="flex items-baseline gap-1.5">
+                      <span className="text-lg sm:text-xl font-bold font-display text-white-soft">3</span>
+                      <span className="text-xs text-muted font-medium">User roles</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  {/* Tech Chips (Neutral grey with hairline border, no red tint) */}
+                  <div className="flex flex-wrap gap-2 mb-6">
+                    {['Next.js', 'React', 'TypeScript', 'Tailwind CSS'].map((tech) => (
+                      <span
+                        key={tech}
+                        className="text-xs px-2.5 py-1 rounded bg-[#18181F] border border-white/10 text-white-soft/70 font-medium"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+
+                  {/* Case Study CTA */}
+                  <div className="inline-flex items-center gap-2 text-sm font-semibold text-white-soft group-hover:text-[#FF3D2B] transition-colors duration-200">
+                    <span>View project case study</span>
+                    <span
+                      aria-hidden="true"
+                      className="inline-block transition-transform duration-300 ease-out motion-safe:group-hover:translate-x-[5px]"
+                    >
+                      →
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </Link>
+
+          {/* 2x2 GRID CARDS — Reymedic, Websynix, Satyanarayan, Rapid Care */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
             {[
               {
-                slug: 'cravio-food-delivery-platform',
-                tag: 'Web Development · Admin Dashboard',
-                client: 'Cravio',
-                mockupType: 'cravio' as const,
-                liveUrl: 'https://cravio-admin.vercel.app/',
-                imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225231.png',
-                scope: 'Food Delivery Platform & Operations Console',
-                desc: 'Multi-city operations management console with role-based access control, live driver tracking, and merchant settlement automation.',
-                stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS']
-              },
-              {
                 slug: 'reymedic',
-                tag: 'Web Development · Healthcare',
-                client: 'Reymedic Healthcare',
-                mockupType: 'reymedic' as const,
-                liveUrl: 'https://www.reymedic.com/',
+                title: 'Reymedic',
+                categoryTag: 'Healthcare',
                 imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20230047.png',
-                scope: 'Corporate Pharmaceutical Web Platform',
-                desc: 'Server-rendered medical catalog architecture with complete metadata schemas, therapeutic categorization, and B2B inquiry routing.',
-                stack: ['Next.js', 'React', 'Tailwind CSS', 'SSR']
+                alt: 'Reymedic corporate pharmaceutical catalog and medical supply platform',
+                desc: 'Server-rendered medical catalog with structured metadata and direct B2B inquiry routing.',
+                stack: ['Next.js', 'React', 'Tailwind CSS']
               },
               {
                 slug: 'websynix',
-                tag: 'Web Development · Agency',
-                client: 'Webscynix Technologies',
-                mockupType: 'websynix' as const,
-                liveUrl: 'https://www.webscynix.com/',
+                title: 'Websynix',
+                categoryTag: 'Agency',
                 imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20230125.png',
-                scope: 'Digital Consultancy Flagship Platform',
-                desc: 'High-performance agency destination featuring service breakdowns, verified previous client deliverables, and lead qualification funnels.',
-                stack: ['Next.js', 'React', 'Tailwind CSS', 'Framer Motion']
+                alt: 'Websynix digital consultancy flagship website homepage',
+                desc: 'High-performance digital consultancy platform with verified deliverables and lead funnels.',
+                stack: ['Next.js', 'React', 'Tailwind CSS']
               },
               {
                 slug: 'satyanarayan-group-of-institutions',
-                tag: 'Web Development · Education',
-                client: 'Satyanarayan Group',
-                mockupType: 'satyanarayan' as const,
-                liveUrl: 'https://www.satyanarayancollege.in/',
+                title: 'Satyanarayan',
+                categoryTag: 'Education',
                 imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225721.png',
-                scope: 'Multi-Campus Portal & Staff Admin CMS',
-                desc: 'Higher education web portal equipped with a lightweight custom administrative panel for autonomous circular and notice publishing.',
-                stack: ['React', 'Vite', 'TypeScript', 'Tailwind CSS']
+                alt: 'Satyanarayan Group multi-campus higher education web portal',
+                desc: 'Multi-campus institutional portal equipped with a custom staff admin panel for notices.',
+                stack: ['React', 'Vite', 'Tailwind CSS']
               },
               {
                 slug: 'rapid-care-pharma',
-                tag: 'Web Development · Pharma',
-                client: 'Rapid Care Pharma',
-                mockupType: 'rapidcare' as const,
-                liveUrl: 'https://rapidcarepharma.com/',
+                title: 'Rapid Care',
+                categoryTag: 'Pharma',
                 imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225845.png',
-                scope: 'Corporate Pharma & Formulation Discovery',
-                desc: 'Clean corporate website built around therapeutic product discovery, composition specifications, and distributor inquiry routing.',
-                stack: ['React', 'Vite', 'TypeScript', 'Tailwind CSS']
+                alt: 'Rapid Care Pharma corporate website and formulation catalog',
+                desc: 'Corporate pharmaceutical platform engineered for formulation discovery and distributor inquiries.',
+                stack: ['React', 'Vite', 'Tailwind CSS']
               }
-            ].map((work) => (
-              <div 
-                key={work.slug}
-                id={`homepage-project-${work.slug}`}
-                className="bg-bg-secondary border border-border-soft rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:border-accent/50 transition-all duration-300 flex flex-col justify-between group"
+            ].map((project) => (
+              <Link
+                key={project.slug}
+                to={`/portfolio/${project.slug}`}
+                id={`homepage-project-${project.slug}`}
+                onMouseEnter={handleMouseEnter}
+                onMouseLeave={handleMouseLeave}
+                className="group block bg-[#121216] border border-[rgba(255,255,255,0.09)] rounded-[15px] overflow-hidden transition-all duration-300 motion-safe:hover:-translate-y-[5px] hover:border-[rgba(255,61,43,0.55)] hover:shadow-[0_16px_36px_rgba(255,61,43,0.12)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF3D2B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0b0b0e]"
               >
-                <div>
-                  <div className="p-4 bg-bg-tertiary border-b border-border-soft">
-                    <BrowserMockup 
-                      url={work.liveUrl} 
-                      imageUrl={work.imageUrl}
-                      type={work.mockupType} 
-                      screenTitle={`Live Preview: ${work.client}`}
-                      aspectRatio="aspect-[16/10]"
+                <div className="flex flex-col h-full">
+                  {/* Screenshot 212px tall */}
+                  <div className="relative w-full h-[212px] overflow-hidden bg-[#0a0a0d]">
+                    <img
+                      src={project.imageUrl}
+                      alt={project.alt}
+                      width={800}
+                      height={424}
+                      loading="lazy"
+                      className="w-full h-full object-cover object-top transition-transform duration-[600ms] ease-out motion-safe:group-hover:scale-[1.045]"
+                    />
+                    <div 
+                      className="absolute inset-0 bg-gradient-to-t from-[#121216] via-[#121216]/20 to-transparent pointer-events-none" 
+                      aria-hidden="true" 
                     />
                   </div>
 
-                  <div className="p-6 sm:p-7">
-                    <div className="flex items-center justify-between gap-2 mb-2">
-                      <span className="px-2.5 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-accent/10 border border-accent/20 text-accent">
-                        {work.tag}
-                      </span>
-                      <a
-                        href={work.liveUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-xs text-muted hover:text-accent flex items-center gap-1 transition-colors"
-                        title="Open live site in new tab"
-                      >
-                        <Globe size={12} />
-                        <span className="hidden sm:inline">Live</span>
-                        <ExternalLink size={11} />
-                      </a>
-                    </div>
-
-                    <h3 className="font-display uppercase text-xl text-white-soft tracking-tight mb-1 font-bold group-hover:text-accent transition-colors">
-                      {work.client}
-                    </h3>
-                    <div className="text-xs text-accent font-medium mb-3">
-                      {work.scope}
-                    </div>
-                    <p className="text-muted text-xs sm:text-sm leading-relaxed mb-4">
-                      {work.desc}
-                    </p>
-
-                    <div className="flex flex-wrap gap-1.5 mb-2">
-                      {work.stack.map((stk, sIdx) => (
-                        <span key={sIdx} className="text-[10px] px-2 py-0.5 rounded bg-bg border border-border-soft text-white-soft/70">
-                          {stk}
+                  {/* Content area */}
+                  <div className="p-6 sm:p-7 flex flex-col flex-1 justify-between">
+                    <div>
+                      {/* ONE category tag - solid red once per card */}
+                      <div className="mb-2.5">
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-[#FF3D2B]">
+                          {project.categoryTag}
                         </span>
-                      ))}
+                      </div>
+
+                      <h3 className="font-display text-xl sm:text-2xl font-bold text-white-soft tracking-tight mb-2 group-hover:text-[#FF3D2B] transition-colors duration-200">
+                        {project.title}
+                      </h3>
+
+                      <p className="text-muted text-xs sm:text-sm leading-relaxed mb-5 line-clamp-1">
+                        {project.desc}
+                      </p>
+                    </div>
+
+                    <div>
+                      {/* Max THREE tech chips - neutral grey with hairline border */}
+                      <div className="flex flex-wrap gap-1.5 mb-5">
+                        {project.stack.slice(0, 3).map((tech) => (
+                          <span
+                            key={tech}
+                            className="text-[11px] px-2.5 py-0.5 rounded bg-[#18181F] border border-white/10 text-white-soft/70 font-medium"
+                          >
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
+
+                      <div className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-white-soft group-hover:text-[#FF3D2B] transition-colors duration-200">
+                        <span>View project case study</span>
+                        <span
+                          aria-hidden="true"
+                          className="inline-block transition-transform duration-300 ease-out motion-safe:group-hover:translate-x-[5px]"
+                        >
+                          →
+                        </span>
+                      </div>
                     </div>
                   </div>
                 </div>
-
-                <div className="px-6 sm:px-7 pb-6 pt-3 border-t border-border-soft flex items-center justify-between">
-                  <Link
-                    to={`/portfolio/${work.slug}`}
-                    onMouseEnter={handleMouseEnter}
-                    onMouseLeave={handleMouseLeave}
-                    className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-white-soft group-hover:text-accent transition-colors"
-                  >
-                    <span>View Project Case Study</span>
-                    <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
-                  </Link>
-                </div>
-              </div>
+              </Link>
             ))}
           </div>
 
-          <div className="text-center">
+          {/* Footer - Single outlined pill button */}
+          <div className="text-center mt-12 sm:mt-16">
             <Link
               id="view-all-work-button"
               to="/portfolio"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
-              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full font-semibold text-sm text-white-soft bg-bg-secondary border border-border-soft hover:border-accent hover:text-accent transition-all"
+              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full font-semibold text-sm text-white-soft bg-transparent border border-white/20 hover:border-[#FF3D2B] hover:text-[#FF3D2B] transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF3D2B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0b0b0e]"
             >
-              <span>Explore All 5 Project Case Studies</span>
-              <ArrowRight size={16} />
+              <span>View all case studies</span>
+              <span aria-hidden="true">→</span>
             </Link>
           </div>
         </div>
