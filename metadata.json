@@ -1,5 +1,8 @@
 {
   "name": "Digistellar Digital Marketing",
   "description": "A premium, full-spectrum digital marketing agency website with modern animations and a data-driven aesthetic.",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
