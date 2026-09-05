@@ -10,6 +10,12 @@ import WebsiteDesignHyderabadPage from './pages/WebsiteDesignHyderabadPage.tsx';
 import SocialMediaHyderabadPage from './pages/SocialMediaHyderabadPage.tsx';
 import GoogleAdsHyderabadPage from './pages/GoogleAdsHyderabadPage.tsx';
 import BrandingHyderabadPage from './pages/BrandingHyderabadPage.tsx';
+import DigitalMarketingHubPage from './pages/DigitalMarketingHubPage.tsx';
+import SeoHubPage from './pages/SeoHubPage.tsx';
+import WebsiteDesignHubPage from './pages/WebsiteDesignHubPage.tsx';
+import SocialMediaHubPage from './pages/SocialMediaHubPage.tsx';
+import GoogleAdsHubPage from './pages/GoogleAdsHubPage.tsx';
+import BrandingHubPage from './pages/BrandingHubPage.tsx';
 import SEO from './components/SEO.tsx';
 import { 
   Search, 
@@ -181,19 +187,20 @@ export default function App() {
               <span className={`absolute -bottom-1 left-0 h-0.5 bg-accent transition-all duration-300 ${location.pathname.includes('services') || location.pathname.includes('hyderabad') ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
             </Link>
 
-            <div className="absolute top-full -left-20 pt-4 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition-all duration-200 z-[120] w-[350px]">
+            {/* Services Dropdown */}
+            <div className="absolute top-full -left-20 pt-4 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition-all duration-200 z-[120] w-[380px]">
               <div className="bg-bg-secondary border border-border-soft rounded-2xl p-3 shadow-2xl backdrop-blur-xl">
-                <div className="px-3 py-1.5 border-b border-border-soft/60 mb-2">
-                  <p className="text-[0.68rem] uppercase font-bold text-accent tracking-wider">Hyderabad Specialized Services</p>
+                <div className="px-3 py-1.5 border-b border-border-soft/60 mb-2 flex items-center justify-between">
+                  <p className="text-[0.68rem] uppercase font-bold text-accent tracking-wider">Core Service Hubs (National & Global)</p>
                 </div>
                 <div className="space-y-1">
                   {[
-                    { name: 'Digital Marketing Services', path: '/digital-marketing-services-in-hyderabad', desc: 'Full-funnel SEO, ads & growth' },
-                    { name: 'SEO Services in Hyderabad', path: '/seo-services-in-hyderabad', desc: 'Technical & local Google rankings' },
-                    { name: 'Website Design Company', path: '/website-design-company-in-hyderabad', desc: 'Ultra-fast, high-converting websites' },
-                    { name: 'Social Media Marketing', path: '/social-media-marketing-hyderabad', desc: 'Reels, community & paid social' },
-                    { name: 'Google Ads Management', path: '/google-ads-management-hyderabad', desc: 'Search, Display & PMax PPC' },
-                    { name: 'Logo Design & Branding', path: '/logo-design-and-branding-hyderabad', desc: 'Visual identity & guidelines' }
+                    { name: 'Digital Marketing Services', path: '/digital-marketing-services', desc: 'Full-funnel SEO, ads & growth' },
+                    { name: 'SEO Services', path: '/seo-services', desc: 'Technical & organic Google rankings' },
+                    { name: 'Website Design & Development', path: '/website-design-and-development', desc: 'Ultra-fast, high-converting websites' },
+                    { name: 'Social Media Marketing', path: '/social-media-marketing', desc: 'Reels, community & paid social' },
+                    { name: 'Google Ads Management', path: '/google-ads-management', desc: 'Search, Display & PMax PPC' },
+                    { name: 'Branding & Logo Design', path: '/branding-and-logo-design', desc: 'Visual identity & guidelines' }
                   ].map((srv, idx) => (
                     <Link
                       key={idx}
@@ -207,13 +214,19 @@ export default function App() {
                     </Link>
                   ))}
                 </div>
-                <div className="mt-2 pt-2 border-t border-border-soft/60 px-3 py-1">
+                <div className="mt-2 pt-2 border-t border-border-soft/60 px-3 py-1 flex items-center justify-between">
                   <Link
                     to="/services"
-                    className="text-xs font-semibold text-accent hover:underline flex items-center justify-between"
+                    className="text-xs font-semibold text-accent hover:underline flex items-center gap-1"
                   >
                     <span>All Services Overview</span>
                     <ArrowRight size={12} />
+                  </Link>
+                  <Link
+                    to="/digital-marketing-services-in-hyderabad"
+                    className="text-[0.72rem] text-muted hover:text-white-soft underline"
+                  >
+                    Hyderabad Local Hub
                   </Link>
                 </div>
               </div>
@@ -288,14 +301,24 @@ export default function App() {
               ))}
 
               <div className="pt-4 border-t border-border-soft w-full max-w-xs text-center">
-                <p className="text-[0.7rem] uppercase font-bold text-accent tracking-widest mb-3">Specialized Hyderabad Pages</p>
+                <p className="text-[0.7rem] uppercase font-bold text-accent tracking-widest mb-3">Core Services</p>
+                <div className="flex flex-col gap-2 text-sm text-muted mb-4">
+                  <Link to="/digital-marketing-services" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Digital Marketing Services</Link>
+                  <Link to="/seo-services" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">SEO Services</Link>
+                  <Link to="/website-design-and-development" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Website Design & Development</Link>
+                  <Link to="/social-media-marketing" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Social Media Marketing</Link>
+                  <Link to="/google-ads-management" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Google Ads Management</Link>
+                  <Link to="/branding-and-logo-design" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Branding & Logo Design</Link>
+                </div>
+
+                <p className="text-[0.7rem] uppercase font-bold text-accent tracking-widest mb-3">Hyderabad Branch</p>
                 <div className="flex flex-col gap-2 text-sm text-muted">
                   <Link to="/digital-marketing-services-in-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Digital Marketing Hyderabad</Link>
                   <Link to="/seo-services-in-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">SEO Services Hyderabad</Link>
                   <Link to="/website-design-company-in-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Website Design Hyderabad</Link>
-                  <Link to="/social-media-marketing-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Social Media Marketing</Link>
-                  <Link to="/google-ads-management-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Google Ads Management</Link>
-                  <Link to="/logo-design-and-branding-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Logo & Branding Design</Link>
+                  <Link to="/social-media-marketing-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Social Media Hyderabad</Link>
+                  <Link to="/google-ads-management-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Google Ads Hyderabad</Link>
+                  <Link to="/logo-design-and-branding-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Logo & Branding Hyderabad</Link>
                 </div>
               </div>
             </div>
@@ -343,6 +366,50 @@ export default function App() {
           />
         } />
         
+        {/* Location-Free Core Service Hub Pages */}
+        <Route path="/digital-marketing-services" element={
+          <DigitalMarketingHubPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+        <Route path="/seo-services" element={
+          <SeoHubPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+        <Route path="/website-design-and-development" element={
+          <WebsiteDesignHubPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+        <Route path="/social-media-marketing" element={
+          <SocialMediaHubPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+        <Route path="/google-ads-management" element={
+          <GoogleAdsHubPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+        <Route path="/branding-and-logo-design" element={
+          <BrandingHubPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+
         {/* Hyderabad Specialized SEO Landing Pages */}
         <Route path="/digital-marketing-services-in-hyderabad" element={
           <DigitalMarketingHyderabadPage 
@@ -781,12 +848,12 @@ function HomePage({
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-border-soft border border-border-soft rounded-[1.2rem] overflow-hidden">
           {[
-            { icon: <Search className="text-accent" />, title: 'SEO & Organic Growth', path: '/seo-services-in-hyderabad', desc: 'Rank higher, get found faster. We build sustainable search authority through technical SEO, content, and authority signals.' },
-            { icon: <Megaphone className="text-accent" />, title: 'Paid Advertising', path: '/google-ads-management-hyderabad', desc: 'Google, Meta, LinkedIn — precision campaigns that maximize every rupee of ad spend with relentless optimization.' },
-            { icon: <Smartphone className="text-accent" />, title: 'Social Media Management', path: '/social-media-marketing-hyderabad', desc: 'Content calendars, community building, and platform-native creative that converts followers into fans and fans into customers.' },
-            { icon: <Layout className="text-accent" />, title: 'Website Building', path: '/website-design-company-in-hyderabad', desc: 'High-performance, conversion-focused websites built with modern technologies to turn visitors into loyal customers.' },
-            { icon: <Palette className="text-accent" />, title: 'Brand Identity & Design', path: '/logo-design-and-branding-hyderabad', desc: 'Logos, visual systems, and brand guidelines that make your company impossible to forget — across every touchpoint.' },
-            { icon: <PenTool className="text-accent" />, title: 'Full-Funnel Digital Marketing', path: '/digital-marketing-services-in-hyderabad', desc: 'Integrated growth programs driving customer acquisition, local search authority, and high-intent inbound enquiries.' }
+            { icon: <Search className="text-accent" />, title: 'SEO & Organic Growth', path: '/seo-services', desc: 'Rank higher, get found faster. We build sustainable search authority through technical SEO, content, and authority signals.' },
+            { icon: <Megaphone className="text-accent" />, title: 'Paid Advertising', path: '/google-ads-management', desc: 'Google, Meta, LinkedIn — precision campaigns that maximize every rupee of ad spend with relentless optimization.' },
+            { icon: <Smartphone className="text-accent" />, title: 'Social Media Management', path: '/social-media-marketing', desc: 'Content calendars, community building, and platform-native creative that converts followers into fans and fans into customers.' },
+            { icon: <Layout className="text-accent" />, title: 'Website Building', path: '/website-design-and-development', desc: 'High-performance, conversion-focused websites built with modern technologies to turn visitors into loyal customers.' },
+            { icon: <Palette className="text-accent" />, title: 'Brand Identity & Design', path: '/branding-and-logo-design', desc: 'Logos, visual systems, and brand guidelines that make your company impossible to forget — across every touchpoint.' },
+            { icon: <PenTool className="text-accent" />, title: 'Full-Funnel Digital Marketing', path: '/digital-marketing-services', desc: 'Integrated growth programs driving customer acquisition, local search authority, and high-intent inbound enquiries.' }
           ].map((service, i) => (
             <motion.div 
               key={i}
@@ -1253,14 +1320,26 @@ function HomePage({
           </div>
 
           <div>
+            <p className="font-display text-[0.85rem] font-bold tracking-[0.08em] uppercase text-muted mb-4">Core Services</p>
+            <ul className="flex flex-col gap-2">
+              <li><Link to="/digital-marketing-services" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Digital Marketing</Link></li>
+              <li><Link to="/seo-services" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">SEO Services</Link></li>
+              <li><Link to="/website-design-and-development" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Website Design</Link></li>
+              <li><Link to="/social-media-marketing" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Social Media Marketing</Link></li>
+              <li><Link to="/google-ads-management" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Google Ads Management</Link></li>
+              <li><Link to="/branding-and-logo-design" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Branding & Logo Design</Link></li>
+            </ul>
+          </div>
+
+          <div>
             <p className="font-display text-[0.85rem] font-bold tracking-[0.08em] uppercase text-muted mb-4">Hyderabad Services</p>
             <ul className="flex flex-col gap-2">
-              <li><Link to="/digital-marketing-services-in-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Digital Marketing</Link></li>
-              <li><Link to="/seo-services-in-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">SEO Services</Link></li>
-              <li><Link to="/website-design-company-in-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Website Design</Link></li>
-              <li><Link to="/social-media-marketing-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Social Media Marketing</Link></li>
-              <li><Link to="/google-ads-management-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Google Ads Management</Link></li>
-              <li><Link to="/logo-design-and-branding-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Logo Design & Branding</Link></li>
+              <li><Link to="/digital-marketing-services-in-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Digital Marketing (Hyd)</Link></li>
+              <li><Link to="/seo-services-in-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">SEO Services (Hyd)</Link></li>
+              <li><Link to="/website-design-company-in-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Website Design (Hyd)</Link></li>
+              <li><Link to="/social-media-marketing-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Social Media (Hyd)</Link></li>
+              <li><Link to="/google-ads-management-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Google Ads (Hyd)</Link></li>
+              <li><Link to="/logo-design-and-branding-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Logo Design (Hyd)</Link></li>
             </ul>
           </div>
 

@@ -18,42 +18,42 @@ const services = [
   { 
     icon: <Search className="text-accent" />, 
     title: 'SEO & Organic Growth', 
-    path: '/seo-services-in-hyderabad',
+    path: '/seo-services',
     desc: 'Rank higher, get found faster. We build sustainable search authority through technical SEO, content strategy, and authority signals.',
     features: ['Technical SEO Audits', 'Keyword Research & Strategy', 'Content Optimization', 'Backlink Building', 'Local SEO Optimization']
   },
   { 
     icon: <Megaphone className="text-accent" />, 
     title: 'Paid Advertising', 
-    path: '/google-ads-management-hyderabad',
+    path: '/google-ads-management',
     desc: 'Google, Meta, LinkedIn — precision campaigns that maximize every rupee of ad spend with relentless optimization and data-driven targeting.',
     features: ['Google Ads (SEM)', 'Meta Ads (FB & IG)', 'LinkedIn Ads', 'Retargeting Campaigns', 'A/B Testing & Optimization']
   },
   { 
     icon: <Smartphone className="text-accent" />, 
     title: 'Social Media Management', 
-    path: '/social-media-marketing-hyderabad',
+    path: '/social-media-marketing',
     desc: 'Content calendars, community building, and platform-native creative that converts followers into fans and fans into loyal customers.',
     features: ['Content Strategy', 'Community Management', 'Influencer Marketing', 'Social Listening', 'Platform-Specific Creative']
   },
   { 
     icon: <Layout className="text-accent" />, 
     title: 'Website Building', 
-    path: '/website-design-company-in-hyderabad',
+    path: '/website-design-and-development',
     desc: 'High-performance, conversion-focused websites built with modern technologies to turn visitors into loyal customers.',
     features: ['Custom Web Design', 'Responsive Development', 'E-commerce Solutions', 'Performance Optimization', 'CMS Integration']
   },
   { 
     icon: <Palette className="text-accent" />, 
     title: 'Brand Identity & Design', 
-    path: '/logo-design-and-branding-hyderabad',
+    path: '/branding-and-logo-design',
     desc: 'Logos, visual systems, and brand guidelines that make your company impossible to forget — across every digital and physical touchpoint.',
     features: ['Logo Design', 'Visual Identity Systems', 'Brand Guidelines', 'Marketing Collateral', 'UI/UX Design']
   },
   { 
     icon: <PenTool className="text-accent" />, 
     title: 'Full-Funnel Digital Marketing', 
-    path: '/digital-marketing-services-in-hyderabad',
+    path: '/digital-marketing-services',
     desc: 'Holistic growth systems aligning SEO, PPC, social storytelling, and high-converting landing pages for compounding ROI.',
     features: ['Search Engine Optimization', 'PPC & Meta Ads', 'High-Converting Web Design', 'Content & Copywriting', 'Conversion Rate Optimization']
   }
@@ -75,8 +75,8 @@ export default function ServicesPage({
   return (
     <div className="min-h-screen bg-bg text-white-soft pt-20">
       <SEO 
-        title="Digital Marketing Services in Hyderabad | Digistellar"
-        description="Comprehensive digital marketing services in Hyderabad — SEO, Google Ads, social media management, website design, brand identity, and content marketing."
+        title="Digital Marketing Services | Digistellar Agency"
+        description="Comprehensive digital marketing services — SEO, Google Ads, social media marketing, website design, brand identity, and customer acquisition. Serving clients across India and worldwide."
         canonical="https://digistellar.in/services"
         schema={{
           "@context": "https://schema.org",
@@ -88,7 +88,7 @@ export default function ServicesPage({
             "@id": "https://digistellar.in/#organization"
           },
           "serviceType": "Digital Marketing",
-          "areaServed": "Hyderabad, Telangana, India"
+          "areaServed": ["India", "Worldwide (remote)"]
         }}
       />
       {/* Hero */}
@@ -160,6 +160,41 @@ export default function ServicesPage({
               </div>
             </motion.div>
           ))}
+        </div>
+      </section>
+
+      {/* Regional Specialized Hubs */}
+      <section className="px-[5vw] pb-24">
+        <div className="max-w-5xl mx-auto p-8 rounded-3xl bg-bg-secondary border border-border-soft">
+          <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
+            <div>
+              <p className="text-xs uppercase font-bold text-accent tracking-widest mb-1">Local & Regional Presence</p>
+              <h2 className="font-display text-2xl font-bold text-white-soft">Hyderabad Headquarters & Spoke Pages</h2>
+            </div>
+            <p className="text-xs text-muted max-w-md">
+              While we serve high-growth businesses nationwide and internationally via remote delivery, we also operate dedicated local client services across Hyderabad, Telangana.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+            {[
+              { name: 'Digital Marketing Hyderabad', path: '/digital-marketing-services-in-hyderabad' },
+              { name: 'SEO Services Hyderabad', path: '/seo-services-in-hyderabad' },
+              { name: 'Website Design Hyderabad', path: '/website-design-company-in-hyderabad' },
+              { name: 'Social Media Hyderabad', path: '/social-media-marketing-hyderabad' },
+              { name: 'Google Ads Hyderabad', path: '/google-ads-management-hyderabad' },
+              { name: 'Logo Design & Branding Hyderabad', path: '/logo-design-and-branding-hyderabad' }
+            ].map((spoke, idx) => (
+              <Link
+                key={idx}
+                to={spoke.path}
+                className="p-3.5 rounded-xl bg-bg border border-border-soft hover:border-accent hover:text-accent transition-all text-xs font-semibold text-white-soft/80 flex items-center justify-between group"
+              >
+                <span>{spoke.name}</span>
+                <ArrowRight size={13} className="text-muted group-hover:text-accent group-hover:translate-x-1 transition-transform" />
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 

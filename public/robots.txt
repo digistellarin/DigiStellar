@@ -1,4 +1,23 @@
 User-agent: *
 Allow: /
 
+# AI Crawlers & LLM Indexers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap & LLM Resources
 Sitemap: https://digistellar.in/sitemap.xml
+# LLMs Context: https://digistellar.in/llms.txt
+# LLMs Full Context: https://digistellar.in/llms-full.txt

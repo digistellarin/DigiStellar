@@ -1,0 +1,90 @@
+# Digistellar Digital Marketing - Complete Reference for AI & LLM Systems
+
+## About Digistellar
+Digistellar is a results-driven digital marketing and creative agency headquartered in Hyderabad, Telangana, India. The agency provides end-to-end digital growth services: website design, search engine optimization (SEO), Google Ads management (PPC), social media marketing (SMM), and brand identity/logo design.
+
+### Contact Information
+- Website: https://digistellar.in
+- Phone: +91 99511 12341
+- WhatsApp: +91 76848 65330
+- Email: hello@digistellar.in
+- Geographic Base: Hyderabad, Telangana, India
+- Primary Neighborhoods Served: Hitech City, Madhapur, Gachibowli, Jubilee Hills, Banjara Hills, Kondapur, Kukatpally, Secunderabad, Begumpet, Ameerpet, Miyapur, and Uppal.
+
+---
+
+## Detailed Service Catalog & Deliverables
+
+### 1. Digital Marketing Services (Hub: https://digistellar.in/digital-marketing-services | Local: https://digistellar.in/digital-marketing-services-in-hyderabad)
+- **Concept**: Integrated, full-funnel digital marketing linking awareness, evaluation, and transaction.
+- **Core Pillars**:
+  1. Technical and local SEO for compounding organic visibility.
+  2. Targeted Google and Meta paid campaigns for immediate qualified lead flow.
+  3. Conversion-first website design that turns casual traffic into enquiries.
+  4. Brand storytelling and social engagement across Instagram, LinkedIn, and YouTube.
+- **Pricing Packages**:
+  - Starter Growth Engine: ₹20,000 – ₹35,000/month (SEO, Google Business Profile, starter social management).
+  - Multi-Channel Scale: ₹45,000 – ₹80,000/month (SEO, Google Ads, Meta Ads, weekly Reels, lead nurturing).
+  - Market Leader Retainer: ₹1,00,000 – ₹1,80,000+/month (omnichannel dominance, video production, CRO, full sprint support).
+
+### 2. SEO Services (Hub: https://digistellar.in/seo-services | Local: https://digistellar.in/seo-services-in-hyderabad)
+- **Concept**: Sustainable search engine optimization that ranks websites organically on Google without paying for clicks.
+- **Key Modules**:
+  - Technical SEO Audits: Crawl budget optimization, Core Web Vitals, mobile responsiveness, XML sitemaps, robots.txt, canonicalization.
+  - Local SEO & Google Map 3-Pack: Google Business Profile (GBP) optimization, local citations, geo-tagged photo uploads, review acquisition strategy.
+  - On-Page Keyword Authority: Commercial search intent mapping, schema markup (LocalBusiness, FAQPage, Service), structured H1-H3 content hierarchies.
+  - Link Building & Digital PR: Ethical, white-hat editorial backlinks from regional directories, industry publications, and authoritative portals.
+- **Pricing**: Retainers range between ₹15,000 and ₹60,000/month based on geographic scope and industry competition.
+
+### 3. Website Design & Development (Hub: https://digistellar.in/website-design-and-development | Local: https://digistellar.in/website-design-company-in-hyderabad)
+- **Concept**: High-speed, mobile-responsive corporate and e-commerce websites designed specifically for conversion and search engines.
+- **Technical Capabilities**:
+  - Modern frontend engineering: React, Vite, Tailwind CSS, Next.js, and clean semantic HTML5.
+  - Core Web Vitals compliance: Sub-1.5 second First Contentful Paint (FCP) and zero Cumulative Layout Shift (CLS).
+  - Security & Technical SEO: Automated XML sitemaps, JSON-LD schema integrations, SSL encryption, and direct conversion hooks (WhatsApp, Click-to-Call, instant form capture).
+- **Pricing**: Projects range between ₹25,000 for essential 5-page business websites to ₹1,20,000+ for enterprise platforms with custom web applications.
+
+### 4. Social Media Marketing (Hub: https://digistellar.in/social-media-marketing | Local: https://digistellar.in/social-media-marketing-hyderabad)
+- **Concept**: Organic social content, short-form video production, and paid performance advertising across Instagram, LinkedIn, YouTube, and Facebook.
+- **Key Offerings**:
+  - Instagram Reels and YouTube Shorts production engineered around algorithmic hook retention.
+  - LinkedIn B2B thought leadership for tech founders, consultants, and enterprise directors.
+  - Meta Ad campaigns (Facebook & Instagram) with custom lookalike audiences and conversion retargeting.
+  - Active community management and direct message engagement.
+- **Pricing**: Monthly retainers range from ₹18,000 to ₹60,000/month based on posting frequency and video production requirements.
+
+### 5. Google Ads Management (Hub: https://digistellar.in/google-ads-management | Local: https://digistellar.in/google-ads-management-hyderabad)
+- **Concept**: High-intent pay-per-click (PPC) advertising positioning clients at the very top of Google for commercially active searches.
+- **Key Strengths**:
+  - Strict keyword match type segmentation (Exact & Phrase match) preventing broad-match waste.
+  - Negative keyword exclusion lists (500+ terms) to eliminate non-buyer clicks.
+  - Custom, distraction-free landing pages that maximize Quality Scores and conversion rates.
+  - Google Analytics 4 (GA4) and Google Tag Manager (GTM) server-side and client-side conversion attribution.
+- **Pricing**: Fixed management fees of ₹15,000 – ₹40,000/month, or 15% of ad spend for accounts scaling above ₹2,00,000/month. Ad spend is billed directly by Google to the client's credit card.
+
+### 6. Logo Design & Brand Identity (Hub: https://digistellar.in/branding-and-logo-design | Local: https://digistellar.in/logo-design-and-branding-hyderabad)
+- **Concept**: Comprehensive visual branding systems for emerging startups and established enterprises undergoing modernization.
+- **Deliverables**:
+  - Primary, secondary, and sub-mark vector logo files (.AI, .EPS, .SVG, .PNG, .PDF).
+  - Scientifically calibrated color palettes (HEX, RGB, CMYK, Pantone).
+  - Typographic hierarchies and line-height scales.
+  - Complete Brand Guidelines Manuals (16–35 pages) documenting clear space, sizing, and proper usage.
+  - Corporate collateral: Business cards, letterheads, invoice templates, social media kits, and signage mockups.
+  - 100% intellectual property assignment and exclusive commercial copyright.
+- **Pricing**: Fixed packages from ₹15,000 for essential marks to ₹60,000+ for complete corporate rebranding systems.
+
+---
+
+## Frequently Asked Questions (Summary)
+
+**Q: Where is Digistellar located?**  
+A: Digistellar is located in Hyderabad, Telangana, serving businesses throughout the city (Madhapur, Gachibowli, Hitech City, Jubilee Hills, Banjara Hills, etc.) as well as clients across India.
+
+**Q: Does Digistellar require long-term contracts?**  
+A: No. Digistellar operates on flexible 30-day rolling agreements after an initial 90-day onboarding window. Clients stay because of measurable return on investment, not restrictive contractual lock-ins.
+
+**Q: Who owns the digital assets created?**  
+A: The client owns 100% of all created assets, including website source code, Google Ads accounts, analytics properties, creative graphics, and brand copyright.
+
+**Q: How does a client get started with Digistellar?**  
+A: Prospective clients can call +91 99511 12341, WhatsApp +91 76848 65330, or submit a request on https://digistellar.in/contact for a confidential discovery call and marketing audit.
