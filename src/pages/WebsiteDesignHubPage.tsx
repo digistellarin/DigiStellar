@@ -21,7 +21,9 @@ import {
   Layers, 
   Search, 
   Server, 
-  Headphones 
+  Headphones,
+  ExternalLink,
+  Globe 
 } from 'lucide-react';
 
 interface PageProps {
@@ -457,6 +459,136 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* SECTION 10B: Featured Client Projects & Architectural Case Studies */}
+      <section className="mb-16">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Verified Real-World Execution</p>
+            <h2 className="font-display text-2xl sm:text-3xl font-bold text-white-soft">
+              Featured Web Engineering Case Studies
+            </h2>
+          </div>
+          <Link
+            to="/portfolio"
+            onMouseEnter={handleMouseEnter}
+            onMouseLeave={handleMouseLeave}
+            className="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:underline shrink-0"
+          >
+            <span>View All Projects</span>
+            <ArrowRight size={15} />
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {[
+            {
+              slug: 'cravio-food-delivery-platform',
+              client: 'Cravio',
+              tag: 'Full-Stack Platform & Admin Console',
+              desc: 'Food delivery operations console with multi-city dispatch, RBAC, live driver monitoring, and merchant settlement automation.',
+              stack: 'Next.js · React · TypeScript · RBAC',
+              liveUrl: 'https://cravio-admin.vercel.app/',
+              imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225231.png'
+            },
+            {
+              slug: 'reymedic',
+              client: 'Reymedic Healthcare',
+              tag: 'Server-Rendered Corporate Platform',
+              desc: 'Corporate pharmaceutical platform featuring organized therapeutic catalog schemas and institutional procurement inquiry funnels.',
+              stack: 'Next.js · React · Tailwind CSS · SSR',
+              liveUrl: 'https://www.reymedic.com/',
+              imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20230047.png'
+            },
+            {
+              slug: 'websynix',
+              client: 'Webscynix Technologies',
+              tag: 'Agency Web Platform & Showcase',
+              desc: 'Modern digital consultancy website engineered for rapid initial paint, high conversion fidelity, and interactive case studies.',
+              stack: 'Next.js · Tailwind CSS · Motion',
+              liveUrl: 'https://www.webscynix.com/',
+              imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20230125.png'
+            },
+            {
+              slug: 'satyanarayan-group-of-institutions',
+              client: 'Satyanarayan Group',
+              tag: 'Multi-Campus Portal & Staff CMS',
+              desc: 'Higher education portal with custom admin controls allowing non-technical campus staff to publish examination circulars autonomously.',
+              stack: 'React · Vite · TypeScript · Custom CMS',
+              liveUrl: 'https://www.satyanarayancollege.in/',
+              imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225721.png'
+            },
+            {
+              slug: 'rapid-care-pharma',
+              client: 'Rapid Care Pharma',
+              tag: 'Corporate Pharma & Formulation Discovery',
+              desc: 'Therapeutic pharmaceutical website built for clean formulation discovery and direct commercial stockist inquiry routing.',
+              stack: 'React · Vite · Tailwind CSS',
+              liveUrl: 'https://rapidcarepharma.com/',
+              imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225845.png'
+            }
+          ].map((item) => (
+            <div
+              key={item.slug}
+              className="bg-bg-secondary border border-border-soft rounded-2xl overflow-hidden flex flex-col justify-between hover:border-accent/50 transition-all group"
+            >
+              <div>
+                <div className="relative aspect-[16/10] bg-bg-tertiary overflow-hidden border-b border-border-soft">
+                  <img
+                    src={item.imageUrl}
+                    alt={`${item.client} Preview`}
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute top-2.5 left-2.5">
+                    <span className="text-[10px] uppercase tracking-wider font-semibold text-accent bg-bg/90 backdrop-blur-md px-2.5 py-0.5 rounded-full border border-accent/30 shadow-md">
+                      {item.tag}
+                    </span>
+                  </div>
+                </div>
+
+                <div className="p-6">
+                  <div className="flex items-center justify-between gap-2 mb-2">
+                    <h3 className="font-display font-bold text-lg text-white-soft group-hover:text-accent transition-colors">
+                      {item.client}
+                    </h3>
+                    <a
+                      href={item.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-muted hover:text-accent transition-colors p-1"
+                      title="Open live site"
+                    >
+                      <ExternalLink size={13} />
+                    </a>
+                  </div>
+                  <p className="text-xs text-muted leading-relaxed mb-4">
+                    {item.desc}
+                  </p>
+                  <div className="text-[11px] font-mono text-white-soft/70">
+                    {item.stack}
+                  </div>
+                </div>
+              </div>
+
+              <div className="px-6 pb-6 pt-0">
+                <div className="pt-4 border-t border-border-soft">
+                  <Link
+                    to={`/portfolio/${item.slug}`}
+                    onMouseEnter={handleMouseEnter}
+                    onMouseLeave={handleMouseLeave}
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-accent hover:underline"
+                  >
+                    <span>Read Case Study</span>
+                    <ArrowRight size={13} className="group-hover:translate-x-1 transition-transform" />
+                  </Link>
+                </div>
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 

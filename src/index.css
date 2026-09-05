@@ -1,28 +1,147 @@
-@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap');
 @import "tailwindcss";
 
 @theme {
   --font-display: "Syne", sans-serif;
-  --font-body: "DM Sans", sans-serif;
-  --color-accent: #F9452D;
-  --color-bg: #111212;
-  --color-bg-secondary: #181a1a;
-  --color-bg-tertiary: #1f2121;
-  --color-surface: #242626;
-  --color-white-soft: #f5f5f3;
-  --color-muted: #8a8f8f;
-  --color-border-soft: rgba(255,255,255,0.07);
+  --font-heading: "Syne", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+
+  /* Digistellar Original Color Theme */
+  --color-accent: #f9452d;
+  --color-accent-hover: #e33420;
+  --color-accent-soft: rgba(249, 69, 45, 0.15);
+
+  --color-bg: #0c0c0e;
+  --color-bg-secondary: #141418;
+  --color-bg-tertiary: #1b1b22;
+  --color-surface: #1a1a20;
+
+  --color-white-soft: #f4f4f6;
+  --color-muted: #8e8e9a;
+  --color-border-soft: rgba(255, 255, 255, 0.08);
+
+  /* Color aliases mapped strictly to original palette */
+  --color-night: #0c0c0e;
+  --color-deep: #141418;
+  --color-veil: #1b1b22;
+  --color-mist: #f4f4f6;
+  --color-paper: #ffffff;
+  --color-stellar: #f9452d;
+  --color-nova: #f9452d;
+  --color-plasma: #e33420;
+  --color-ink: #0c0c0e;
+  --color-ash: #8e8e9a;
+  --color-ash-light: #a0a0ae;
+}
+
+:root {
+  --h1: clamp(2.75rem, 7vw, 6rem);
+  --h2: clamp(2rem, 4.5vw, 3.5rem);
+  --h3: clamp(1.25rem, 2vw, 1.75rem);
+  --body: clamp(1rem, 1.1vw, 1.125rem);
 }
 
 @layer base {
   body {
-    @apply bg-bg text-white-soft font-body font-light overflow-x-hidden;
-    cursor: none;
+    @apply bg-bg text-white-soft font-body font-normal overflow-x-hidden antialiased;
+  }
+
+  /* Accessible focus ring */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #f9452d;
+    outline-offset: 2px;
   }
 }
 
 @layer utilities {
+  .bg-signature-gradient {
+    background: linear-gradient(135deg, #f9452d 0%, #ff5e3a 50%, #e33420 100%);
+  }
+
+  .text-signature-gradient {
+    background: linear-gradient(135deg, #f9452d 0%, #ff6b4a 50%, #f9452d 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
   .cursor-none {
     cursor: none;
+  }
+
+  /* Custom cursor — two elements, not one */
+  .cur-dot, .cur-ring {
+    position: fixed; top: 0; left: 0; z-index: 95;
+    pointer-events: none; border-radius: 9999px;
+    transform: translate(-50%, -50%);
+  }
+  .cur-dot  { width: 7px;  height: 7px;  background: #f9452d; }
+  .cur-ring { width: 36px; height: 36px; border: 1.5px solid rgba(249, 69, 45, .55);
+              transition: width .25s ease, height .25s ease, background-color .25s ease, border-color .25s ease; }
+  .cur-ring.grow { width: 58px; height: 58px; background: rgba(249, 69, 45, .12); border-color: rgba(249, 69, 45, .85); }
+
+  /* The carousel — transform, not scroll */
+  .h-track { display: flex; gap: 1.25rem; will-change: transform; }
+
+  /* Infinite Scrolling Marquee Strip */
+  .marquee-strip {
+    width: 100%;
+    overflow: hidden;
+    background-color: #0E0E11;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    cursor: default;
+    mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  }
+
+  .marquee-strip:hover .marquee-track,
+  .marquee-strip:focus-within .marquee-track {
+    animation-play-state: paused;
+  }
+
+  .marquee-track {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+    animation: marquee-slide 28s linear infinite;
+  }
+
+  @keyframes marquee-slide {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .marquee-strip {
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+    overflow-x: auto;
+  }
+
+  .marquee-track {
+    animation: none !important;
+    width: 100% !important;
+    justify-content: center;
+    transform: none !important;
+  }
+
+  .marquee-track-clone {
+    display: none !important;
   }
 }
