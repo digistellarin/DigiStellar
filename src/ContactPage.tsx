@@ -9,10 +9,10 @@ import {
   Instagram, 
   Linkedin, 
   Facebook, 
-  Youtube,
   MessageCircle
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import SEO from './components/SEO.tsx';
 
 export default function ContactPage({ 
   handleMouseEnter, 
@@ -31,6 +31,24 @@ export default function ContactPage({
 
   return (
     <div className="min-h-screen bg-bg text-white-soft pt-20">
+      <SEO 
+        title="Contact Us | Digistellar Digital Marketing Hyderabad"
+        description="Get in touch with Digistellar for digital marketing, SEO, Google Ads, website design and branding in Hyderabad. Call +91 99511 12341 or email hello@digistellar.in."
+        canonical="https://digistellar.in/contact"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "ContactPage",
+          "name": "Contact Digistellar",
+          "url": "https://digistellar.in/contact",
+          "description": "Contact Digistellar for digital marketing services in Hyderabad.",
+          "mainEntity": {
+            "@type": "ProfessionalService",
+            "name": "Digistellar Digital Marketing",
+            "telephone": "+91-99511-12341",
+            "email": "hello@digistellar.in"
+          }
+        }}
+      />
       <section className="px-[5vw] py-24">
         <div className="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20">
           {/* Contact Info */}
@@ -49,17 +67,17 @@ export default function ContactPage({
 
             <div className="space-y-8 mb-16">
               {[
-                { icon: <Mail />, title: 'Email Us', value: 'hello@digistellar.agency', link: 'mailto:hello@digistellar.agency' },
+                { icon: <Mail />, title: 'Email Us', value: 'hello@digistellar.in', link: 'mailto:hello@digistellar.in' },
                 { icon: <Phone />, title: 'Call Us', value: '+91 99511 12341', link: 'tel:+919951112341' },
                 { icon: <MessageCircle />, title: 'WhatsApp Us', value: '+91 76848 65330', link: 'https://wa.me/917684865330' },
-                { icon: <MapPin />, title: 'Visit Us', value: 'Hyderabad, Telangana', link: '#' }
+                { icon: <MapPin />, title: 'Visit Us', value: 'Hyderabad, Telangana', link: 'https://maps.google.com/?q=Hyderabad,Telangana' }
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-6 group">
                   <div className="w-14 h-14 bg-bg-secondary rounded-2xl flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white-soft transition-all duration-300">
                     {item.icon}
                   </div>
                   <div>
-                    <h4 className="font-display text-[0.85rem] font-bold tracking-[0.08em] uppercase text-muted mb-1">{item.title}</h4>
+                    <p className="font-display text-[0.85rem] font-bold tracking-[0.08em] uppercase text-muted mb-1">{item.title}</p>
                     <a 
                       href={item.link} 
                       className="text-xl font-medium hover:text-accent transition-colors"
@@ -74,19 +92,19 @@ export default function ContactPage({
             </div>
 
             <div>
-              <h4 className="font-display text-[0.85rem] font-bold tracking-[0.08em] uppercase text-muted mb-6">Follow Our Orbit</h4>
+              <p className="font-display text-[0.85rem] font-bold tracking-[0.08em] uppercase text-muted mb-6">Follow Our Orbit</p>
               <div className="flex gap-4">
                 {[
-                  { Icon: Instagram, link: 'https://www.instagram.com/digistellar_in/' },
-                  { Icon: Linkedin, link: 'https://www.linkedin.com/in/digistellar-in-528a57382/' },
-                  { Icon: Facebook, link: 'https://www.facebook.com/people/DigiStellar/61580498993824/' },
-                  { Icon: Youtube, link: 'https://www.youtube.com/' }
+                  { Icon: Instagram, link: 'https://www.instagram.com/digistellar_in/', label: 'Instagram' },
+                  { Icon: Linkedin, link: 'https://www.linkedin.com/in/digistellar-in-528a57382/', label: 'LinkedIn' },
+                  { Icon: Facebook, link: 'https://www.facebook.com/people/DigiStellar/61580498993824/', label: 'Facebook' }
                 ].map((item, i) => (
                   <a 
                     key={i} 
                     href={item.link} 
                     target="_blank" 
                     rel="noopener noreferrer" 
+                    aria-label={item.label}
                     className="w-12 h-12 bg-bg-secondary rounded-xl flex items-center justify-center text-muted hover:bg-accent hover:text-white-soft transition-all"
                     onMouseEnter={handleMouseEnter}
                     onMouseLeave={handleMouseLeave}
@@ -105,6 +123,7 @@ export default function ContactPage({
             transition={{ duration: 0.6 }}
             className="bg-bg-secondary p-10 md:p-14 rounded-[3rem] border border-border-soft relative"
           >
+            <h2 className="font-display text-2xl font-bold mb-6 text-white-soft">Send Us a Message</h2>
             <form
               action="https://formspree.io/f/xlgpkden"
               method="POST"

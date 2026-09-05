@@ -4,6 +4,13 @@ import { Routes, Route, Link, useLocation } from 'react-router-dom';
 import WorksPage from './WorksPage.tsx';
 import ServicesPage from './ServicesPage.tsx';
 import ContactPage from './ContactPage.tsx';
+import DigitalMarketingHyderabadPage from './pages/DigitalMarketingHyderabadPage.tsx';
+import SeoServicesHyderabadPage from './pages/SeoServicesHyderabadPage.tsx';
+import WebsiteDesignHyderabadPage from './pages/WebsiteDesignHyderabadPage.tsx';
+import SocialMediaHyderabadPage from './pages/SocialMediaHyderabadPage.tsx';
+import GoogleAdsHyderabadPage from './pages/GoogleAdsHyderabadPage.tsx';
+import BrandingHyderabadPage from './pages/BrandingHyderabadPage.tsx';
+import SEO from './components/SEO.tsx';
 import { 
   Search, 
   Megaphone, 
@@ -16,21 +23,20 @@ import {
   Instagram, 
   Linkedin, 
   Facebook, 
-  Youtube,
-  MapPin,
-  Mail,
-  Phone,
-  Menu,
-  X,
-  Lightbulb,
-  Target,
-  Rocket,
-  RefreshCcw,
-  Quote,
-  Plus,
-  Minus,
-  ChevronDown,
-  MessageCircle
+  MapPin, 
+  Mail, 
+  Phone, 
+  Menu, 
+  X, 
+  Lightbulb, 
+  Target, 
+  Rocket, 
+  RefreshCcw, 
+  Quote, 
+  Plus, 
+  Minus, 
+  ChevronDown, 
+  MessageCircle 
 } from 'lucide-react';
 
 export default function App() {
@@ -148,26 +154,84 @@ export default function App() {
         </Link>
         
         <ul className="hidden md:flex items-center gap-10 list-none">
-          {[
-            { name: 'Home', path: '/' },
-            { name: 'Services', path: '/services' },
-            { name: 'Portfolio', path: '/portfolio' }
-          ].map((item) => {
-            const isActive = location.pathname === item.path;
-            return (
-              <li key={item.name}>
-                <Link 
-                  to={item.path} 
-                  className={`text-[0.92rem] font-medium tracking-wide transition-all duration-300 relative group ${isActive ? 'text-accent' : 'text-muted hover:text-white-soft'}`}
-                  onMouseEnter={handleMouseEnter} 
-                  onMouseLeave={handleMouseLeave}
-                >
-                  {item.name}
-                  <span className={`absolute -bottom-1 left-0 h-0.5 bg-accent transition-all duration-300 ${isActive ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
-                </Link>
-              </li>
-            );
-          })}
+          <li>
+            <Link 
+              to="/" 
+              className={`text-[0.92rem] font-medium tracking-wide transition-all duration-300 relative group ${location.pathname === '/' ? 'text-accent' : 'text-muted hover:text-white-soft'}`}
+              onMouseEnter={handleMouseEnter} 
+              onMouseLeave={handleMouseLeave}
+            >
+              Home
+              <span className={`absolute -bottom-1 left-0 h-0.5 bg-accent transition-all duration-300 ${location.pathname === '/' ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
+            </Link>
+          </li>
+
+          {/* Services Dropdown */}
+          <li 
+            className="relative group"
+            onMouseEnter={handleMouseEnter} 
+            onMouseLeave={handleMouseLeave}
+          >
+            <Link 
+              to="/services" 
+              className={`text-[0.92rem] font-medium tracking-wide transition-all duration-300 flex items-center gap-1.5 relative ${location.pathname.includes('services') || location.pathname.includes('hyderabad') ? 'text-accent' : 'text-muted hover:text-white-soft'}`}
+            >
+              Services
+              <ChevronDown size={14} className="group-hover:rotate-180 transition-transform duration-200" />
+              <span className={`absolute -bottom-1 left-0 h-0.5 bg-accent transition-all duration-300 ${location.pathname.includes('services') || location.pathname.includes('hyderabad') ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
+            </Link>
+
+            <div className="absolute top-full -left-20 pt-4 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition-all duration-200 z-[120] w-[350px]">
+              <div className="bg-bg-secondary border border-border-soft rounded-2xl p-3 shadow-2xl backdrop-blur-xl">
+                <div className="px-3 py-1.5 border-b border-border-soft/60 mb-2">
+                  <p className="text-[0.68rem] uppercase font-bold text-accent tracking-wider">Hyderabad Specialized Services</p>
+                </div>
+                <div className="space-y-1">
+                  {[
+                    { name: 'Digital Marketing Services', path: '/digital-marketing-services-in-hyderabad', desc: 'Full-funnel SEO, ads & growth' },
+                    { name: 'SEO Services in Hyderabad', path: '/seo-services-in-hyderabad', desc: 'Technical & local Google rankings' },
+                    { name: 'Website Design Company', path: '/website-design-company-in-hyderabad', desc: 'Ultra-fast, high-converting websites' },
+                    { name: 'Social Media Marketing', path: '/social-media-marketing-hyderabad', desc: 'Reels, community & paid social' },
+                    { name: 'Google Ads Management', path: '/google-ads-management-hyderabad', desc: 'Search, Display & PMax PPC' },
+                    { name: 'Logo Design & Branding', path: '/logo-design-and-branding-hyderabad', desc: 'Visual identity & guidelines' }
+                  ].map((srv, idx) => (
+                    <Link
+                      key={idx}
+                      to={srv.path}
+                      className="block px-3 py-2 rounded-xl hover:bg-bg-tertiary transition-colors group/item"
+                    >
+                      <p className="text-xs font-semibold text-white-soft group-hover/item:text-accent transition-colors">
+                        {srv.name}
+                      </p>
+                      <p className="text-[0.72rem] text-muted">{srv.desc}</p>
+                    </Link>
+                  ))}
+                </div>
+                <div className="mt-2 pt-2 border-t border-border-soft/60 px-3 py-1">
+                  <Link
+                    to="/services"
+                    className="text-xs font-semibold text-accent hover:underline flex items-center justify-between"
+                  >
+                    <span>All Services Overview</span>
+                    <ArrowRight size={12} />
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <Link 
+              to="/portfolio" 
+              className={`text-[0.92rem] font-medium tracking-wide transition-all duration-300 relative group ${location.pathname === '/portfolio' ? 'text-accent' : 'text-muted hover:text-white-soft'}`}
+              onMouseEnter={handleMouseEnter} 
+              onMouseLeave={handleMouseLeave}
+            >
+              Portfolio
+              <span className={`absolute -bottom-1 left-0 h-0.5 bg-accent transition-all duration-300 ${location.pathname === '/portfolio' ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
+            </Link>
+          </li>
+
           <li>
             <Link 
               to="/contact" 
@@ -204,23 +268,37 @@ export default function App() {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: '100%' }}
             transition={{ type: 'spring', damping: 25, stiffness: 200 }}
-            className="fixed inset-0 z-[99] bg-bg flex flex-col items-center justify-center gap-10"
+            className="fixed inset-0 z-[99] bg-bg flex flex-col items-center justify-center p-6 overflow-y-auto"
           >
-            {[
-              { name: 'Home', path: '/' },
-              { name: 'Services', path: '/services' },
-              { name: 'Portfolio', path: '/portfolio' },
-              { name: 'Contact Us', path: '/contact' }
-            ].map((item) => (
-              <Link 
-                key={item.name} 
-                to={item.path} 
-                className={`font-display text-[2.2rem] font-bold transition-colors ${location.pathname === item.path ? 'text-accent' : 'text-white-soft hover:text-accent'}`}
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                {item.name}
-              </Link>
-            ))}
+            <div className="flex flex-col items-center gap-6 my-auto text-center">
+              {[
+                { name: 'Home', path: '/' },
+                { name: 'Services Overview', path: '/services' },
+                { name: 'Portfolio', path: '/portfolio' },
+                { name: 'Contact Us', path: '/contact' }
+              ].map((item) => (
+                <Link 
+                  key={item.name} 
+                  to={item.path} 
+                  className={`font-display text-[1.8rem] font-bold transition-colors ${location.pathname === item.path ? 'text-accent' : 'text-white-soft hover:text-accent'}`}
+                  onClick={() => setIsMobileMenuOpen(false)}
+                >
+                  {item.name}
+                </Link>
+              ))}
+
+              <div className="pt-4 border-t border-border-soft w-full max-w-xs text-center">
+                <p className="text-[0.7rem] uppercase font-bold text-accent tracking-widest mb-3">Specialized Hyderabad Pages</p>
+                <div className="flex flex-col gap-2 text-sm text-muted">
+                  <Link to="/digital-marketing-services-in-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Digital Marketing Hyderabad</Link>
+                  <Link to="/seo-services-in-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">SEO Services Hyderabad</Link>
+                  <Link to="/website-design-company-in-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Website Design Hyderabad</Link>
+                  <Link to="/social-media-marketing-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Social Media Marketing</Link>
+                  <Link to="/google-ads-management-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Google Ads Management</Link>
+                  <Link to="/logo-design-and-branding-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Logo & Branding Design</Link>
+                </div>
+              </div>
+            </div>
           </motion.div>
         )}
       </AnimatePresence>
@@ -264,6 +342,50 @@ export default function App() {
             setSelectedService={setSelectedService}
           />
         } />
+        
+        {/* Hyderabad Specialized SEO Landing Pages */}
+        <Route path="/digital-marketing-services-in-hyderabad" element={
+          <DigitalMarketingHyderabadPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+        <Route path="/seo-services-in-hyderabad" element={
+          <SeoServicesHyderabadPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+        <Route path="/website-design-company-in-hyderabad" element={
+          <WebsiteDesignHyderabadPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+        <Route path="/social-media-marketing-hyderabad" element={
+          <SocialMediaHyderabadPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+        <Route path="/google-ads-management-hyderabad" element={
+          <GoogleAdsHyderabadPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+        <Route path="/logo-design-and-branding-hyderabad" element={
+          <BrandingHyderabadPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
       </Routes>
 
       {/* Contact Modal */}
@@ -303,12 +425,12 @@ export default function App() {
                   <div className="space-y-6">
                     <div className="space-y-4">
                       <a 
-                        href="mailto:hello@digistellar.agency" 
+                        href="mailto:hello@digistellar.in" 
                         className="flex items-center gap-3 text-sm hover:text-white transition-colors"
                         onMouseEnter={handleMouseEnter}
                         onMouseLeave={handleMouseLeave}
                       >
-                        <Mail size={16} /> hello@digistellar.agency
+                        <Mail size={16} /> hello@digistellar.in
                       </a>
                       <a 
                         href="tel:+919951112341" 
@@ -332,15 +454,16 @@ export default function App() {
                       <p className="text-[0.7rem] uppercase tracking-widest font-bold mb-4 opacity-70">Follow Us</p>
                       <div className="flex gap-3">
                         {[
-                          { icon: <Instagram size={16} />, link: 'https://www.instagram.com/digistellar_in/' },
-                          { icon: <Linkedin size={16} />, link: 'https://www.linkedin.com/in/digistellar-in-528a57382/' },
-                          { icon: <Facebook size={16} />, link: 'https://www.facebook.com/people/DigiStellar/61580498993824/' }
+                          { icon: <Instagram size={16} />, link: 'https://www.instagram.com/digistellar_in/', label: 'Instagram' },
+                          { icon: <Linkedin size={16} />, link: 'https://www.linkedin.com/in/digistellar-in-528a57382/', label: 'LinkedIn' },
+                          { icon: <Facebook size={16} />, link: 'https://www.facebook.com/people/DigiStellar/61580498993824/', label: 'Facebook' }
                         ].map((social, i) => (
                           <a 
                             key={i} 
                             href={social.link} 
                             target="_blank" 
                             rel="noopener noreferrer"
+                            aria-label={social.label}
                             className="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center hover:bg-white/20 transition-all"
                             onMouseEnter={handleMouseEnter}
                             onMouseLeave={handleMouseLeave}
@@ -354,7 +477,7 @@ export default function App() {
                 </div>
                 
                 <div className="md:col-span-3 p-8">
-                  <h4 className="font-display text-xl font-bold mb-6 text-white-soft">Get Started</h4>
+                  <p className="font-display text-xl font-bold mb-6 text-white-soft">Get Started</p>
                   <form action="https://formspree.io/f/xlgpkden" method="POST" className="space-y-4">
                     <div className="space-y-1.5">
                       <label className="text-[0.75rem] text-muted uppercase tracking-wider font-semibold">Full Name</label>
@@ -532,6 +655,12 @@ function HomePage({
 
   return (
     <>
+      <SEO 
+        title="Digital Marketing Agency in Hyderabad | Digistellar"
+        description="Digistellar is a Hyderabad digital marketing agency building websites, SEO, and paid campaigns for growing businesses. One team for your website, your traffic, and your leads."
+        canonical="https://digistellar.in/"
+        ogImage="https://digistellar.in/og-image.jpg"
+      />
       {/* Hero Section */}
       <section id="home" className="min-h-screen flex items-center px-[5vw] pt-32 pb-20 relative overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.07)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.07)_1px,transparent_1px)] bg-[size:60px_60px] [mask-image:radial-gradient(ellipse_80%_70%_at_50%_50%,black_30%,transparent_100%)] opacity-60 pointer-events-none"></div>
@@ -652,12 +781,12 @@ function HomePage({
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-border-soft border border-border-soft rounded-[1.2rem] overflow-hidden">
           {[
-            { icon: <Search className="text-accent" />, title: 'SEO & Organic Growth', desc: 'Rank higher, get found faster. We build sustainable search authority through technical SEO, content, and authority signals.' },
-            { icon: <Megaphone className="text-accent" />, title: 'Paid Advertising', desc: 'Google, Meta, LinkedIn — precision campaigns that maximize every rupee of ad spend with relentless optimization.' },
-            { icon: <Smartphone className="text-accent" />, title: 'Social Media Management', desc: 'Content calendars, community building, and platform-native creative that converts followers into fans and fans into customers.' },
-            { icon: <Layout className="text-accent" />, title: 'Website Building', desc: 'High-performance, conversion-focused websites built with modern technologies to turn visitors into loyal customers.' },
-            { icon: <Palette className="text-accent" />, title: 'Brand Identity & Design', desc: 'Logos, visual systems, and brand guidelines that make your company impossible to forget — across every touchpoint.' },
-            { icon: <PenTool className="text-accent" />, title: 'Content Marketing', desc: 'Blogs, video, email sequences, and thought leadership that build trust at scale and attract the right audiences.' }
+            { icon: <Search className="text-accent" />, title: 'SEO & Organic Growth', path: '/seo-services-in-hyderabad', desc: 'Rank higher, get found faster. We build sustainable search authority through technical SEO, content, and authority signals.' },
+            { icon: <Megaphone className="text-accent" />, title: 'Paid Advertising', path: '/google-ads-management-hyderabad', desc: 'Google, Meta, LinkedIn — precision campaigns that maximize every rupee of ad spend with relentless optimization.' },
+            { icon: <Smartphone className="text-accent" />, title: 'Social Media Management', path: '/social-media-marketing-hyderabad', desc: 'Content calendars, community building, and platform-native creative that converts followers into fans and fans into customers.' },
+            { icon: <Layout className="text-accent" />, title: 'Website Building', path: '/website-design-company-in-hyderabad', desc: 'High-performance, conversion-focused websites built with modern technologies to turn visitors into loyal customers.' },
+            { icon: <Palette className="text-accent" />, title: 'Brand Identity & Design', path: '/logo-design-and-branding-hyderabad', desc: 'Logos, visual systems, and brand guidelines that make your company impossible to forget — across every touchpoint.' },
+            { icon: <PenTool className="text-accent" />, title: 'Full-Funnel Digital Marketing', path: '/digital-marketing-services-in-hyderabad', desc: 'Integrated growth programs driving customer acquisition, local search authority, and high-intent inbound enquiries.' }
           ].map((service, i) => (
             <motion.div 
               key={i}
@@ -665,17 +794,34 @@ function HomePage({
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="bg-bg p-10 relative group overflow-hidden hover:bg-bg-secondary transition-colors cursor-pointer"
-              onClick={() => openContactModal(service.title)}
+              className="bg-bg p-10 relative group overflow-hidden hover:bg-bg-secondary transition-colors flex flex-col justify-between"
               onMouseEnter={handleMouseEnter} 
               onMouseLeave={handleMouseLeave}
             >
-              <div className="absolute top-0 left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-400"></div>
-              <div className="w-12 h-12 bg-[rgba(249,69,45,0.12)] rounded-xl flex items-center justify-center mb-6 text-xl">
-                {service.icon}
+              <div>
+                <div className="absolute top-0 left-0 right-0 h-0.5 bg-accent scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-400"></div>
+                <div className="w-12 h-12 bg-[rgba(249,69,45,0.12)] rounded-xl flex items-center justify-center mb-6 text-xl">
+                  {service.icon}
+                </div>
+                <h3 className="font-display text-xl font-bold mb-3">{service.title}</h3>
+                <p className="text-muted text-[0.9rem] leading-[1.7] mb-6">{service.desc}</p>
               </div>
-              <h3 className="font-display text-xl font-bold mb-3">{service.title}</h3>
-              <p className="text-muted text-[0.9rem] leading-[1.7]">{service.desc}</p>
+
+              <div className="pt-4 border-t border-border-soft flex items-center justify-between">
+                <Link
+                  to={service.path}
+                  className="text-accent text-xs font-bold uppercase tracking-wider inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform"
+                >
+                  Explore Service <ArrowRight size={14} />
+                </Link>
+                <button
+                  type="button"
+                  onClick={() => openContactModal(service.title)}
+                  className="text-xs text-muted hover:text-white-soft underline"
+                >
+                  Get Quote
+                </button>
+              </div>
             </motion.div>
           ))}
         </div>
@@ -757,7 +903,8 @@ function HomePage({
           >
             <img 
               src="https://res.cloudinary.com/dxsj2kcwu/image/upload/v1766749040/ddcv-01_lfjoyu.png" 
-              alt="Featured Work Vertical" 
+              alt="Brand campaign and visual strategy creative for growing Hyderabad businesses" 
+              loading="lazy"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
@@ -775,7 +922,8 @@ function HomePage({
           >
             <img 
               src="https://res.cloudinary.com/dxsj2kcwu/image/upload/v1766746819/Untitled_design_57_ltpfob.png" 
-              alt="Featured Work Square 1" 
+              alt="Social media management and advertising creative design by Digistellar" 
+              loading="lazy"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
@@ -793,7 +941,8 @@ function HomePage({
           >
             <img 
               src="https://res.cloudinary.com/dxsj2kcwu/image/upload/v1766747126/Untitled_design_59_hzsxxl.png" 
-              alt="Featured Work Square 2" 
+              alt="Paid digital advertising and conversion campaign design showcase" 
+              loading="lazy"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
@@ -971,8 +1120,8 @@ function HomePage({
               
               <div className="space-y-5">
                 {[
-                  { icon: <MapPin size={18} />, text: 'Hyderabad, Telangana, India', link: '#' },
-                  { icon: <Mail size={18} />, text: 'hello@digistellar.agency', link: 'mailto:hello@digistellar.agency' },
+                  { icon: <MapPin size={18} />, text: 'Hyderabad, Telangana, India', link: 'https://maps.google.com/?q=Hyderabad,Telangana' },
+                  { icon: <Mail size={18} />, text: 'hello@digistellar.in', link: 'mailto:hello@digistellar.in' },
                   { icon: <Phone size={18} />, text: '+91 99511 12341', link: 'tel:+919951112341' },
                   { icon: <MessageCircle size={18} />, text: '+91 76848 65330', link: 'https://wa.me/917684865330' }
                 ].map((detail, i) => (
@@ -993,16 +1142,16 @@ function HomePage({
               
               <div className="mt-10 flex gap-3 relative z-30">
                 {[
-                  { icon: <Instagram size={18} />, link: 'https://www.instagram.com/digistellar_in/' },
-                  { icon: <Linkedin size={18} />, link: 'https://www.linkedin.com/in/digistellar-in-528a57382/' },
-                  { icon: <Facebook size={18} />, link: 'https://www.facebook.com/people/DigiStellar/61580498993824/' },
-                  { icon: <Youtube size={18} />, link: 'https://www.youtube.com/' }
+                  { icon: <Instagram size={18} />, link: 'https://www.instagram.com/digistellar_in/', label: 'Instagram' },
+                  { icon: <Linkedin size={18} />, link: 'https://www.linkedin.com/in/digistellar-in-528a57382/', label: 'LinkedIn' },
+                  { icon: <Facebook size={18} />, link: 'https://www.facebook.com/people/DigiStellar/61580498993824/', label: 'Facebook' }
                 ].map((social, i) => (
                   <a 
                     key={i} 
                     href={social.link} 
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label={social.label}
                     className="w-8.5 h-8.5 bg-surface border border-border-soft rounded-lg flex items-center justify-center text-muted hover:border-accent hover:text-accent transition-all"
                     onMouseEnter={handleMouseEnter} 
                     onMouseLeave={handleMouseLeave}
@@ -1073,16 +1222,16 @@ function HomePage({
             <p className="text-muted text-[0.85rem] leading-[1.6] mb-6">Elevating brands from earth to orbit — through strategy, creativity, and data-driven marketing.</p>
             <div className="flex gap-4">
               {[
-                { Icon: Instagram, link: 'https://www.instagram.com/digistellar_in/' },
-                { Icon: Linkedin, link: 'https://www.linkedin.com/in/digistellar-in-528a57382/' },
-                { Icon: Facebook, link: 'https://www.facebook.com/people/DigiStellar/61580498993824/' },
-                { Icon: Youtube, link: 'https://www.youtube.com/' }
+                { Icon: Instagram, link: 'https://www.instagram.com/digistellar_in/', label: 'Instagram' },
+                { Icon: Linkedin, link: 'https://www.linkedin.com/in/digistellar-in-528a57382/', label: 'LinkedIn' },
+                { Icon: Facebook, link: 'https://www.facebook.com/people/DigiStellar/61580498993824/', label: 'Facebook' }
               ].map((item, i) => (
                 <a 
                   key={i} 
                   href={item.link} 
                   target="_blank" 
                   rel="noopener noreferrer" 
+                  aria-label={item.label}
                   className="w-9 h-9 bg-bg rounded-lg flex items-center justify-center text-muted hover:bg-accent hover:text-white-soft transition-all"
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}
@@ -1094,7 +1243,7 @@ function HomePage({
           </div>
           
           <div>
-            <h4 className="font-display text-[0.85rem] font-bold tracking-[0.08em] uppercase text-muted mb-4">Navigation</h4>
+            <p className="font-display text-[0.85rem] font-bold tracking-[0.08em] uppercase text-muted mb-4">Navigation</p>
             <ul className="flex flex-col gap-2">
               <li><Link to="/" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Home</Link></li>
               <li><Link to="/services" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Services</Link></li>
@@ -1104,21 +1253,23 @@ function HomePage({
           </div>
 
           <div>
-            <h4 className="font-display text-[0.85rem] font-bold tracking-[0.08em] uppercase text-muted mb-4">Services</h4>
+            <p className="font-display text-[0.85rem] font-bold tracking-[0.08em] uppercase text-muted mb-4">Hyderabad Services</p>
             <ul className="flex flex-col gap-2">
-              <li><Link to="/services" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">SEO & Growth</Link></li>
-              <li><Link to="/services" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Paid Ads</Link></li>
-              <li><Link to="/services" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Social Media</Link></li>
-              <li><Link to="/services" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Brand Design</Link></li>
+              <li><Link to="/digital-marketing-services-in-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Digital Marketing</Link></li>
+              <li><Link to="/seo-services-in-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">SEO Services</Link></li>
+              <li><Link to="/website-design-company-in-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Website Design</Link></li>
+              <li><Link to="/social-media-marketing-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Social Media Marketing</Link></li>
+              <li><Link to="/google-ads-management-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Google Ads Management</Link></li>
+              <li><Link to="/logo-design-and-branding-hyderabad" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Logo Design & Branding</Link></li>
             </ul>
           </div>
 
           <div>
-            <h4 className="font-display text-[0.85rem] font-bold tracking-[0.08em] uppercase text-muted mb-4">Legal</h4>
+            <p className="font-display text-[0.85rem] font-bold tracking-[0.08em] uppercase text-muted mb-4">Legal</p>
             <ul className="flex flex-col gap-2">
-              <li><a href="#" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Privacy Policy</a></li>
-              <li><a href="#" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Terms of Service</a></li>
-              <li><a href="#" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Cookie Policy</a></li>
+              <li><Link to="/contact" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Privacy Policy</Link></li>
+              <li><Link to="/contact" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Terms of Service</Link></li>
+              <li><Link to="/contact" className="text-muted text-[0.88rem] hover:text-white-soft transition-colors">Cookie Policy</Link></li>
             </ul>
           </div>
         </div>
