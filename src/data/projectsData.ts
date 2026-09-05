@@ -9,6 +9,9 @@ export interface ProjectData {
   slug: string;
   client: string;
   title: string;
+  metaTitle?: string;
+  metaDescription?: string;
+  h1?: string;
   tag: string;
   category: string;
   filterCategories: string[];
@@ -30,6 +33,9 @@ export interface ProjectData {
   technicalApproach: string;
   screenshots: ProjectScreenshot[];
   outcome: string;
+  whatThisDemonstrates?: string;
+  relatedServices?: { name: string; path: string }[];
+  relatedProjects?: { name: string; slug: string; desc: string }[];
   prevSlug: string;
   nextSlug: string;
 }
@@ -38,55 +44,70 @@ export const projectsData: ProjectData[] = [
   {
     slug: 'cravio-food-delivery-platform',
     client: 'Cravio',
-    title: 'Cravio — Multi-City Food Delivery Platform & Operations Console',
-    tag: 'Web Development · Admin Dashboard',
+    title: 'Cravio — Food Delivery Platform Case Study | Digistellar',
+    metaTitle: 'Cravio — Food Delivery Platform Case Study | Digistellar',
+    metaDescription: 'How we built Cravio: a multi-city food delivery platform with a full operations console — live order tracking, per-city reporting, payments and settlements.',
+    h1: 'Cravio',
+    tag: 'Web Development · Operations Console · SaaS',
     category: 'Admin Dashboards',
     filterCategories: ['Web Development', 'Admin Dashboards'],
-    oneLine: 'A complete three-sided food delivery platform featuring an internal multi-city operations management console.',
-    summary: 'A complete food delivery platform — customer-facing frontend architecture plus a full internal operations console for multi-city dispatch, merchant management, and financial settlements.',
+    oneLine: 'How we built Cravio: a multi-city food delivery platform with a full operations console — live order tracking, per-city reporting, payments and settlements.',
+    summary: 'How we built Cravio: a multi-city food delivery platform with a full operations console — live order tracking, per-city reporting, payments and settlements.',
     liveUrl: 'https://cravio-admin.vercel.app/',
     imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225231.png',
-    industry: 'Food Tech & On-Demand Logistics',
-    scope: 'Full-Stack Web App, Operations Dashboard, City-Scoped RBAC',
-    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Role-Based Access Control (RBAC)'],
+    industry: 'Food Tech, On-Demand Logistics & Marketplace Platforms',
+    scope: 'Full-Stack Architecture, Customer Frontend, Multi-City Operations Console, RBAC & Financial Settlements',
+    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Server-Side Rendering (SSR)', 'Role-Based Access Control (RBAC)', 'REST APIs'],
     year: '2025 – 2026',
     overview: [
-      'Cravio operates in the competitive on-demand food delivery space across multiple Indian metropolitan zones. Delivering food on demand requires coordinating three distinct stakeholders in real time: hungry customers ordering meals, restaurant kitchens preparing dishes, and delivery partners navigating traffic.',
-      'The company required a centralized, role-protected operational console capable of managing orders, monitoring driver availability, auditing restaurant menus, tracking refunds, and settling payments across various operating regions without operational lag.',
-      'Digistellar engineered the full administrative console for Cravio, establishing role-scoped and city-scoped staff access so dispatchers, city heads, and accounting personnel operate with precision across Pune, Mumbai, Delhi NCR, and Chennai.'
+      'Cravio is a food delivery platform operating across four cities. Unlike a single-audience website, it is a three-sided marketplace: customers ordering food, restaurants receiving and fulfilling those orders, and delivery partners moving between them. Each side needs a different interface, and all three need to stay in sync in real time.',
+      'We built the customer-facing frontend, the backend services underneath it, and the internal operations console the team uses to run the business day to day.',
+      'In high-velocity urban logistics, managing on-demand meal delivery is not merely about presenting digital menus. It requires orchestrating time-sensitive dispatches, monitoring rider availability across zones, resolving payment authorization hiccups, and keeping accounting ledgers synchronized. Digistellar engineered the centralized architecture that makes multi-city operations sustainable.'
     ],
-    challenge: 'Managing high-velocity food delivery requires immediate operational visibility. When an order encounters payment failures or delivery delays, support teams cannot afford to search through disorganized databases. The platform needed instant data filtering, city-specific partitioning, keyboard-first navigation for power users, and transparent settlement pipelines.',
+    challenge: 'A food delivery business does not fail because the ordering screen looks wrong. It fails in the operational gaps — an order stuck between kitchen and driver, a payment that silently failed, a city quietly running a cancellation rate nobody noticed until the month closed. The requirement was an internal console that surfaces problems while they are still fixable, not a dashboard that reports them afterwards.',
     whatWeBuilt: {
       frontend: [
-        'High-density, responsive operational dashboard with live status indicators and dark-mode optimization for dispatch operators',
-        'Global search bar supporting hotkeys (CMD+K / CTRL+K) to rapidly lookup orders, customer profiles, and restaurant partners',
-        'Interactive 14-day revenue charting displaying net figures factoring in cancellations and refund adjustments',
-        'City-level performance comparison tables ranking net volume, cancellations, and driver turnaround across active zones'
+        'Live operations dashboard: Real-time orders currently in flight, orders today, revenue today, average delivery time, cancellation rate and drivers online — each accompanied by historical trend context so a number can be immediately assessed as healthy or abnormal at a glance.',
+        'A "needs attention" queue: The dashboard\'s most critical element. Rather than forcing staff to hunt through disparate logs and reports, it actively aggregates and bubbles up what is currently wrong — failed payments, delayed kitchen confirmations, and stalled orders — as an actionable, high-priority triage list.',
+        'Operations modules: Deep administrative tooling for Orders, Customers, Restaurants, Food Catalog, and Delivery Partners, each equipped with instant keyword search, contextual filtering, and detailed status timelines.',
+        'Global search bar: Omnipresent keyboard-driven search (CMD+K / CTRL+K) spanning orders, customers, and restaurants, allowing support and dispatch agents to access records in under two seconds.'
       ],
       backend: [
-        'Role-Based Access Control (RBAC) scoping operations personnel to their assigned city and functional permission level',
-        'Needs Attention triage queue surfacing stuck payments, unassigned deliveries, and delayed restaurant acceptance',
-        'Menu & catalog management module allowing direct updates to restaurant availability, pricing, and operating hours',
-        'Driver allocation status monitor displaying online/offline counts, active delivery assignments, and shift activity'
+        'Finance & Settlements: Automated reconciliation pipelines for restaurant payouts, refund debits, and failed-payment recovery. Platform revenue is reported net of customer refunds, because gross revenue on a delivery platform with cancellations is a dangerously misleading metric to steer operations with.',
+        'Per-city reporting: Granular performance segmentation breaking down orders, net revenue, cancellation percentages, and average turnaround times across Pune, Mumbai, Delhi NCR, and Chennai — giving leadership immediate clarity on which territory is thriving and which requires dispatch intervention.',
+        'Role and city scoped access (RBAC): Hardened authentication where staff sign in and access strictly what their operational role and assigned metropolitan geography permit. A regional city manager in Pune cannot view or alter Chennai\'s financial payouts. Scoping is enforced at the data layer rather than just cosmetically hidden in the UI.',
+        'Growth & moderation tools: Integrated modules for Marketing campaigns, operational analytics, and customer Reviews & Ratings moderation to safeguard platform trust.'
       ],
       modules: [
-        { name: 'Dashboard', desc: 'Real-time order throughput, active orders, revenue today, average delivery turnaround, cancellation tracking, and active driver counts.' },
-        { name: 'Operations', desc: 'Comprehensive management views for Orders, Customers, Restaurants, Food Catalog, and Delivery Partners.' },
-        { name: 'Growth', desc: 'Marketing campaign controls, performance analytics, and customer review & rating moderation.' },
-        { name: 'Finance & Settlements', desc: 'Payment status auditing, merchant settlement reconciliations, and payout management.' },
-        { name: 'Multi-City Reporting', desc: 'City-specific breakdowns evaluating Pune, Mumbai, Delhi NCR, and Chennai performance metrics.' }
+        { name: 'Live Operations Dashboard', desc: 'Active orders in flight, daily volume, net revenue, delivery turnaround benchmarks, real-time driver availability, and system trend indicators.' },
+        { name: 'Needs Attention Queue', desc: 'Automated triage prioritizing stalled orders, unconfirmed kitchen tickets, and payment gateway drops before they escalate to customer complaints.' },
+        { name: 'Operations Modules', desc: 'Unified management for Orders, Customers, Restaurants, Food Catalog, and Delivery Partners with deep inspection views.' },
+        { name: 'Finance & Merchant Settlements', desc: 'Restaurant partner payouts, commission accounting, net revenue auditing after refund subtractions, and failed transaction tracking.' },
+        { name: 'Per-City Regional Reporting', desc: 'Isolated telemetry evaluating Pune, Mumbai, Delhi NCR, and Chennai order volume, turnaround speed, and regional profitability.' },
+        { name: 'Role-Based Access Control (RBAC)', desc: 'City-scoped data boundaries and role permissions implemented securely at the service layer.' },
+        { name: 'Growth & Moderation Tools', desc: 'Promotional discount campaigns, review verification, driver ratings, and customer retention metrics.' },
+        { name: 'Global Command Bar', desc: 'Instant hotkey search (CMD+K) accelerating dispatcher workflows across hundreds of daily operational records.' }
       ]
     },
-    technicalApproach: 'Built on Next.js and React for rapid state hydration and server-rendered data structures. The UI utilizes strict component modularity, ensuring that data-heavy tables and analytical charts render smoothly without blocking main thread responsiveness. City filters and role permissions are enforced at the layout boundary to prevent unauthorized data exposure across regional teams.',
+    technicalApproach: 'Built on Next.js and React with server-side rendering, so the console loads fast even on the slower cellular and hotspot connections field staff often work from. Twelve distinct modules share one design system, so a new section looks and behaves like every existing one and staff do not have to relearn the interface. Authentication is role-based with city-level scoping applied at the data layer rather than hidden in the UI — the correct place for it, since hiding a menu item is not access control.',
     screenshots: [
       {
-        title: 'Operations Overview Dashboard',
-        caption: 'Live metrics overview featuring order counts, revenue today, cancellation rates, active drivers, and the automated Needs Attention queue.',
+        title: 'Cravio Multi-City Operations Console',
+        caption: 'Central operations command center featuring real-time orders, net revenue analytics, delivery turnaround telemetry, and the live Needs Attention triage queue.',
         imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225231.png',
         type: 'admin'
       }
     ],
-    outcome: 'Cravio operations teams can now monitor live order lifecycles across multiple cities, immediately resolve stuck tickets in the Needs Attention queue, and reconcile restaurant merchant settlements without manual spreadsheet workflows.',
+    outcome: 'Cravio\'s team runs a multi-city operation from one interface — tracking live orders, catching failed payments the day they happen, settling restaurant payouts, and comparing city performance without exporting anything to a spreadsheet.',
+    whatThisDemonstrates: 'Most agency portfolios contain brochure websites. This is an operational platform with real financial flows, live data, multi-tenant access control and reporting a business makes decisions on. If you need something closer to software than to a website, this is the relevant reference.',
+    relatedServices: [
+      { name: 'Website Design & Custom Web Development', path: '/website-design-and-development' },
+      { name: 'Transparent Web Development & Application Pricing', path: '/pricing' }
+    ],
+    relatedProjects: [
+      { name: 'Reymedic Healthcare', slug: 'reymedic', desc: 'Server-rendered corporate healthcare and medical supplies catalog.' },
+      { name: 'Rapid Care Pharma', slug: 'rapid-care-pharma', desc: 'Corporate pharmaceutical formulations and commercial inquiry portal.' }
+    ],
     prevSlug: 'rapid-care-pharma',
     nextSlug: 'reymedic'
   },
@@ -135,6 +156,16 @@ export const projectsData: ProjectData[] = [
       }
     ],
     outcome: 'Institutional buyers and regional hospital procurement officers can now inspect verified pharmaceutical product catalogs and initiate bulk supply inquiries with complete trust in Reymedic’s regulatory standards.',
+    whatThisDemonstrates: 'A high-credibility, server-rendered pharmaceutical catalog that combines instantaneous mobile loading speed with structured schema markup for search engines and direct RFQ procurement conversion.',
+    relatedServices: [
+      { name: 'Website Design & Custom Web Development', path: '/website-design-and-development' },
+      { name: 'Website Design Cost in India Guide', path: '/website-design-cost' },
+      { name: 'Transparent Web Design Pricing', path: '/pricing' }
+    ],
+    relatedProjects: [
+      { name: 'Rapid Care Pharma', slug: 'rapid-care-pharma', desc: 'Corporate pharmaceutical formulations and commercial distributor inquiry portal.' },
+      { name: 'Cravio Operations Console', slug: 'cravio-food-delivery-platform', desc: 'Multi-city on-demand food delivery platform & administrative console.' }
+    ],
     prevSlug: 'cravio-food-delivery-platform',
     nextSlug: 'websynix'
   },
@@ -278,6 +309,16 @@ export const projectsData: ProjectData[] = [
       }
     ],
     outcome: 'Stockists, pharmacists, and medical distributors can now review Rapid Care Pharma’s therapeutic scope online and initiate direct commercial orders with dedicated sales representatives.',
+    whatThisDemonstrates: 'A focused, mobile-first corporate showcase that establishes immediate pharmaceutical credibility, clean dosage composition browsing, and friction-free commercial trade inquiries.',
+    relatedServices: [
+      { name: 'Website Design & Development Services', path: '/website-design-and-development' },
+      { name: 'Website Design Cost in India', path: '/website-design-cost' },
+      { name: 'Pricing Overview', path: '/pricing' }
+    ],
+    relatedProjects: [
+      { name: 'Reymedic Healthcare', slug: 'reymedic', desc: 'Server-rendered corporate healthcare and medical supplies catalog.' },
+      { name: 'Cravio Operations Console', slug: 'cravio-food-delivery-platform', desc: 'Multi-city on-demand food delivery platform & administrative console.' }
+    ],
     prevSlug: 'satyanarayan-group-of-institutions',
     nextSlug: 'cravio-food-delivery-platform'
   }

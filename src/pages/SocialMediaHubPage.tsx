@@ -85,50 +85,50 @@ export default function SocialMediaHubPage({ handleMouseEnter, handleMouseLeave,
         'mainEntity': [
           {
             '@type': 'Question',
-            'name': 'How much do social media marketing services cost per month?',
+            'name': 'How much does social media marketing cost?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Monthly retainers typically range from ₹18,000 to ₹35,000 for focused organic content calendars and community management, and ₹40,000 to ₹75,000+ for multi-platform retainers that include short-form video Reels production, creator editing, and paid Meta ad campaigns.'
+              'text': 'Retainers start at ₹15,000/month for organic content (design, copy, and scheduling for 12–15 posts/month). If you include paid Meta ad management, it\'s typically ₹25,000–₹40,000/month depending on ad spend and how much video content you need.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Which social media platform is best suited for my business?',
+            'name': 'Which platforms should my business be on?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'B2C and lifestyle brands (healthcare, food, fashion, retail, fitness, real estate) thrive on Instagram and Facebook through visual Reels and local targeting. B2B, industrial, software, and consulting firms generate the highest qualified pipeline on LinkedIn through founder thought leadership and case study breakdowns.'
+              'text': 'For most B2B businesses in India: LinkedIn and WhatsApp. For consumer brands, food, fashion, retail, and local services: Instagram and Facebook. You almost certainly don\'t need to be on Twitter/X or Pinterest unless your specific audience is there. Two platforms done well always beats five done badly.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'How many posts and reels do you publish per month?',
+            'name': 'Do you make videos and reels?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Our typical retainers deliver between 12 and 20 high-quality content pieces per month, strategically divided between high-retention video Reels, informative carousel graphics, and single-image announcements. We prioritize substantive engagement over spamming low-value posts.'
+              'text': 'Yes. Short-form video (Reels) is where almost all organic reach on Instagram currently comes from. We script, edit, and caption video content. You provide raw footage of your work or your team; we turn it into finished content.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Do you design all the graphics and write the post captions?',
+            'name': 'Do you run paid Meta ads as well as organic posts?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. Digistellar provides complete end-to-end creative production: custom graphic design, copywriting, hashtag research, video editing, voiceover sync, and story design. Everything is approved via a shared monthly calendar before scheduling.'
+              'text': 'Yes. Organic social builds credibility for people who are already looking at you; paid social finds new people who don\'t know you yet. For most businesses, the combination works best.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Do you handle paid social ads alongside organic management?',
+            'name': 'Do I have to approve posts before they go out?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. We manage paid Meta advertising (Facebook and Instagram Ads) including audience targeting, pixel tracking, retargeting funnels, and creative A/B testing to turn top-performing organic posts into lead-generating paid assets.'
+              'text': 'Yes. We work from a monthly content calendar shared with you in advance. Nothing gets published without your sign-off.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Do you manage social media accounts for overseas businesses?',
+            'name': 'How do you measure social media success?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. We manage social media profiles for international clients in North America, the UK, Europe, Australia, and the Middle East, aligning publishing times with local target audience active hours.'
+              'text': 'Follower count is a vanity metric. We measure reach, engagement from actual prospective customers (not bot comments), and clicks through to your website or WhatsApp. For paid campaigns, we measure cost per lead.'
             }
           }
         ]
@@ -585,28 +585,29 @@ export default function SocialMediaHubPage({ handleMouseEnter, handleMouseLeave,
         <div className="space-y-4 max-w-4xl">
           {[
             {
-              q: 'How much do social media marketing services cost per month?',
-              a: 'Monthly retainers typically range from ₹18,000 to ₹35,000 for focused organic content calendars and community management, and ₹40,000 to ₹75,000+ for multi-platform retainers that include short-form video Reels production, creator editing, and paid Meta ad campaigns.'
+              q: 'How much does social media marketing cost?',
+              a: 'Retainers start at ₹15,000/month for organic content (design, copy, and scheduling for 12–15 posts/month). If you include paid Meta ad management, it\'s typically ₹25,000–₹40,000/month depending on ad spend and how much video content you need.',
+              link: { text: 'Full pricing is on our pricing page.', to: '/pricing' }
             },
             {
-              q: 'Which social media platform is best suited for my business?',
-              a: 'B2C and lifestyle brands (healthcare, food, fashion, retail, fitness, real estate) thrive on Instagram and Facebook through visual Reels and local targeting. B2B, industrial, software, and consulting firms generate the highest qualified pipeline on LinkedIn through founder thought leadership and case study breakdowns.'
+              q: 'Which platforms should my business be on?',
+              a: 'For most B2B businesses in India: LinkedIn and WhatsApp. For consumer brands, food, fashion, retail, and local services: Instagram and Facebook. You almost certainly don\'t need to be on Twitter/X or Pinterest unless your specific audience is there. Two platforms done well always beats five done badly.'
             },
             {
-              q: 'How many posts and reels do you publish per month?',
-              a: 'Our typical retainers deliver between 12 and 20 high-quality content pieces per month, strategically divided between high-retention video Reels, informative carousel graphics, and single-image announcements. We prioritize substantive engagement over spamming low-value posts.'
+              q: 'Do you make videos and reels?',
+              a: 'Yes. Short-form video (Reels) is where almost all organic reach on Instagram currently comes from. We script, edit, and caption video content. You provide raw footage of your work or your team; we turn it into finished content.'
             },
             {
-              q: 'Do you design all the graphics and write the post captions?',
-              a: 'Yes. Digistellar provides complete end-to-end creative production: custom graphic design, copywriting, hashtag research, video editing, voiceover sync, and story design. Everything is approved via a shared monthly calendar before scheduling.'
+              q: 'Do you run paid Meta ads as well as organic posts?',
+              a: 'Yes. Organic social builds credibility for people who are already looking at you; paid social finds new people who don\'t know you yet. For most businesses, the combination works best.'
             },
             {
-              q: 'Do you handle paid social ads alongside organic management?',
-              a: 'Yes. We manage paid Meta advertising (Facebook and Instagram Ads) including audience targeting, pixel tracking, retargeting funnels, and creative A/B testing to turn top-performing organic posts into lead-generating paid assets.'
+              q: 'Do I have to approve posts before they go out?',
+              a: 'Yes. We work from a monthly content calendar shared with you in advance. Nothing gets published without your sign-off.'
             },
             {
-              q: 'Do you manage social media accounts for overseas businesses?',
-              a: 'Yes. We manage social media profiles for international clients in North America, the UK, Europe, Australia, and the Middle East, aligning publishing times with local target audience active hours.'
+              q: 'How do you measure social media success?',
+              a: 'Follower count is a vanity metric. We measure reach, engagement from actual prospective customers (not bot comments), and clicks through to your website or WhatsApp. For paid campaigns, we measure cost per lead.'
             }
           ].map((faq, i) => (
             <div
@@ -623,11 +624,35 @@ export default function SocialMediaHubPage({ handleMouseEnter, handleMouseLeave,
               </button>
               {openFaq === i && (
                 <div className="px-5 sm:px-6 pb-6 text-sm sm:text-base text-muted leading-relaxed border-t border-border-soft/60 pt-4">
-                  {faq.a}
+                  <p>{faq.a}</p>
+                  {faq.link && (
+                    <div className="mt-3">
+                      <Link to={faq.link.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-sm">
+                        <span>{faq.link.text}</span>
+                        <ArrowRight size={13} />
+                      </Link>
+                    </div>
+                  )}
                 </div>
               )}
             </div>
           ))}
+        </div>
+
+        {/* Social Media Case Studies Linkage */}
+        <div className="mt-8 p-6 rounded-2xl bg-bg-secondary border border-border-soft max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Brand Experiences</div>
+            <div className="text-sm font-semibold text-white-soft">
+              See consumer engagement platforms like <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Cravio Multi-City</Link> and institutional portals like <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic</Link>.
+            </div>
+          </div>
+          <Link
+            to="/portfolio"
+            className="px-4 py-2 rounded-xl text-xs font-semibold bg-bg border border-border-soft text-white-soft hover:border-accent transition-all shrink-0"
+          >
+            Explore Case Studies →
+          </Link>
         </div>
       </section>
 

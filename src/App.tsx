@@ -16,11 +16,15 @@ import WebsiteDesignHubPage from './pages/WebsiteDesignHubPage.tsx';
 import SocialMediaHubPage from './pages/SocialMediaHubPage.tsx';
 import GoogleAdsHubPage from './pages/GoogleAdsHubPage.tsx';
 import BrandingHubPage from './pages/BrandingHubPage.tsx';
+import PricingPage from './pages/PricingPage.tsx';
+import WebsiteDesignCostPage from './pages/WebsiteDesignCostPage.tsx';
+import SeoPackagesPricingPage from './pages/SeoPackagesPricingPage.tsx';
 import LeadPopup from './components/LeadPopup.tsx';
 import SEO from './components/SEO.tsx';
 import HomePage from './pages/HomePage.tsx';
 import PortfolioGridPage from './pages/PortfolioGridPage.tsx';
 import CaseStudyDetailPage from './pages/CaseStudyDetailPage.tsx';
+import NotFoundPage from './pages/NotFoundPage.tsx';
 import Footer from './components/Footer.tsx';
 import StickyWhatsApp from './components/StickyWhatsApp.tsx';
 import { 
@@ -252,6 +256,18 @@ export default function App() {
 
           <li>
             <Link 
+              to="/pricing" 
+              className={`text-[0.92rem] font-medium tracking-wide transition-all duration-300 relative group ${location.pathname === '/pricing' ? 'text-accent' : 'text-muted hover:text-white-soft'}`}
+              onMouseEnter={handleMouseEnter} 
+              onMouseLeave={handleMouseLeave}
+            >
+              Pricing
+              <span className={`absolute -bottom-1 left-0 h-0.5 bg-accent transition-all duration-300 ${location.pathname.startsWith('/pricing') || location.pathname === '/website-design-cost' || location.pathname === '/seo-packages-and-pricing' ? 'w-full' : 'w-0 group-hover:w-full'}`}></span>
+            </Link>
+          </li>
+
+          <li>
+            <Link 
               to="/contact" 
               className={`px-[1.4rem] py-[0.55rem] rounded-full font-medium transition-all ${
                 location.pathname === '/contact' 
@@ -293,6 +309,7 @@ export default function App() {
                 { name: 'Home', path: '/' },
                 { name: 'Services Overview', path: '/services' },
                 { name: 'Portfolio', path: '/portfolio' },
+                { name: 'Pricing & Packages', path: '/pricing' },
                 { name: 'Contact Us', path: '/contact' }
               ].map((item) => (
                 <Link 
@@ -306,6 +323,13 @@ export default function App() {
               ))}
 
               <div className="pt-4 border-t border-border-soft w-full max-w-xs text-center">
+                <p className="text-[0.7rem] uppercase font-bold text-accent tracking-widest mb-3">Pricing Guides</p>
+                <div className="flex flex-col gap-2 text-sm text-muted mb-4">
+                  <Link to="/pricing" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft font-semibold text-accent">All Services Pricing</Link>
+                  <Link to="/website-design-cost" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Website Design Cost Guide</Link>
+                  <Link to="/seo-packages-and-pricing" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">SEO Packages & Retainers</Link>
+                </div>
+
                 <p className="text-[0.7rem] uppercase font-bold text-accent tracking-widest mb-3">Core Services</p>
                 <div className="flex flex-col gap-2 text-sm text-muted mb-4">
                   <Link to="/digital-marketing-services" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Digital Marketing Services</Link>
@@ -429,6 +453,29 @@ export default function App() {
           />
         } />
 
+        {/* Pricing Page & Dedicated High-Intent Cost Guides */}
+        <Route path="/pricing" element={
+          <PricingPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+        <Route path="/website-design-cost" element={
+          <WebsiteDesignCostPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+        <Route path="/seo-packages-and-pricing" element={
+          <SeoPackagesPricingPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+            openContactModal={openContactModal} 
+          />
+        } />
+
         {/* Hyderabad Specialized SEO Landing Pages */}
         <Route path="/digital-marketing-services-in-hyderabad" element={
           <DigitalMarketingHyderabadPage 
@@ -470,6 +517,14 @@ export default function App() {
             handleMouseEnter={handleMouseEnter} 
             handleMouseLeave={handleMouseLeave} 
             openContactModal={openContactModal} 
+          />
+        } />
+
+        {/* Catch-all 404 Route for Unmatched URLs */}
+        <Route path="*" element={
+          <NotFoundPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
           />
         } />
       </Routes>

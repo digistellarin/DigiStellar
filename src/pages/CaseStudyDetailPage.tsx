@@ -100,8 +100,8 @@ export default function CaseStudyDetailPage({
   return (
     <main id="case-study-main" className="min-h-screen bg-bg text-white-soft pt-32 sm:pt-40 pb-24 px-[5vw]">
       <SEO
-        title={`${project.client} — Case Study & Project Deliverables | Digistellar`}
-        description={project.summary}
+        title={project.metaTitle || `${project.client} — Case Study & Project Deliverables | Digistellar`}
+        description={project.metaDescription || project.summary}
         canonical={`https://digistellar.in/portfolio/${project.slug}`}
         schema={[creativeWorkSchema, breadcrumbSchema]}
       />
@@ -335,29 +335,99 @@ export default function CaseStudyDetailPage({
         </section>
 
         {/* =========================================================================
-            7. OUTCOME (Capability Delivered — No Fake Metrics)
+            7. OUTCOME & DEMONSTRATION VALUE
         ========================================================================= */}
-        <section className="mb-16 sm:mb-20">
-          <h2 className="font-display uppercase text-xl sm:text-2xl font-bold text-white-soft tracking-tight mb-6 flex items-center gap-3">
-            <span className="w-2.5 h-2.5 rounded-full bg-accent" />
-            <span>Capability Delivered</span>
-          </h2>
-          <div className="bg-bg-secondary border border-accent/40 rounded-2xl p-7 sm:p-9 text-white-soft relative overflow-hidden">
-            <div className="flex items-start gap-4">
-              <div className="w-10 h-10 rounded-full bg-accent/20 border border-accent/40 flex items-center justify-center shrink-0 mt-1">
-                <Check className="text-accent" size={20} />
-              </div>
-              <div>
-                <h3 className="font-display uppercase text-lg sm:text-xl font-bold mb-2">
-                  Verifiable Operational Impact
-                </h3>
-                <p className="text-muted text-base sm:text-lg leading-relaxed">
-                  {project.outcome}
-                </p>
+        <section className="mb-16 sm:mb-20 space-y-6">
+          <div>
+            <h2 className="font-display uppercase text-xl sm:text-2xl font-bold text-white-soft tracking-tight mb-6 flex items-center gap-3">
+              <span className="w-2.5 h-2.5 rounded-full bg-accent" />
+              <span>The Outcome</span>
+            </h2>
+            <div className="bg-bg-secondary border border-accent/40 rounded-2xl p-7 sm:p-9 text-white-soft relative overflow-hidden">
+              <div className="flex items-start gap-4">
+                <div className="w-10 h-10 rounded-full bg-accent/20 border border-accent/40 flex items-center justify-center shrink-0 mt-1">
+                  <Check className="text-accent" size={20} />
+                </div>
+                <div>
+                  <h3 className="font-display uppercase text-lg sm:text-xl font-bold mb-2">
+                    Operational Impact
+                  </h3>
+                  <p className="text-muted text-base sm:text-lg leading-relaxed mb-4">
+                    {project.outcome}
+                  </p>
+                  <div className="text-xs text-muted">
+                    Live system console: <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-mono">{project.liveUrl}</a>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
+
+          {project.whatThisDemonstrates && (
+            <div className="bg-bg-secondary border border-border-soft rounded-2xl p-7 sm:p-9">
+              <div className="text-xs uppercase tracking-wider text-accent font-bold mb-2">Architectural Benchmark</div>
+              <h3 className="font-display uppercase text-lg sm:text-xl font-bold text-white-soft mb-3">
+                What This Project Demonstrates
+              </h3>
+              <p className="text-muted text-base leading-relaxed">
+                {project.whatThisDemonstrates}
+              </p>
+            </div>
+          )}
         </section>
+
+        {/* =========================================================================
+            7B. INTERNAL LINKING: RELATED HUBS & PEER CASE STUDIES
+        ========================================================================= */}
+        {(project.relatedServices || project.relatedProjects) && (
+          <section className="mb-16 sm:mb-20 p-7 sm:p-9 rounded-2xl bg-bg-secondary/60 border border-border-soft">
+            <div className="text-xs uppercase tracking-widest text-accent font-bold mb-2">Relevant Services & Peer Benchmarks</div>
+            <h2 className="font-display uppercase text-xl sm:text-2xl font-bold text-white-soft mb-6">
+              Connected Architecture & Pricing
+            </h2>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {project.relatedServices && (
+                <div>
+                  <div className="text-xs uppercase font-bold text-white-soft/80 mb-3 tracking-wider">Related Services & Costs</div>
+                  <div className="space-y-2.5">
+                    {project.relatedServices.map((srv, sIdx) => (
+                      <Link
+                        key={sIdx}
+                        to={srv.path}
+                        className="p-3.5 rounded-xl bg-bg border border-border-soft hover:border-accent text-xs font-semibold text-white-soft hover:text-accent transition-all flex items-center justify-between group"
+                      >
+                        <span>{srv.name}</span>
+                        <ArrowRight size={13} className="text-muted group-hover:text-accent group-hover:translate-x-0.5 transition-transform" />
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {project.relatedProjects && (
+                <div>
+                  <div className="text-xs uppercase font-bold text-white-soft/80 mb-3 tracking-wider">Related Case Studies</div>
+                  <div className="space-y-2.5">
+                    {project.relatedProjects.map((peer, pIdx) => (
+                      <Link
+                        key={pIdx}
+                        to={`/portfolio/${peer.slug}`}
+                        className="p-3.5 rounded-xl bg-bg border border-border-soft hover:border-accent transition-all block group"
+                      >
+                        <div className="flex items-center justify-between text-xs font-semibold text-white-soft group-hover:text-accent transition-colors mb-1">
+                          <span>{peer.name}</span>
+                          <ArrowRight size={13} className="text-muted group-hover:text-accent group-hover:translate-x-0.5 transition-transform" />
+                        </div>
+                        <p className="text-[0.72rem] text-muted leading-relaxed">{peer.desc}</p>
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+          </section>
+        )}
 
         {/* =========================================================================
             8. PREV / NEXT NAVIGATION

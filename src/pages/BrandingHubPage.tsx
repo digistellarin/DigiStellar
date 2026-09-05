@@ -85,50 +85,50 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
         'mainEntity': [
           {
             '@type': 'Question',
-            'name': 'How much do professional branding and logo design services cost?',
+            'name': 'How much does a logo or branding cost?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Logo design packages start from ₹15,000 for foundational vector logo marks and typography pairing. Comprehensive brand identity systems range from ₹30,000 to ₹60,000, and full corporate brand transformations (including market positioning, packaging, stationery, and collateral) range up to ₹1,20,000.'
+              'text': 'A logo project starts at ₹15,000 (three initial concepts, revisions, and full file formats for print and web). Full brand identity packages — including colour palette, typography rules, brand guidelines, and social media templates — run ₹35,000–₹60,000.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'What is the typical turnaround timeline for a branding project?',
+            'name': 'What files do I get when the logo is finished?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'A foundational logo design project is typically delivered within 7 to 10 business days. A complete brand identity system (including color harmonies, typography pairings, brand guidelines, and collateral) takes 2 to 3 weeks on average.'
+              'text': 'You receive the source vector files (AI, EPS, SVG) which can be scaled to any size without losing quality, plus print-ready PDFs, and transparent PNGs and JPEGs formatted for web and social use. You own all files unconditionally.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'How many unique logo concepts do you present?',
+            'name': 'How many concepts do you show?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'We present 3 to 4 distinctly unique design directions during the initial review. Each concept explores a different strategic angle, typographic relationship, and symbol aesthetic rather than slight color tweaks of the same idea.'
+              'text': 'We present three genuinely different directions, not three minor variations of the same idea. From there, you pick the direction you like best and we refine it through up to three rounds of revisions.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'What final file formats and color profiles are delivered?',
+            'name': 'How long does branding take?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'You receive complete master source files: vector SVG, EPS, Adobe Illustrator (.AI), print-ready PDF (CMYK 300 DPI), high-resolution transparent PNGs, WebP, and digital RGB assets optimized for website headers, social favicons, and app icons.'
+              'text': 'A logo project typically takes 7–10 days from the initial brief to final files. A full brand identity package takes two to three weeks, as it covers more deliverables and usually requires more back-and-forth on applications.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Can you help ensure our new logo is ready for trademark registration?',
+            'name': 'Can you rebrand an existing business without confusing existing customers?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. We conduct preliminary visual novelty and reverse-image checks to guarantee our vector designs are 100% original. We provide vector export deliverables formatted specifically for legal trademark filing with the Controller General of Patents, Designs and Trade Marks in India or international IP offices.'
+              'text': 'Yes. An evolution rebrand keeps the recognisability of your existing mark while modernising the typography, colours, and application rules. It\'s often the right move for a business that has outgrown its original logo but doesn\'t want to start from zero with its existing customer base.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Do you deliver branding projects for overseas clients?',
+            'name': 'Do you design business cards, stationery, and packaging too?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. We regularly craft visual identities for clients in North America, the UK, Europe, Australia, and the Middle East, conducting collaborative video design presentations and digital moodboards.'
+              'text': 'Yes. Brand guidelines can be applied to business cards, letterheads, invoice templates, packaging, vehicle graphics, and signage. We provide print-ready files set up to your printer\'s specifications.'
             }
           }
         ]
@@ -613,28 +613,29 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
         <div className="space-y-4 max-w-4xl">
           {[
             {
-              q: 'How much do professional branding and logo design services cost?',
-              a: 'Logo design packages start from ₹15,000 for foundational vector logo marks and typography pairing. Comprehensive brand identity systems range from ₹30,000 to ₹60,000, and full corporate brand transformations (including market positioning, packaging, stationery, and collateral) range up to ₹1,20,000.'
+              q: 'How much does a logo or branding cost?',
+              a: 'A logo project starts at ₹15,000 (three initial concepts, revisions, and full file formats for print and web). Full brand identity packages — including colour palette, typography rules, brand guidelines, and social media templates — run ₹35,000–₹60,000.',
+              link: { text: 'See our pricing page for what each tier includes.', to: '/pricing' }
             },
             {
-              q: 'What is the typical turnaround timeline for a branding project?',
-              a: 'A foundational logo design project is typically delivered within 7 to 10 business days. A complete brand identity system (including color harmonies, typography pairings, brand guidelines, and collateral) takes 2 to 3 weeks on average.'
+              q: 'What files do I get when the logo is finished?',
+              a: 'You receive the source vector files (AI, EPS, SVG) which can be scaled to any size without losing quality, plus print-ready PDFs, and transparent PNGs and JPEGs formatted for web and social use. You own all files unconditionally.'
             },
             {
-              q: 'How many unique logo concepts do you present?',
-              a: 'We present 3 to 4 distinctly unique design directions during the initial review. Each concept explores a different strategic angle, typographic relationship, and symbol aesthetic rather than slight color tweaks of the same idea.'
+              q: 'How many concepts do you show?',
+              a: 'We present three genuinely different directions, not three minor variations of the same idea. From there, you pick the direction you like best and we refine it through up to three rounds of revisions.'
             },
             {
-              q: 'What final file formats and color profiles are delivered?',
-              a: 'You receive complete master source files: vector SVG, EPS, Adobe Illustrator (.AI), print-ready PDF (CMYK 300 DPI), high-resolution transparent PNGs, WebP, and digital RGB assets optimized for website headers, social favicons, and app icons.'
+              q: 'How long does branding take?',
+              a: 'A logo project typically takes 7–10 days from the initial brief to final files. A full brand identity package takes two to three weeks, as it covers more deliverables and usually requires more back-and-forth on applications.'
             },
             {
-              q: 'Can you help ensure our new logo is ready for trademark registration?',
-              a: 'Yes. We conduct preliminary visual novelty and reverse-image checks to guarantee our vector designs are 100% original. We provide vector export deliverables formatted specifically for legal trademark filing with the Controller General of Patents, Designs and Trade Marks in India or international IP offices.'
+              q: 'Can you rebrand an existing business without confusing existing customers?',
+              a: 'Yes. An evolution rebrand keeps the recognisability of your existing mark while modernising the typography, colours, and application rules. It\'s often the right move for a business that has outgrown its original logo but doesn\'t want to start from zero with its existing customer base.'
             },
             {
-              q: 'Do you deliver branding projects for overseas clients?',
-              a: 'Yes. We regularly craft visual identities for clients in North America, the UK, Europe, Australia, and the Middle East, conducting collaborative video design presentations and digital moodboards.'
+              q: 'Do you design business cards, stationery, and packaging too?',
+              a: 'Yes. Brand guidelines can be applied to business cards, letterheads, invoice templates, packaging, vehicle graphics, and signage. We provide print-ready files set up to your printer\'s specifications.'
             }
           ].map((faq, i) => (
             <div
@@ -651,11 +652,35 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
               </button>
               {openFaq === i && (
                 <div className="px-5 sm:px-6 pb-6 text-sm sm:text-base text-muted leading-relaxed border-t border-border-soft/60 pt-4">
-                  {faq.a}
+                  <p>{faq.a}</p>
+                  {faq.link && (
+                    <div className="mt-3">
+                      <Link to={faq.link.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-sm">
+                        <span>{faq.link.text}</span>
+                        <ArrowRight size={13} />
+                      </Link>
+                    </div>
+                  )}
                 </div>
               )}
             </div>
           ))}
+        </div>
+
+        {/* Branding Case Studies Linkage */}
+        <div className="mt-8 p-6 rounded-2xl bg-bg-secondary border border-border-soft max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Visual Proof & Identity Systems</div>
+            <div className="text-sm font-semibold text-white-soft">
+              See identity implementations for <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Healthcare</Link> and consumer application styling for <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Cravio</Link>.
+            </div>
+          </div>
+          <Link
+            to="/portfolio"
+            className="px-4 py-2 rounded-xl text-xs font-semibold bg-bg border border-border-soft text-white-soft hover:border-accent transition-all shrink-0"
+          >
+            Explore Case Studies →
+          </Link>
         </div>
       </section>
 

@@ -1,5 +1,6 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
+import { useLocation } from 'react-router-dom';
 
 export interface SEOProps {
   title: string;
@@ -8,20 +9,49 @@ export interface SEOProps {
   ogImage?: string;
   ogType?: 'website' | 'article' | 'service';
   schema?: Record<string, any> | Array<Record<string, any>>;
+  noindex?: boolean;
 }
 
 export default function SEO({
   title,
   description,
-  canonical = 'https://digistellar.in/',
+  canonical,
   ogImage = 'https://digistellar.in/og-image.jpg',
   ogType = 'website',
   schema,
+  noindex = false,
 }: SEOProps) {
-  // Ensure canonical URL is absolute
-  const canonicalUrl = canonical.startsWith('http')
-    ? canonical
-    : `https://digistellar.in${canonical.startsWith('/') ? canonical : `/${canonical}`}`;
+  const { pathname } = useLocation();
+
+  // Determine path to use: custom canonical if specified, otherwise current route's pathname
+  let path = pathname;
+  if (canonical) {
+    try {
+      if (canonical.startsWith('http')) {
+        const url = new URL(canonical);
+        path = url.pathname;
+      } else {
+        path = canonical;
+      }
+    } catch {
+      path = canonical;
+    }
+  }
+
+  // Strip query strings and hash anchors (e.g. ?utm_source=x or #section)
+  path = path.split('?')[0].split('#')[0];
+
+  // Strip trailing slash except on the homepage ('/')
+  if (path.length > 1 && path.endsWith('/')) {
+    path = path.slice(0, -1);
+  }
+
+  // Ensure leading slash
+  if (!path.startsWith('/')) {
+    path = '/' + path;
+  }
+
+  const canonicalUrl = `https://digistellar.in${path}`;
 
   return (
     <Helmet>
@@ -30,8 +60,8 @@ export default function SEO({
       <meta name="title" content={title} />
       <meta name="description" content={description} />
       <link rel="canonical" href={canonicalUrl} />
-      <meta name="robots" content="index, follow" />
-      <meta name="theme-color" content="#0a0a0f" />
+      <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow"} />
+      <meta name="theme-color" content="#0c0c0e" />
 
       {/* Open Graph / Facebook / LinkedIn / WhatsApp */}
       <meta property="og:type" content={ogType} />

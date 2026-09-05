@@ -84,50 +84,50 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
         'mainEntity': [
           {
             '@type': 'Question',
-            'name': 'How much do professional SEO services cost?',
+            'name': 'How much do SEO services cost?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'SEO retainers typically range from ₹15,000 to ₹35,000 per month for localized single-market campaigns, and ₹40,000 to ₹80,000+ per month for highly competitive national or international commercial keywords. Exact pricing depends on your industry competition, backlink gap, and current website health.'
+              'text': 'Monthly SEO retainers typically run ₹20,000–₹60,000 depending on how competitive your market is and how much work the site needs up front. A local business in a smaller city sits at the lower end; a competitive metro market with established competitors sits higher. We quote after looking at your site and your competitors, not before.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'How long does SEO take to produce measurable results?',
+            'name': 'How long does SEO take to work?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Realistic SEO requires 3 to 6 months of disciplined execution to generate compounding commercial rankings and measurable lead growth. While technical fixes and local indexing often improve within 30 to 60 days, competitive keywords demand continuous content authority and link equity building before securing top-3 Google positions.'
+              'text': 'Expect three to six months before you see meaningful movement, and longer for competitive terms. The first month is usually technical fixes and content planning, which produce no visible change. Anyone promising first-page rankings in 30 days is either targeting keywords nobody searches for, or not being straight with you.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'What is local SEO and which businesses need it?',
+            'name': 'Can you guarantee first page rankings?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Local SEO optimizes your digital presence to rank in Google Maps 3-Pack and geo-targeted search results (e.g., searches containing city names or "near me"). It is essential for medical clinics, legal offices, real estate brokers, schools, retail stores, and service contractors targeting regional buyers.'
+              'text': 'No, and be careful of anyone who does. Google\'s ranking systems are not something an agency controls. What we do guarantee is the work: technical fixes, content, and monthly reporting showing exactly what changed and what it produced.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Can you guarantee #1 rankings on Google?',
+            'name': 'What is local SEO and do I need it?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'No. We do not guarantee #1 rankings, and any agency or freelancer that guarantees top Google positions is not being straight with you. Google explicitly warns in its official Webmaster Guidelines that no third party possesses a special relationship with Google. We guarantee transparent, white-hat technical execution, content authority, and data-backed strategies that consistently outrank competitors.'
+              'text': 'Local SEO is what makes you appear in Google Maps and in "near me" searches. It runs on your Google Business Profile, your reviews, and location signals — not on your website content. If customers come to you physically, or you serve a specific city, you need it. It is often the fastest-returning SEO work for a local business.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Do you provide transparent monthly reporting?',
+            'name': 'Do you provide SEO reports?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. Every month you receive a comprehensive performance report tracking genuine business metrics: organic impression growth, verified keyword movements, Google Search Console index status, organic click growth, and attributed lead enquiries or calls.'
+              'text': 'Yes, monthly. Rankings, traffic, and — most importantly — enquiries. Traffic that does not turn into enquiries is not a result, and we report it that way.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Do you work with international clients outside India?',
+            'name': 'Do you work with clients outside India?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. We deliver international SEO for businesses operating in North America, Europe, Australia, and the Middle East, implementing hreflang annotations, international server targeting, and localized search intent mapping.'
+              'text': 'Yes. All work is delivered remotely and we work with clients across India and internationally.'
             }
           }
         ]
@@ -600,28 +600,29 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
         <div className="space-y-4 max-w-4xl">
           {[
             {
-              q: 'How much do professional SEO services cost?',
-              a: 'SEO retainers typically range from ₹15,000 to ₹35,000 per month for localized single-market campaigns, and ₹40,000 to ₹80,000+ per month for highly competitive national or international commercial keywords. Exact pricing depends on your industry competition, backlink gap, and current website health.'
+              q: 'How much do SEO services cost?',
+              a: 'Monthly SEO retainers typically run ₹20,000–₹60,000 depending on how competitive your market is and how much work the site needs up front. A local business in a smaller city sits at the lower end; a competitive metro market with established competitors sits higher. We quote after looking at your site and your competitors, not before.',
+              link: { text: 'See our full breakdown on our pricing page.', to: '/pricing' }
             },
             {
-              q: 'How long does SEO take to produce measurable results?',
-              a: 'Realistic SEO requires 3 to 6 months of disciplined execution to generate compounding commercial rankings and measurable lead growth. While technical fixes and local indexing often improve within 30 to 60 days, competitive keywords demand continuous content authority and link equity building before securing top-3 Google positions.'
+              q: 'How long does SEO take to work?',
+              a: 'Expect three to six months before you see meaningful movement, and longer for competitive terms. The first month is usually technical fixes and content planning, which produce no visible change. Anyone promising first-page rankings in 30 days is either targeting keywords nobody searches for, or not being straight with you.'
             },
             {
-              q: 'What is local SEO and which businesses need it?',
-              a: 'Local SEO optimizes your digital presence to rank in Google Maps 3-Pack and geo-targeted search results (e.g., searches containing city names or "near me"). It is essential for medical clinics, legal offices, real estate brokers, schools, retail stores, and service contractors targeting regional buyers.'
+              q: 'Can you guarantee first page rankings?',
+              a: 'No, and be careful of anyone who does. Google\'s ranking systems are not something an agency controls. What we do guarantee is the work: technical fixes, content, and monthly reporting showing exactly what changed and what it produced.'
             },
             {
-              q: 'Can you guarantee #1 rankings on Google?',
-              a: 'No. We do not guarantee #1 rankings, and any agency or freelancer that guarantees top Google positions is not being straight with you. Google explicitly warns in its official Webmaster Guidelines that no third party possesses a special relationship with Google. We guarantee transparent, white-hat technical execution, content authority, and data-backed strategies that consistently outrank competitors.'
+              q: 'What is local SEO and do I need it?',
+              a: 'Local SEO is what makes you appear in Google Maps and in "near me" searches. It runs on your Google Business Profile, your reviews, and location signals — not on your website content. If customers come to you physically, or you serve a specific city, you need it. It is often the fastest-returning SEO work for a local business.'
             },
             {
-              q: 'Do you provide transparent monthly reporting?',
-              a: 'Yes. Every month you receive a comprehensive performance report tracking genuine business metrics: organic impression growth, verified keyword movements, Google Search Console index status, organic click growth, and attributed lead enquiries or calls.'
+              q: 'Do you provide SEO reports?',
+              a: 'Yes, monthly. Rankings, traffic, and — most importantly — enquiries. Traffic that does not turn into enquiries is not a result, and we report it that way.'
             },
             {
-              q: 'Do you work with international clients outside India?',
-              a: 'Yes. We deliver international SEO for businesses operating in North America, Europe, Australia, and the Middle East, implementing hreflang annotations, international server targeting, and localized search intent mapping.'
+              q: 'Do you work with clients outside India?',
+              a: 'Yes. All work is delivered remotely and we work with clients across India and internationally.'
             }
           ].map((faq, i) => (
             <div
@@ -638,11 +639,35 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
               </button>
               {openFaq === i && (
                 <div className="px-5 sm:px-6 pb-6 text-sm sm:text-base text-muted leading-relaxed border-t border-border-soft/60 pt-4">
-                  {faq.a}
+                  <p>{faq.a}</p>
+                  {faq.link && (
+                    <div className="mt-3">
+                      <Link to={faq.link.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-sm">
+                        <span>{faq.link.text}</span>
+                        <ArrowRight size={13} />
+                      </Link>
+                    </div>
+                  )}
                 </div>
               )}
             </div>
           ))}
+        </div>
+
+        {/* SEO Case Studies Linkage */}
+        <div className="mt-8 p-6 rounded-2xl bg-bg-secondary border border-border-soft max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Proven Search Architecture</div>
+            <div className="text-sm font-semibold text-white-soft">
+              Inspect how we engineered search-ready platforms for <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Healthcare</Link> and <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Cravio Multi-City Platform</Link>.
+            </div>
+          </div>
+          <Link
+            to="/portfolio"
+            className="px-4 py-2 rounded-xl text-xs font-semibold bg-bg border border-border-soft text-white-soft hover:border-accent transition-all shrink-0"
+          >
+            Explore Case Studies →
+          </Link>
         </div>
       </section>
 

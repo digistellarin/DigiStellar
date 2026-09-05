@@ -85,50 +85,50 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
         'mainEntity': [
           {
             '@type': 'Question',
-            'name': 'What is the recommended minimum monthly ad spend for Google Ads?',
+            'name': 'How much should I spend on Google Ads?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'We typically recommend a minimum direct Google ad spend of ₹30,000 to ₹50,000 per month (approx. ₹1,000 to ₹1,700 per day). This ensures sufficient statistical click volume to gather conversion data, test bidding algorithms, and generate consistent qualified enquiries.'
+              'text': 'We recommend a minimum ad spend of ₹30,000 per month (paid directly to Google), plus our management fee. Below that level, there usually isn\'t enough data for Google\'s bidding algorithm to optimize, and you end up learning very slowly. If your budget is smaller, we\'ll tell you honestly whether Google Ads makes sense for you right now.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'What are your agency management fees for Google Ads?',
+            'name': 'How much is your management fee?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Our monthly campaign management retainers start from ₹15,000 to ₹25,000 per month for standard search campaigns, or a transparent flat percentage (12% to 15%) of monthly ad spend for budgets exceeding ₹1,50,000 per month. There are no hidden markups on ad spend.'
+              'text': 'Google Ads management starts at ₹15,000/month or 15% of ad spend (whichever is higher). That includes campaign build, copy, ongoing negative keyword pruning, bid management, and monthly reporting.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'How quickly will our business see inbound leads from Google Ads?',
+            'name': 'How quickly do Google Ads work?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Google Ads produces traffic and inbound enquiries almost immediately. Once campaigns, keyword structures, and conversion tracking are approved and activated, your ads begin appearing on Google within hours, and qualified leads typically begin arriving within the first 48 to 72 hours.'
+              'text': 'Traffic starts the day campaigns are approved — usually within 24–48 hours. Leads usually begin in the first week. The first month is about finding which search terms actually produce paying customers, not just clicks, so performance typically improves from month two.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Why did our previous Google Ads campaigns fail to deliver results?',
+            'name': 'Do I pay Google directly or through you?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Most self-managed or poorly run campaigns fail due to three critical errors: using broad match keywords without negative keyword exclusions (paying for irrelevant clicks), sending traffic to a generic homepage instead of a dedicated high-converting landing page, and missing conversion tracking that leaves Google smart bidding algorithms blind.'
+              'text': 'Directly to Google. You add your own card to your Google Ads account, and Google bills you directly. We never touch your ad spend budget. You can see every rupee spent in your own dashboard.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Do you manage campaigns directly inside our Google Ads account?',
+            'name': 'Why did my previous Google Ads campaigns fail?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes, absolutely. You retain 100% ownership and administrative access to your Google Ads account, billing cards, and campaign history. We link through our agency manager (MCC), ensuring complete financial and data transparency with zero vendor hostage risk.'
+              'text': 'Usually one of three reasons: broad match keywords bringing in irrelevant searches, sending traffic to a homepage instead of a specific landing page, or no conversion tracking (so Google was optimizing for clicks instead of calls or form fills). These are the first three things we audit.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Do you manage Google Ads campaigns outside India?',
+            'name': 'Can you guarantee leads from Google Ads?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. We manage high-converting Google Ads campaigns for clients targeting North America, Europe, Australia, and the Middle East, configuring accurate currency parameters, local commercial search idioms, and geo-targeted scheduling.'
+              'text': 'We can guarantee relevant traffic to a page designed to convert. We cannot guarantee what happens after someone calls your business — that part is your sales process. What we can do is track calls, form fills, and WhatsApp clicks so you know exactly which ads are generating enquiries.'
             }
           }
         ]
@@ -601,28 +601,30 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
         <div className="space-y-4 max-w-4xl">
           {[
             {
-              q: 'What is the recommended minimum monthly ad spend for Google Ads?',
-              a: 'We typically recommend a minimum direct Google ad spend of ₹30,000 to ₹50,000 per month (approx. ₹1,000 to ₹1,700 per day). This ensures sufficient statistical click volume to gather conversion data, test bidding algorithms, and generate consistent qualified enquiries.'
+              q: 'How much should I spend on Google Ads?',
+              a: 'We recommend a minimum ad spend of ₹30,000 per month (paid directly to Google), plus our management fee. Below that level, there usually isn\'t enough data for Google\'s bidding algorithm to optimize, and you end up learning very slowly. If your budget is smaller, we\'ll tell you honestly whether Google Ads makes sense for you right now.',
+              link: { text: 'Our management fees are published on our pricing page.', to: '/pricing' }
             },
             {
-              q: 'What are your agency management fees for Google Ads?',
-              a: 'Our monthly campaign management retainers start from ₹15,000 to ₹25,000 per month for standard search campaigns, or a transparent flat percentage (12% to 15%) of monthly ad spend for budgets exceeding ₹1,50,000 per month. There are no hidden markups on ad spend.'
+              q: 'How much is your management fee?',
+              a: 'Google Ads management starts at ₹15,000/month or 15% of ad spend (whichever is higher). That includes campaign build, copy, ongoing negative keyword pruning, bid management, and monthly reporting.',
+              link: { text: 'Full pricing details here.', to: '/pricing' }
             },
             {
-              q: 'How quickly will our business see inbound leads from Google Ads?',
-              a: 'Google Ads produces traffic and inbound enquiries almost immediately. Once campaigns, keyword structures, and conversion tracking are approved and activated, your ads begin appearing on Google within hours, and qualified leads typically begin arriving within the first 48 to 72 hours.'
+              q: 'How quickly do Google Ads work?',
+              a: 'Traffic starts the day campaigns are approved — usually within 24–48 hours. Leads usually begin in the first week. The first month is about finding which search terms actually produce paying customers, not just clicks, so performance typically improves from month two.'
             },
             {
-              q: 'Why did our previous Google Ads campaigns fail to deliver results?',
-              a: 'Most self-managed or poorly run campaigns fail due to three critical errors: using broad match keywords without negative keyword exclusions (paying for irrelevant clicks), sending traffic to a generic homepage instead of a dedicated high-converting landing page, and missing conversion tracking that leaves Google smart bidding algorithms blind.'
+              q: 'Do I pay Google directly or through you?',
+              a: 'Directly to Google. You add your own card to your Google Ads account, and Google bills you directly. We never touch your ad spend budget. You can see every rupee spent in your own dashboard.'
             },
             {
-              q: 'Do you manage campaigns directly inside our Google Ads account?',
-              a: 'Yes, absolutely. You retain 100% ownership and administrative access to your Google Ads account, billing cards, and campaign history. We link through our agency manager (MCC), ensuring complete financial and data transparency with zero vendor hostage risk.'
+              q: 'Why did my previous Google Ads campaigns fail?',
+              a: 'Usually one of three reasons: broad match keywords bringing in irrelevant searches, sending traffic to a homepage instead of a specific landing page, or no conversion tracking (so Google was optimizing for clicks instead of calls or form fills). These are the first three things we audit.'
             },
             {
-              q: 'Do you manage Google Ads campaigns outside India?',
-              a: 'Yes. We manage high-converting Google Ads campaigns for clients targeting North America, Europe, Australia, and the Middle East, configuring accurate currency parameters, local commercial search idioms, and geo-targeted scheduling.'
+              q: 'Can you guarantee leads from Google Ads?',
+              a: 'We can guarantee relevant traffic to a page designed to convert. We cannot guarantee what happens after someone calls your business — that part is your sales process. What we can do is track calls, form fills, and WhatsApp clicks so you know exactly which ads are generating enquiries.'
             }
           ].map((faq, i) => (
             <div
@@ -639,11 +641,35 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
               </button>
               {openFaq === i && (
                 <div className="px-5 sm:px-6 pb-6 text-sm sm:text-base text-muted leading-relaxed border-t border-border-soft/60 pt-4">
-                  {faq.a}
+                  <p>{faq.a}</p>
+                  {faq.link && (
+                    <div className="mt-3">
+                      <Link to={faq.link.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-sm">
+                        <span>{faq.link.text}</span>
+                        <ArrowRight size={13} />
+                      </Link>
+                    </div>
+                  )}
                 </div>
               )}
             </div>
           ))}
+        </div>
+
+        {/* Google Ads Case Studies Linkage */}
+        <div className="mt-8 p-6 rounded-2xl bg-bg-secondary border border-border-soft max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Conversion Proof</div>
+            <div className="text-sm font-semibold text-white-soft">
+              See how conversion landing pages convert for <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic</Link> and high-throughput systems like <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Cravio</Link>.
+            </div>
+          </div>
+          <Link
+            to="/portfolio"
+            className="px-4 py-2 rounded-xl text-xs font-semibold bg-bg border border-border-soft text-white-soft hover:border-accent transition-all shrink-0"
+          >
+            Explore Case Studies →
+          </Link>
         </div>
       </section>
 

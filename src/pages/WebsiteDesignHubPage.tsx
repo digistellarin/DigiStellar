@@ -87,50 +87,50 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
         'mainEntity': [
           {
             '@type': 'Question',
-            'name': 'How much does website design and development cost?',
+            'name': 'How much does a website cost?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Website design packages start from ₹25,000 for a clean 5-page professional business website, ₹45,000 to ₹75,000 for comprehensive multi-service corporate platforms, and ₹75,000 to ₹1,50,000+ for custom e-commerce stores or dynamic web applications. We provide clear, fixed project quotes with no unexpected cost overruns.'
+              'text': 'A 5-page starter site runs ₹25,000–₹40,000. A larger business site with a content management system runs ₹50,000–₹85,000. E-commerce starts around ₹85,000. The variables are page count, whether you need to edit it yourself, and whether content is ready.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'How long does it take to design and launch a website?',
+            'name': 'How long does it take to build a website?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'A standard 5-to-10 page business website typically requires 2 to 4 weeks from initial discovery to final deployment. More intricate custom builds or large e-commerce platforms with catalog migrations usually take 4 to 8 weeks depending on feedback rounds and content readiness.'
+              'text': 'Two to four weeks for a standard business site, assuming content is available. E-commerce and custom applications take longer. The single biggest cause of delay is waiting on content and photos, so we ask for those early.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Will my website work perfectly on smartphones and tablets?',
+            'name': 'Will my website work properly on mobile?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. Every website we build is designed mobile-first. We rigorously test across various screen sizes, iOS Safari, and Android Chrome to guarantee responsive layouts, fluid touch navigation, and fast mobile loading.'
+              'text': 'Yes — every site is built mobile-first. Most Indian web traffic is mobile, so we design for the phone screen first and scale up, rather than shrinking a desktop layout and hoping.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Do you offer hosting, domain management, and maintenance after launch?',
+            'name': 'Do you provide hosting and maintenance?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. We assist with domain setup, SSL provisioning, and ultra-fast cloud hosting (Vercel, AWS, or Cloudflare). We also offer ongoing monthly maintenance retainers covering security patches, backups, uptime monitoring, and content updates.'
+              'text': 'Yes. Monthly maintenance covers updates, backups, security and small changes. Hosting is quoted separately and you own the account.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Can you redesign our existing outdated website without losing our Google rankings?',
+            'name': 'Can you redesign my existing website?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. When redesigning an existing website, our technical SEO team maps all legacy URLs, implements exact 301 redirects, preserves established meta tags, and ensures existing search equity and organic rankings are safeguarded during migration.'
+              'text': 'Yes, including migration from WordPress, Wix, Shopify or a custom build. We can usually keep your existing content and search rankings through the move, which is the part most rebuilds get wrong.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Do you collaborate with international and overseas clients?',
+            'name': 'Will my website be found on Google?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. We routinely deliver web design and engineering projects for clients in North America, the UK, Europe, Australia, and the Middle East, utilizing asynchronous staging portals, video walkthroughs, and flexible time-zone communications.'
+              'text': 'It will be built so it can be. Every site ships with proper meta tags, structured data, a sitemap, and server-readable content. Ranking then depends on ongoing SEO work — but you will not start from a site search engines cannot read, which is more common than it should be.'
             }
           }
         ]
@@ -721,28 +721,32 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
         <div className="space-y-4 max-w-4xl">
           {[
             {
-              q: 'How much does website design and development cost?',
-              a: 'Website design packages start from ₹25,000 for a clean 5-page professional business website, ₹45,000 to ₹75,000 for comprehensive multi-service corporate platforms, and ₹75,000 to ₹1,50,000+ for custom e-commerce stores or dynamic web applications. We provide clear, fixed project quotes with no unexpected cost overruns.'
+              q: 'How much does a website cost?',
+              a: 'A 5-page starter site runs ₹25,000–₹40,000. A larger business site with a content management system runs ₹50,000–₹85,000. E-commerce starts around ₹85,000. The variables are page count, whether you need to edit it yourself, and whether content is ready.',
+              links: [
+                { text: 'See our full breakdown on our pricing page.', to: '/pricing' },
+                { text: 'Read our comprehensive website design cost guide.', to: '/website-design-cost' }
+              ]
             },
             {
-              q: 'How long does it take to design and launch a website?',
-              a: 'A standard 5-to-10 page business website typically requires 2 to 4 weeks from initial discovery to final deployment. More intricate custom builds or large e-commerce platforms with catalog migrations usually take 4 to 8 weeks depending on feedback rounds and content readiness.'
+              q: 'How long does it take to build a website?',
+              a: 'Two to four weeks for a standard business site, assuming content is available. E-commerce and custom applications take longer. The single biggest cause of delay is waiting on content and photos, so we ask for those early.'
             },
             {
-              q: 'Will my website work perfectly on smartphones and tablets?',
-              a: 'Yes. Every website we build is designed mobile-first. We rigorously test across various screen sizes, iOS Safari, and Android Chrome to guarantee responsive layouts, fluid touch navigation, and fast mobile loading.'
+              q: 'Will my website work properly on mobile?',
+              a: 'Yes — every site is built mobile-first. Most Indian web traffic is mobile, so we design for the phone screen first and scale up, rather than shrinking a desktop layout and hoping.'
             },
             {
-              q: 'Do you offer hosting, domain management, and maintenance after launch?',
-              a: 'Yes. We assist with domain setup, SSL provisioning, and ultra-fast cloud hosting (Vercel, AWS, or Cloudflare). We also offer ongoing monthly maintenance retainers covering security patches, backups, uptime monitoring, and content updates.'
+              q: 'Do you provide hosting and maintenance?',
+              a: 'Yes. Monthly maintenance covers updates, backups, security and small changes. Hosting is quoted separately and you own the account.'
             },
             {
-              q: 'Can you redesign our existing outdated website without losing our Google rankings?',
-              a: 'Yes. When redesigning an existing website, our technical SEO team maps all legacy URLs, implements exact 301 redirects, preserves established meta tags, and ensures existing search equity and organic rankings are safeguarded during migration.'
+              q: 'Can you redesign my existing website?',
+              a: 'Yes, including migration from WordPress, Wix, Shopify or a custom build. We can usually keep your existing content and search rankings through the move, which is the part most rebuilds get wrong.'
             },
             {
-              q: 'Do you collaborate with international and overseas clients?',
-              a: 'Yes. We routinely deliver web design and engineering projects for clients in North America, the UK, Europe, Australia, and the Middle East, utilizing asynchronous staging portals, video walkthroughs, and flexible time-zone communications.'
+              q: 'Will my website be found on Google?',
+              a: 'It will be built so it can be. Every site ships with proper meta tags, structured data, a sitemap, and server-readable content. Ranking then depends on ongoing SEO work — but you will not start from a site search engines cannot read, which is more common than it should be.'
             }
           ].map((faq, i) => (
             <div
@@ -759,11 +763,37 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
               </button>
               {openFaq === i && (
                 <div className="px-5 sm:px-6 pb-6 text-sm sm:text-base text-muted leading-relaxed border-t border-border-soft/60 pt-4">
-                  {faq.a}
+                  <p>{faq.a}</p>
+                  {faq.links && (
+                    <div className="mt-3 flex flex-wrap gap-4">
+                      {faq.links.map((lnk, lIdx) => (
+                        <Link key={lIdx} to={lnk.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-sm">
+                          <span>{lnk.text}</span>
+                          <ArrowRight size={13} />
+                        </Link>
+                      ))}
+                    </div>
+                  )}
                 </div>
               )}
             </div>
           ))}
+        </div>
+
+        {/* Web Design Case Studies Linkage */}
+        <div className="mt-8 p-6 rounded-2xl bg-bg-secondary border border-border-soft max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Live Technical References</div>
+            <div className="text-sm font-semibold text-white-soft">
+              Explore our custom builds: <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Cravio Multi-City Console</Link>, <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Healthcare</Link>, and <Link to="/portfolio/rapid-care-pharma" className="text-accent hover:underline">Rapid Care Pharma</Link>.
+            </div>
+          </div>
+          <Link
+            to="/portfolio"
+            className="px-4 py-2 rounded-xl text-xs font-semibold bg-bg border border-border-soft text-white-soft hover:border-accent transition-all shrink-0"
+          >
+            Explore Case Studies →
+          </Link>
         </div>
       </section>
 

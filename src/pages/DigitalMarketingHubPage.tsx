@@ -87,50 +87,50 @@ export default function DigitalMarketingHubPage({ handleMouseEnter, handleMouseL
         'mainEntity': [
           {
             '@type': 'Question',
-            'name': 'How much do digital marketing services cost?',
+            'name': 'How much does digital marketing cost per month?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Digital marketing retainers typically start from ₹20,000 per month for focused local campaigns and scale to ₹80,000 or more per month for multi-channel growth programs that combine SEO, Google Ads, and social media. Website projects start from ₹25,000 as a one-time build. Final investment depends on your market competition and revenue objectives.'
+              'text': 'Most small businesses spend ₹20,000–₹50,000 per month across one or two channels (typically SEO plus Google Ads, or SEO plus social). We don\'t push three channels on a budget that only supports one done well.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'How long does it take to see tangible results?',
+            'name': 'Which service should I start with?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Paid advertising channels like Google Search and Meta Ads generate qualified enquiries immediately once campaigns launch (often within 48 to 72 hours). Organic SEO and authority building represent compounding long-term assets that typically demonstrate clear commercial traction, keyword gains, and lead acceleration within 3 to 6 months.'
+              'text': 'If you need enquiries this week: Google Ads. If you want sustainable enquiries that don\'t stop when you pause spending: SEO. If your customers buy on visual appeal or impulse: Meta ads. We tell you which makes sense on the first call, and we regularly tell people not to do SEO yet if their site isn\'t ready for it.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Do you work with small and growing businesses?',
+            'name': 'How long until I see results from digital marketing?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. Digistellar works extensively with early-stage companies, local service providers, healthcare clinics, manufacturing firms, and retail brands. We design right-sized strategic roadmaps that focus strictly on profitable customer acquisition rather than enterprise bloat or unnecessary overhead.'
+              'text': 'Paid ads produce traffic from day one; profitable conversion usually takes two to four weeks of testing. SEO takes three to six months. Anyone offering quick SEO results is almost certainly doing things that will hurt the site later.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Which marketing service should my business start with?',
+            'name': 'Do you handle everything, or do I need to provide content?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'If you require immediate inbound enquiries, high-intent Google Search Ads combined with a conversion-ready landing page is the fastest starting point. If your objective is establishing sustainable zero-marginal-cost customer acquisition over the next year, prioritize SEO and technical website optimization first.'
+              'text': 'We handle copy, design, technical work, and campaign setup. We need you for two things: answering technical questions about your business that only you know, and approving work before it goes live. The less you have to write, the better.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'Do you work with clients outside India?',
+            'name': 'Are there long-term contracts?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Yes. While our physical base is in Hyderabad, our operational delivery is 100% cloud-native and remote. We collaborate with international clients across the United States, United Kingdom, UAE, Singapore, and Australia, managing their campaigns, websites, and organic visibility smoothly across time zones.'
+              'text': 'No. All retainers are month-to-month after an initial three-month period (which is the minimum time needed to show whether a strategy is working). You can pause or cancel with 30 days\' notice.'
             }
           },
           {
             '@type': 'Question',
-            'name': 'How do you report progress and verify results?',
+            'name': 'Do you work with businesses outside India?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'We provide monthly live reporting dashboards that focus strictly on bottom-line business metrics: qualified inbound calls, verified form submissions, cost per lead, and revenue attribution. You receive direct access to Google Analytics 4, ad accounts, and a scheduled review call with the actual strategists executing your work.'
+              'text': 'Yes. All work is delivered remotely and we manage campaigns for clients across India and internationally.'
             }
           }
         ]
@@ -634,28 +634,29 @@ export default function DigitalMarketingHubPage({ handleMouseEnter, handleMouseL
         <div className="space-y-4 max-w-4xl">
           {[
             {
-              q: 'How much do digital marketing services cost?',
-              a: 'Digital marketing retainers typically start from ₹20,000 per month for focused local campaigns and scale to ₹80,000 or more per month for multi-channel growth programs that combine SEO, Google Ads, and social media. Website projects start from ₹25,000 as a one-time build. Final investment depends on your market competition and revenue objectives.'
+              q: 'How much does digital marketing cost per month?',
+              a: 'Most small businesses spend ₹20,000–₹50,000 per month across one or two channels (typically SEO plus Google Ads, or SEO plus social). We don\'t push three channels on a budget that only supports one done well.',
+              link: { text: 'See our retainers on our pricing page.', to: '/pricing' }
             },
             {
-              q: 'How long does it take to see tangible results?',
-              a: 'Paid advertising channels like Google Search and Meta Ads generate qualified enquiries immediately once campaigns launch (often within 48 to 72 hours). Organic SEO and authority building represent compounding long-term assets that typically demonstrate clear commercial traction, keyword gains, and lead acceleration within 3 to 6 months.'
+              q: 'Which service should I start with?',
+              a: 'If you need enquiries this week: Google Ads. If you want sustainable enquiries that don\'t stop when you pause spending: SEO. If your customers buy on visual appeal or impulse: Meta ads. We tell you which makes sense on the first call, and we regularly tell people not to do SEO yet if their site isn\'t ready for it.'
             },
             {
-              q: 'Do you work with small and growing businesses?',
-              a: 'Yes. Digistellar works extensively with early-stage companies, local service providers, healthcare clinics, manufacturing firms, and retail brands. We design right-sized strategic roadmaps that focus strictly on profitable customer acquisition rather than enterprise bloat or unnecessary overhead.'
+              q: 'How long until I see results from digital marketing?',
+              a: 'Paid ads produce traffic from day one; profitable conversion usually takes two to four weeks of testing. SEO takes three to six months. Anyone offering quick SEO results is almost certainly doing things that will hurt the site later.'
             },
             {
-              q: 'Which marketing service should my business start with?',
-              a: 'If you require immediate inbound enquiries, high-intent Google Search Ads combined with a conversion-ready landing page is the fastest starting point. If your objective is establishing sustainable zero-marginal-cost customer acquisition over the next year, prioritize SEO and technical website optimization first.'
+              q: 'Do you handle everything, or do I need to provide content?',
+              a: 'We handle copy, design, technical work, and campaign setup. We need you for two things: answering technical questions about your business that only you know, and approving work before it goes live. The less you have to write, the better.'
             },
             {
-              q: 'Do you work with clients outside India?',
-              a: 'Yes. While our physical base is in Hyderabad, our operational delivery is 100% cloud-native and remote. We collaborate with international clients across the United States, United Kingdom, UAE, Singapore, and Australia, managing their campaigns, websites, and organic visibility smoothly across time zones.'
+              q: 'Are there long-term contracts?',
+              a: 'No. All retainers are month-to-month after an initial three-month period (which is the minimum time needed to show whether a strategy is working). You can pause or cancel with 30 days\' notice.'
             },
             {
-              q: 'How do you report progress and verify results?',
-              a: 'We provide monthly live reporting dashboards that focus strictly on bottom-line business metrics: qualified inbound calls, verified form submissions, cost per lead, and revenue attribution. You receive direct access to Google Analytics 4, ad accounts, and a scheduled review call with the actual strategists executing your work.'
+              q: 'Do you work with businesses outside India?',
+              a: 'Yes. All work is delivered remotely and we manage campaigns for clients across India and internationally.'
             }
           ].map((faq, i) => (
             <div
@@ -672,11 +673,35 @@ export default function DigitalMarketingHubPage({ handleMouseEnter, handleMouseL
               </button>
               {openFaq === i && (
                 <div className="px-5 sm:px-6 pb-6 text-sm sm:text-base text-muted leading-relaxed border-t border-border-soft/60 pt-4">
-                  {faq.a}
+                  <p>{faq.a}</p>
+                  {faq.link && (
+                    <div className="mt-3">
+                      <Link to={faq.link.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-sm">
+                        <span>{faq.link.text}</span>
+                        <ArrowRight size={13} />
+                      </Link>
+                    </div>
+                  )}
                 </div>
               )}
             </div>
           ))}
+        </div>
+
+        {/* Digital Marketing Case Studies Linkage */}
+        <div className="mt-8 p-6 rounded-2xl bg-bg-secondary border border-border-soft max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Growth Benchmarks</div>
+            <div className="text-sm font-semibold text-white-soft">
+              See how our digital solutions drove growth for <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Cravio Multi-City Platform</Link> and <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Healthcare</Link>.
+            </div>
+          </div>
+          <Link
+            to="/portfolio"
+            className="px-4 py-2 rounded-xl text-xs font-semibold bg-bg border border-border-soft text-white-soft hover:border-accent transition-all shrink-0"
+          >
+            Explore Case Studies →
+          </Link>
         </div>
       </section>
 

@@ -21,6 +21,7 @@ import {
 import AnimatedCounter from '../components/AnimatedCounter';
 import ServicesCarousel from '../components/ServicesCarousel';
 import MarqueeStrip from '../components/MarqueeStrip';
+import SEO from '../components/SEO';
 
 const RocketHero = lazy(() => import('../components/RocketHeroGLB'));
 
@@ -80,6 +81,10 @@ export default function HomePage({
 
   return (
     <main id="main-content" className="w-full bg-bg text-white-soft">
+      <SEO 
+        title="Digital Marketing Agency | Websites, SEO & Ads | Digistellar"
+        description="Digistellar builds websites and runs the marketing that fills them — SEO, Google Ads, social media and branding. One team for your website, your traffic and your leads. Working with clients across India and worldwide."
+      />
       {/* FAQ Schema Markup */}
       <script
         type="application/ld+json"

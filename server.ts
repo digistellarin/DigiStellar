@@ -13,6 +13,34 @@ async function startServer() {
 
   app.use(express.json());
 
+  // 410 Gone for legacy WordPress URLs (mirrors Vercel Edge middleware.ts)
+  const wpRegexes = [
+    /^\/wp-admin(\/.*)?$/i,
+    /^\/wp-content(\/.*)?$/i,
+    /^\/wp-includes(\/.*)?$/i,
+    /^\/wp-login\.php$/i,
+    /^\/wp-json(\/.*)?$/i,
+    /^\/wp-sitemap\.xml$/i,
+    /^\/xmlrpc\.php$/i,
+    /^\/feed(\/.*)?$/i,
+    /^\/comments\/feed(\/.*)?$/i,
+    /^\/category(\/.*)?$/i,
+    /^\/tag(\/.*)?$/i,
+    /^\/author(\/.*)?$/i,
+    /^\/sample-page(\/.*)?$/i,
+    /^\/index\.php$/i,
+  ];
+
+  app.use((req, res, next) => {
+    if (wpRegexes.some(r => r.test(req.path))) {
+      return res.status(410)
+        .set('Content-Type', 'text/html; charset=utf-8')
+        .set('X-Robots-Tag', 'noindex')
+        .send('<!doctype html><meta name="robots" content="noindex"><title>Gone</title>');
+    }
+    next();
+  });
+
   // API routes
   app.post("/api/contact", async (req, res) => {
     console.log("Received contact form submission:", req.body);
