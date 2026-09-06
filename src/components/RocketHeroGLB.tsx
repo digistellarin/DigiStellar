@@ -12,7 +12,7 @@ import React, {
   useRef, useMemo, useState, useEffect, Suspense,
 } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { useGLTF, Environment, Lightformer, Float } from '@react-three/drei';
+import { useGLTF, Environment, Lightformer, Float, OrbitControls } from '@react-three/drei';
 import * as THREE from 'three';
 
 const MODEL_URL = '/models/rocket.glb';
@@ -134,6 +134,16 @@ function Scene() {
         </group>
       </Float>
 
+      <OrbitControls
+        enableZoom={false}
+        enablePan={false}
+        autoRotate={true}
+        autoRotateSpeed={0.9}
+        maxPolarAngle={Math.PI / 1.5}
+        minPolarAngle={Math.PI / 3}
+        rotateSpeed={0.8}
+      />
+
       {/*
         Procedural reflections for metallic body with ZERO background rendered
       */}
@@ -178,9 +188,8 @@ export default function RocketHeroGLB({ className }: RocketHeroProps) {
   const [allowed, setAllowed] = useState(false);
 
   useEffect(() => {
-    const small = window.matchMedia('(max-width: 767px)').matches;
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    setAllowed(!small && !reduced);
+    setAllowed(!reduced);
   }, []);
 
   useEffect(() => {
@@ -208,7 +217,7 @@ export default function RocketHeroGLB({ className }: RocketHeroProps) {
 
   return (
     <RocketErrorBoundary fallback={fallback}>
-      <div ref={host} className={className} aria-hidden="true" style={{ background: 'transparent' }}>
+      <div ref={host} className={`${className || ''} cursor-grab active:cursor-grabbing select-none`} aria-hidden="true" style={{ background: 'transparent' }}>
         <Canvas
           camera={{ position: [0, 0.6, 7.5], fov: 40 }}
           dpr={[1, 1.5]}

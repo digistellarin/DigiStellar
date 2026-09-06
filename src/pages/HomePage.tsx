@@ -110,7 +110,7 @@ export default function HomePage({
       <section 
         id="hero-section"
         aria-label="Digistellar Introduction"
-        className="relative bg-bg px-[5vw] pt-36 sm:pt-40 lg:pt-48 pb-24 sm:pb-28 lg:pb-32 overflow-hidden border-b border-border-soft"
+        className="relative bg-bg px-[5vw] pt-24 sm:pt-28 lg:pt-24 pb-8 sm:pb-12 lg:pb-8 min-h-[100dvh] flex flex-col justify-center overflow-hidden border-b border-border-soft"
       >
         {/* Ambient Blur Orbs */}
         <div 
@@ -118,22 +118,22 @@ export default function HomePage({
           className="absolute w-[360px] sm:w-[500px] h-[360px] sm:h-[500px] rounded-full bg-[radial-gradient(circle,rgba(249,69,45,0.12)_0%,rgba(249,69,45,0.03)_50%,transparent_70%)] blur-[90px] bottom-4 -left-28 opacity-60 pointer-events-none"
         />
 
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center relative z-10">
+        <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-12 items-center relative z-10 my-auto">
           {/* Left Column: Copy & CTAs */}
           <div className="lg:col-span-7 flex flex-col items-start">
             {/* Pill Badge */}
             <div 
               id="hero-badge"
-              className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-accent/10 border border-accent/25 text-accent text-xs font-semibold uppercase tracking-widest mb-6 shadow-[0_0_20px_rgba(249,69,45,0.15)]"
+              className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/25 text-accent text-xs font-semibold uppercase tracking-wider mb-4 sm:mb-5 shadow-[0_0_20px_rgba(249,69,45,0.15)]"
             >
               <span className="w-2 h-2 rounded-full bg-accent animate-ping" aria-hidden="true" />
-              <span>One Accountable Partner for Growth</span>
+              <span>Performance Marketing · Built for Growth</span>
             </div>
 
             {/* Display Headline */}
             <h1 
               id="hero-headline"
-              className="font-display font-black text-[clamp(2.75rem,6.8vw,5.5rem)] leading-[0.96] tracking-tight text-white-soft mb-6"
+              className="font-display font-black text-3xl sm:text-4xl md:text-5xl lg:text-[2.75rem] xl:text-[3.5rem] 2xl:text-[4rem] leading-[1.04] tracking-tight text-white-soft mb-4 sm:mb-5"
             >
               WE LAUNCH BRANDS{' '}
               <span className="block text-accent">
@@ -144,54 +144,59 @@ export default function HomePage({
             {/* Subhead in muted */}
             <p 
               id="hero-subhead"
-              className="text-muted text-base sm:text-lg leading-[1.65] max-w-xl mb-8"
+              className="text-muted text-sm sm:text-base lg:text-lg leading-relaxed max-w-xl mb-6 sm:mb-8"
             >
               Digistellar is the full-funnel digital growth agency. We engineer modern websites and run the search, ads, and brand strategies that fill them with revenue.
             </p>
 
             {/* CTAs */}
-            <div className="flex flex-wrap items-center gap-4 mb-10 w-full sm:w-auto">
+            <div className="flex flex-wrap items-center gap-3 sm:gap-4 mb-6 sm:mb-8 w-full sm:w-auto">
               <button
                 id="hero-cta-primary"
                 type="button"
                 onClick={() => openContactModal('Full-Service Partnership')}
                 onMouseEnter={handleMouseEnter}
                 onMouseLeave={handleMouseLeave}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full font-semibold text-sm text-white-soft bg-accent hover:bg-[#e33420] shadow-[0_0_24px_rgba(249,69,45,0.35)] hover:shadow-[0_0_32px_rgba(249,69,45,0.5)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3 rounded-full font-semibold text-sm text-white-soft bg-accent hover:bg-[#e33420] shadow-[0_0_24px_rgba(249,69,45,0.35)] hover:shadow-[0_0_32px_rgba(249,69,45,0.5)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200"
               >
                 <span>Book Strategy Call</span>
-                <ArrowRight size={17} aria-hidden="true" />
+                <ArrowRight size={16} aria-hidden="true" />
               </button>
 
               <Link
                 id="hero-cta-secondary"
-                to="/services"
+                to="/portfolio"
                 onMouseEnter={handleMouseEnter}
                 onMouseLeave={handleMouseLeave}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full font-medium text-sm text-white-soft bg-bg-secondary border border-border-soft hover:border-accent hover:text-white transition-all duration-200"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full font-medium text-sm text-white-soft bg-bg-secondary border border-border-soft hover:border-accent hover:text-white transition-all duration-200"
               >
-                <span>Explore Services</span>
+                <span>See Our Work</span>
               </Link>
             </div>
 
             {/* Trust line */}
-            <div id="hero-trust-bar" className="flex items-center gap-3 pt-4 border-t border-border-soft">
+            <div id="hero-trust-bar" className="flex items-center gap-3 pt-3.5 sm:pt-4 border-t border-border-soft/80 w-full sm:w-auto">
               <div className="flex text-amber-400 gap-0.5" aria-label="5 out of 5 stars rating">
                 {[...Array(5)].map((_, i) => (
                   <Star key={i} size={15} fill="currentColor" />
                 ))}
               </div>
               <span className="text-xs sm:text-sm text-muted font-normal">
-                Direct senior execution · Guaranteed 24h response time
+                Direct senior execution · Trusted across India & worldwide
               </span>
             </div>
           </div>
 
           {/* Right Column: 3D Rocket Hero Visual */}
-          <div className="lg:col-span-5 flex items-center justify-center relative w-full h-[380px] sm:h-[440px] lg:h-[540px]">
-            <Suspense fallback={<div className="w-full h-full" />}>
-              <RocketHero className="w-full h-full relative z-10" />
-            </Suspense>
+          <div className="lg:col-span-5 flex flex-col items-center justify-center relative w-full">
+            <div className="w-full h-[260px] sm:h-[320px] lg:h-[380px] xl:h-[440px] max-h-[48vh] relative">
+              <Suspense fallback={<div className="w-full h-full" />}>
+                <RocketHero className="w-full h-full relative z-10" />
+              </Suspense>
+            </div>
+            <p className="text-[10px] sm:text-[11px] uppercase tracking-[0.28em] text-muted/60 font-semibold mt-2 select-none text-center">
+              DRAG TO EXPLORE
+            </p>
           </div>
         </div>
       </section>
