@@ -13,6 +13,15 @@ async function startServer() {
 
   app.use(express.json());
 
+  // Redirect www.digistellar.in to digistellar.in (canonical domain)
+  app.use((req, res, next) => {
+    const host = req.headers.host || "";
+    if (host.toLowerCase().startsWith("www.digistellar.in")) {
+      return res.redirect(301, `https://digistellar.in${req.originalUrl || req.url}`);
+    }
+    next();
+  });
+
   // 410 Gone for legacy WordPress URLs (mirrors Vercel Edge middleware.ts)
   const wpRegexes = [
     /^\/wp-admin(\/.*)?$/i,

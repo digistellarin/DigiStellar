@@ -229,16 +229,16 @@ export default function HomePage({
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               {
-                end: 5,
-                suffix: '',
+                end: 10,
+                suffix: '+',
                 title: 'Projects Delivered',
                 desc: 'Real, verifiable web platforms and custom portals actively serving commercial users.'
               },
               {
-                end: 3,
-                suffix: '',
+                end: 5,
+                suffix: '+',
                 title: 'Industries Served',
-                desc: 'Specialized architectures across Food Tech & Logistics, Healthcare & Pharma, and Higher Education.'
+                desc: 'Specialized architectures across Food Tech, Healthcare, Higher Education, E-commerce, and B2B Services.'
               },
               {
                 end: 100,

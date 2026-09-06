@@ -6,21 +6,16 @@ export default function StickyWhatsApp() {
     <aside aria-label="Quick Communication">
       <a
         id="sticky-whatsapp-button"
-        href="https://wa.me/917684865330?text=Hi%20Digistellar%2C%20I%20would%20like%20to%20inquire%20about%20your%20digital%20marketing%20services."
+        href="https://wa.me/917684865330?text=Hi%20Digistellar%2C%20I%27d%20like%20to%20discuss%20growing%20my%20business."
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Direct WhatsApp Consultation with Digistellar"
-        className="fixed bottom-6 right-6 z-[90] flex items-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white px-4 py-3.5 rounded-full shadow-[0_8px_24px_rgba(37,211,102,0.35)] hover:shadow-[0_12px_32px_rgba(37,211,102,0.5)] hover:-translate-y-1 active:translate-y-0 transition-all duration-200 group focus-visible:outline-2 focus-visible:outline-white"
+        aria-label="Chat with Digistellar on WhatsApp"
+        className="fixed bottom-6 right-6 z-[95] inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#25D366] hover:bg-[#20ba5a] text-white font-semibold text-xs sm:text-sm shadow-[0_4px_20px_rgba(37,211,102,0.38)] hover:shadow-[0_6px_28px_rgba(37,211,102,0.55)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 group"
       >
-        <span className="relative flex h-3 w-3">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75" />
-          <span className="relative inline-flex rounded-full h-3 w-3 bg-white" />
-        </span>
-        <MessageCircle size={22} className="shrink-0" />
-        <span className="text-xs sm:text-sm font-semibold tracking-wide hidden sm:inline-block">
-          Chat on WhatsApp
-        </span>
+        <MessageCircle size={18} className="fill-white/20 stroke-white" />
+        <span className="tracking-wide">WhatsApp Us</span>
       </a>
     </aside>
   );
 }
+
