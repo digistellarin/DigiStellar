@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { useLocation } from 'react-router-dom';
+import { trackContactConversion } from '../utils/analytics.ts';
 import { 
   X, 
   CheckCircle2, 
@@ -275,6 +276,7 @@ export default function LeadPopup({
         // Record submitted state immediately
         writeStorageState('submitted');
         setIsSuccess(true);
+        trackContactConversion();
       } else {
         const data = await response.json().catch(() => ({}));
         const err = data?.error || 'Unable to submit your request at this moment.';

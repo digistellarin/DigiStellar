@@ -10,6 +10,23 @@
 
       gtag('config', 'AW-17534861381');
     </script>
+    <!-- Event snippet helper for Contact conversion -->
+    <script>
+      function gtag_report_conversion(url) {
+        var callback = function () {
+          if (typeof(url) != 'undefined') {
+            window.location = url;
+          }
+        };
+        if (typeof gtag === 'function') {
+          gtag('event', 'conversion', {
+            'send_to': 'AW-17534861381/TugaCOOL6e8cEMWAo6lB',
+            'event_callback': callback
+          });
+        }
+        return false;
+      }
+    </script>
     <!-- Google Tag Manager -->
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],

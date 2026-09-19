@@ -1,9 +1,11 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence, useScroll, useSpring, useTransform } from 'motion/react';
-import { Routes, Route, Link, useLocation } from 'react-router-dom';
+import { Routes, Route, Link, useLocation, useNavigate } from 'react-router-dom';
 import WorksPage from './WorksPage.tsx';
 import ServicesPage from './ServicesPage.tsx';
 import ContactPage from './ContactPage.tsx';
+import ThankYouPage from './pages/ThankYouPage.tsx';
+import { trackContactConversion } from './utils/analytics.ts';
 import DigitalMarketingHyderabadPage from './pages/DigitalMarketingHyderabadPage.tsx';
 import SeoServicesHyderabadPage from './pages/SeoServicesHyderabadPage.tsx';
 import WebsiteDesignHyderabadPage from './pages/WebsiteDesignHyderabadPage.tsx';
@@ -57,6 +59,7 @@ import {
 
 export default function App() {
   const location = useLocation();
+  const navigate = useNavigate();
   const [cursorPos, setCursorPos] = useState({ x: 0, y: 0 });
   const [isHovering, setIsHovering] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
@@ -65,6 +68,7 @@ export default function App() {
   // Contact Modal State
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
   const [selectedService, setSelectedService] = useState('');
+  const [isModalSubmitting, setIsModalSubmitting] = useState(false);
 
   const ringX = useSpring(0, { stiffness: 150, damping: 20 });
   const ringY = useSpring(0, { stiffness: 150, damping: 20 });
@@ -76,6 +80,32 @@ export default function App() {
       setSelectedService('');
     }
     setIsContactModalOpen(true);
+  };
+
+  const handleModalSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    setIsModalSubmitting(true);
+    const form = e.currentTarget;
+    const formData = new FormData(form);
+
+    // Track conversion with Google Ads
+    trackContactConversion();
+
+    try {
+      await fetch('https://formspree.io/f/xlgpkden', {
+        method: 'POST',
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
+      });
+    } catch (err) {
+      console.error('Modal form submission error:', err);
+    } finally {
+      setIsModalSubmitting(false);
+      setIsContactModalOpen(false);
+      navigate('/thank-you');
+    }
   };
 
   useEffect(() => {
@@ -520,6 +550,14 @@ export default function App() {
           />
         } />
 
+        {/* Dedicated Conversion / Thank You Page */}
+        <Route path="/thank-you" element={
+          <ThankYouPage 
+            handleMouseEnter={handleMouseEnter} 
+            handleMouseLeave={handleMouseLeave} 
+          />
+        } />
+
         {/* Catch-all 404 Route for Unmatched URLs */}
         <Route path="*" element={
           <NotFoundPage 
@@ -635,7 +673,9 @@ export default function App() {
                 
                 <div className="md:col-span-3 p-8">
                   <p className="font-display text-xl font-bold mb-6 text-white-soft">Get Started</p>
-                  <form action="https://formspree.io/f/xlgpkden" method="POST" className="space-y-4">
+                  <form onSubmit={handleModalSubmit} className="space-y-4">
+                    <input type="hidden" name="_next" value="https://digistellar.in/thank-you" />
+                    <input type="hidden" name="_source" value="contact_modal" />
                     <div className="space-y-1.5">
                       <label className="text-[0.75rem] text-muted uppercase tracking-wider font-semibold">Full Name</label>
                       <input name="name" type="text" placeholder="Arjun Sharma" className="w-full bg-bg-tertiary border border-border-soft rounded-xl px-4 py-3 text-white-soft text-[0.85rem] outline-none focus:border-accent transition-colors" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave} required />
@@ -673,11 +713,16 @@ export default function App() {
                     
                     <button 
                       type="submit" 
-                      className="w-full py-3 bg-accent text-white-soft rounded-full text-[0.9rem] font-bold hover:shadow-[0_0_20px_rgba(249,69,45,0.3)] transition-all flex items-center justify-center gap-2"
+                      disabled={isModalSubmitting}
+                      className="w-full py-3 bg-accent text-white-soft rounded-full text-[0.9rem] font-bold hover:shadow-[0_0_20px_rgba(249,69,45,0.3)] transition-all flex items-center justify-center gap-2 disabled:opacity-60"
                       onMouseEnter={handleMouseEnter}
                       onMouseLeave={handleMouseLeave}
                     >
-                      Send Message <ArrowRight size={16} />
+                      {isModalSubmitting ? 'Sending Message…' : (
+                        <>
+                          Send Message <ArrowRight size={16} />
+                        </>
+                      )}
                     </button>
                   </form>
                 </div>

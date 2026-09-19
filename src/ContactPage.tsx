@@ -11,8 +11,9 @@ import {
   Facebook, 
   MessageCircle
 } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import SEO from './components/SEO.tsx';
+import { trackContactConversion } from './utils/analytics.ts';
 
 export default function ContactPage({ 
   handleMouseEnter, 
@@ -25,9 +26,37 @@ export default function ContactPage({
   selectedService: string,
   setSelectedService: (val: string) => void
 }) {
+  const navigate = useNavigate();
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
+
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    setIsSubmitting(true);
+    const form = e.currentTarget;
+    const formData = new FormData(form);
+
+    // Track conversion event for Google Ads
+    trackContactConversion();
+
+    try {
+      await fetch('https://formspree.io/f/xlgpkden', {
+        method: 'POST',
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
+      });
+    } catch (err) {
+      console.error('Form submission error:', err);
+    } finally {
+      setIsSubmitting(false);
+      navigate('/thank-you');
+    }
+  };
 
   return (
     <div className="min-h-screen bg-bg text-white-soft pt-20">
@@ -125,10 +154,13 @@ export default function ContactPage({
           >
             <h2 className="font-display text-2xl font-bold mb-6 text-white-soft">Send Us a Message</h2>
             <form
+              onSubmit={handleSubmit}
               action="https://formspree.io/f/xlgpkden"
               method="POST"
               className="space-y-6"
             >
+              <input type="hidden" name="_next" value="https://digistellar.in/thank-you" />
+              <input type="hidden" name="_source" value="contact_page" />
               <div className="space-y-2">
                 <label className="text-[0.8rem] font-bold uppercase tracking-wider text-muted ml-1">Full Name</label>
                 <input 
@@ -201,12 +233,19 @@ export default function ContactPage({
               </div>
               <button 
                 type="submit"
-                className="w-full bg-accent text-white-soft py-5 rounded-2xl font-bold text-lg hover:bg-[#e33420] transition-all flex items-center justify-center gap-3 group cursor-pointer"
+                disabled={isSubmitting}
+                className="w-full bg-accent text-white-soft py-5 rounded-2xl font-bold text-lg hover:bg-[#e33420] transition-all flex items-center justify-center gap-3 group cursor-pointer disabled:opacity-60"
                 onMouseEnter={handleMouseEnter}
                 onMouseLeave={handleMouseLeave}
               >
-                Send Message
-                <Send size={20} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                {isSubmitting ? (
+                  <span>Sending Message…</span>
+                ) : (
+                  <>
+                    <span>Send Message</span>
+                    <Send size={20} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                  </>
+                )}
               </button>
             </form>
           </motion.div>
