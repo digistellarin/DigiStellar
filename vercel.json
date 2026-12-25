@@ -1,9 +1,26 @@
 {
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
   "redirects": [
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "www.digistellar.in" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.digistellar.in"
+        }
+      ],
       "destination": "https://digistellar.in/$1",
+      "permanent": true
+    },
+    {
+      "source": "/works",
+      "destination": "/portfolio",
+      "permanent": true
+    },
+    {
+      "source": "/content-marketing",
+      "destination": "/digital-marketing-services",
       "permanent": true
     }
   ],
@@ -11,22 +28,33 @@
     {
       "source": "/assets/(.*)",
       "headers": [
-        { "key": "Access-Control-Allow-Origin", "value": "*" },
-        { "key": "Access-Control-Allow-Methods", "value": "GET, OPTIONS" }
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Access-Control-Allow-Methods",
+          "value": "GET, OPTIONS"
+        }
       ]
     },
     {
       "source": "/models/(.*)",
       "headers": [
-        { "key": "Access-Control-Allow-Origin", "value": "*" }
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "Access-Control-Allow-Origin", "value": "*" }
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
       ]
     }
-  ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  ]
 }

@@ -1,5 +1,5 @@
 import {StrictMode} from 'react';
-import {createRoot} from 'react-dom/client';
+import {createRoot, hydrateRoot} from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import ErrorBoundary from './components/ErrorBoundary.tsx';
@@ -8,7 +8,7 @@ import './index.css';
 import './home.css';
 import './pages.css';
 
-createRoot(document.getElementById('root')!).render(
+const app = (
   <StrictMode>
     <ErrorBoundary>
       <HelmetProvider>
@@ -17,5 +17,10 @@ createRoot(document.getElementById('root')!).render(
         </BrowserRouter>
       </HelmetProvider>
     </ErrorBoundary>
-  </StrictMode>,
+  </StrictMode>
 );
+
+// Built pages already contain their HTML (scripts/prerender.mjs). The dev server's do not.
+const root = document.getElementById('root')!;
+if (root.hasChildNodes()) hydrateRoot(root, app);
+else createRoot(root).render(app);
