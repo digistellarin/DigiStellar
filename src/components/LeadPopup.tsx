@@ -14,6 +14,7 @@ import {
   AlertCircle,
   Loader2
 } from 'lucide-react';
+import { copyToCrm } from '../utils/sendLead';
 
 export const STORAGE_KEY = 'digistellar_lead_popup_v1';
 export const RESHOW_AFTER_DAYS: number | null = null;
@@ -255,6 +256,7 @@ export default function LeadPopup({
     setIsSubmitting(true);
 
     try {
+      copyToCrm({ name, email, phone, service, budget, _source: 'website_popup' });
       const response = await fetch('https://formspree.io/f/xlgpkden', {
         method: 'POST',
         headers: {

@@ -12,7 +12,7 @@ const sections: { heading: string; body: React.ReactNode }[] = [
     body: (
       <>
         <p>When you fill in a form, we get the details you type. Depending on the form, that can be your name, email, mobile number, website, the service you want and your message.</p>
-        <p>We use them to reply to you and prepare your quote. Our forms are delivered by <Out href="https://formspree.io/legal/privacy-policy">Formspree</Out>, which passes them to our email.</p>
+        <p>We use them to reply to you and prepare your quote. Our forms are delivered by <Out href="https://formspree.io/legal/privacy-policy">Formspree</Out>, which passes them to our email. We also keep a copy in our own private customer list, stored in India with <Out href="https://supabase.com/privacy">Supabase</Out>, so our team can follow up with you.</p>
         <p>If you call, email or message us on WhatsApp, we get your contact details and whatever you share with us there.</p>
       </>
     ),
