@@ -177,7 +177,7 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
           </div>
         </div>
 
-        <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] mb-6 text-white-soft">
+        <h1 className="font-display text-[length:min(1.875rem,8.2vw)] sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] mb-6 text-white-soft">
           SEO Services
         </h1>
 
@@ -695,7 +695,7 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
 
       {/* FINAL END-OF-PAGE CTA */}
       <footer className="p-8 sm:p-12 rounded-3xl bg-bg-secondary border border-border-soft text-center max-w-4xl mx-auto">
-        <h2 className="font-display text-2xl sm:text-4xl font-extrabold mb-4 text-white-soft">
+        <h2 className="font-display text-[length:min(1.5rem,7vw)] sm:text-4xl font-extrabold mb-4 text-white-soft">
           Start Ranking for High-Intent Commercial Searches
         </h2>
         <p className="text-muted text-base sm:text-lg mb-8 max-w-2xl mx-auto leading-relaxed">

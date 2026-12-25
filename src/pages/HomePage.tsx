@@ -133,7 +133,7 @@ export default function HomePage({
             {/* Display Headline */}
             <h1 
               id="hero-headline"
-              className="font-display font-black text-3xl sm:text-4xl md:text-5xl lg:text-[2.75rem] xl:text-[3.5rem] 2xl:text-[4rem] leading-[1.04] tracking-tight text-white-soft mb-4 sm:mb-5"
+              className="font-display font-black text-[length:min(1.875rem,8.2vw)] sm:text-4xl md:text-5xl lg:text-[2.75rem] xl:text-[3.5rem] 2xl:text-[4rem] leading-[1.04] tracking-tight text-white-soft mb-4 sm:mb-5"
             >
               WE LAUNCH BRANDS{' '}
               <span className="block text-accent">
@@ -220,7 +220,7 @@ export default function HomePage({
             <p className="text-[11px] sm:text-xs uppercase tracking-[0.25em] font-semibold text-accent mb-3">
               TRUSTED BY GROWING BUSINESSES
             </p>
-            <h2 className="font-display font-extrabold text-[clamp(1.75rem,3.5vw,2.75rem)] tracking-tight text-white-soft">
+            <h2 className="font-display font-extrabold text-[clamp(min(1.75rem,6vw),3.5vw,2.75rem)] tracking-tight text-white-soft">
               ACCOUNTABILITY YOU CAN MEASURE
             </h2>
           </div>
@@ -301,7 +301,7 @@ export default function HomePage({
             <p className="text-[11px] sm:text-xs uppercase tracking-[0.25em] font-semibold text-accent mb-3">
               WHY DIGISTELLAR
             </p>
-            <h2 className="font-display font-extrabold text-[clamp(2rem,4.5vw,3.5rem)] leading-[0.98] tracking-tight text-white-soft mb-4">
+            <h2 className="font-display font-extrabold text-[clamp(min(2rem,6.9vw),4.5vw,3.5rem)] leading-[0.98] tracking-tight text-white-soft mb-4">
               THE ADVANTAGE OF A SINGLE ACCOUNTABLE TEAM
             </h2>
             <p className="text-muted text-base sm:text-lg leading-relaxed">
@@ -377,7 +377,7 @@ export default function HomePage({
                   OUR WORK
                 </span>
               </div>
-              <h2 className="font-display font-extrabold text-[clamp(2rem,4.5vw,3.5rem)] leading-[1.05] tracking-tight text-white-soft">
+              <h2 className="font-display font-extrabold text-[clamp(min(2rem,6.9vw),4.5vw,3.5rem)] leading-[1.05] tracking-tight text-white-soft">
                 Real projects. Live links.{' '}
                 <span className="text-[#FF3D2B]">No fabricated stats.</span>
               </h2>
@@ -623,7 +623,7 @@ export default function HomePage({
             <p className="text-[11px] sm:text-xs uppercase tracking-[0.25em] font-semibold text-accent mb-3">
               HOW WE WORK
             </p>
-            <h2 className="font-display font-extrabold text-[clamp(2rem,4.5vw,3.5rem)] leading-[0.98] tracking-tight text-white-soft mb-4">
+            <h2 className="font-display font-extrabold text-[clamp(min(2rem,6.9vw),4.5vw,3.5rem)] leading-[0.98] tracking-tight text-white-soft mb-4">
               STRUCTURED, TRANSPARENT EXECUTION
             </h2>
             <p className="text-muted text-base sm:text-lg leading-relaxed">
@@ -708,7 +708,7 @@ export default function HomePage({
             <p className="text-[11px] sm:text-xs uppercase tracking-[0.25em] font-semibold text-accent mb-3">
               TESTIMONIALS
             </p>
-            <h2 className="font-display font-extrabold text-[clamp(2rem,4.5vw,3.5rem)] leading-[0.98] tracking-tight text-white-soft mb-4">
+            <h2 className="font-display font-extrabold text-[clamp(min(2rem,6.9vw),4.5vw,3.5rem)] leading-[0.98] tracking-tight text-white-soft mb-4">
               WHAT FOUNDERS & LEADERS SAY
             </h2>
             <p className="text-muted text-base sm:text-lg leading-relaxed">
@@ -819,7 +819,7 @@ export default function HomePage({
             <p className="text-[11px] sm:text-xs uppercase tracking-[0.25em] font-semibold text-accent mb-3">
               FAQ
             </p>
-            <h2 className="font-display font-extrabold text-[clamp(2rem,4.5vw,3.5rem)] leading-[0.98] tracking-tight text-white-soft mb-4">
+            <h2 className="font-display font-extrabold text-[clamp(min(2rem,6.9vw),4.5vw,3.5rem)] leading-[0.98] tracking-tight text-white-soft mb-4">
               FREQUENTLY ASKED QUESTIONS
             </h2>
             <p className="text-muted text-base sm:text-lg leading-relaxed">

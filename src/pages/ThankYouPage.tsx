@@ -35,7 +35,7 @@ export default function ThankYouPage({ handleMouseEnter, handleMouseLeave }: Tha
           <CheckCircle2 size={42} className="animate-pulse" />
         </div>
 
-        <h1 className="font-display text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 text-white">
+        <h1 className="font-display text-[length:min(1.875rem,8.2vw)] sm:text-5xl font-extrabold tracking-tight mb-4 text-white">
           Message Received!
         </h1>
         <p className="text-muted text-base sm:text-lg leading-relaxed mb-8 max-w-lg mx-auto">

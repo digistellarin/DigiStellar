@@ -199,7 +199,7 @@ export default function PricingPage({
             <span>Transparent Pricing · No Sales Traps</span>
           </div>
 
-          <h1 className="font-display uppercase text-[clamp(2.5rem,6vw,4.5rem)] leading-[0.98] font-black tracking-tight text-white-soft mb-6">
+          <h1 className="font-display uppercase text-[clamp(min(2.5rem,8.2vw),6vw,4.5rem)] leading-[0.98] font-black tracking-tight text-white-soft mb-6">
             Pricing
           </h1>
 
@@ -561,7 +561,7 @@ export default function PricingPage({
             <span>Free Diagnostic Review</span>
           </div>
 
-          <h2 className="font-display uppercase text-2xl sm:text-4xl font-extrabold text-white-soft tracking-tight mb-4">
+          <h2 className="font-display uppercase text-[length:min(1.5rem,7vw)] sm:text-4xl font-extrabold text-white-soft tracking-tight mb-4">
             Where to start if you're not sure
           </h2>
 

@@ -157,7 +157,7 @@ export default function WebsiteDesignHyderabadPage({ handleMouseEnter, handleMou
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-semibold uppercase tracking-widest mb-6">
           <Layout size={14} /> Modern Web Engineering
         </div>
-        <h1 className="font-display text-[clamp(2.5rem,5.5vw,4.2rem)] font-extrabold tracking-tight leading-[1.08] mb-6">
+        <h1 className="font-display text-[clamp(min(2.5rem,8.2vw),5.5vw,4.2rem)] font-extrabold tracking-tight leading-[1.08] mb-6">
           Website Design Company in Hyderabad
         </h1>
         <p className="text-muted text-lg md:text-xl leading-[1.7] max-w-3xl mb-8">
@@ -573,7 +573,7 @@ export default function WebsiteDesignHyderabadPage({ handleMouseEnter, handleMou
       <section className="px-[5vw] max-w-5xl mx-auto mt-20">
         <div className="bg-bg-secondary border border-border-soft p-10 md:p-14 rounded-[2.5rem] text-center relative overflow-hidden">
           <div className="absolute top-0 right-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
-          <h2 className="font-display text-3xl md:text-4xl font-extrabold text-white-soft mb-4">
+          <h2 className="font-display text-[length:min(1.875rem,5.6vw)] md:text-4xl font-extrabold text-white-soft mb-4">
             Build a Website That Actually Sells
           </h2>
           <p className="text-muted text-base max-w-2xl mx-auto mb-8 leading-relaxed">

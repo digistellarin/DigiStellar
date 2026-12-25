@@ -67,7 +67,7 @@ export default function SeoPackagesPricingPage({
             <span>Market Guide · Retainers & Scope</span>
           </div>
 
-          <h1 className="font-display uppercase text-[clamp(2.25rem,5.5vw,3.75rem)] leading-[1.02] font-black tracking-tight text-white-soft mb-6">
+          <h1 className="font-display uppercase text-[clamp(min(2.25rem,8.2vw),5.5vw,3.75rem)] leading-[1.02] font-black tracking-tight text-white-soft mb-6">
             SEO Packages and Pricing in India
           </h1>
 

@@ -193,7 +193,7 @@ export default function App() {
       </div>
 
       {/* Global Navigation */}
-      <nav className={`fixed top-0 left-0 right-0 z-[100] flex items-center justify-between px-[5vw] py-5 transition-all duration-300 ${isScrolled ? 'bg-bg/90 backdrop-blur-lg border-b border-border-soft' : 'bg-transparent'}`}>
+      <nav className={`fixed top-0 left-0 right-0 z-[100] flex items-center justify-between px-[5vw] py-5 transition-all duration-300 ${isMobileMenuOpen ? 'bg-bg' : isScrolled ? 'bg-bg/90 backdrop-blur-lg border-b border-border-soft' : 'bg-transparent'}`}>
         <Link to="/" className="font-display font-extrabold text-2xl tracking-tighter text-white-soft" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>
           Digi<span className="text-accent">Stellar</span>
         </Link>
@@ -315,6 +315,8 @@ export default function App() {
         <button 
           className="md:hidden flex flex-col gap-[5px] p-1 z-[101]" 
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}
+          aria-expanded={isMobileMenuOpen}
           onMouseEnter={handleMouseEnter} 
           onMouseLeave={handleMouseLeave}
         >
@@ -332,7 +334,7 @@ export default function App() {
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: '100%' }}
             transition={{ type: 'spring', damping: 25, stiffness: 200 }}
-            className="fixed inset-0 z-[99] bg-bg flex flex-col items-center justify-center p-6 overflow-y-auto"
+            className="fixed inset-0 z-[99] bg-bg flex flex-col items-center px-6 pt-24 pb-10 overflow-y-auto overscroll-contain"
           >
             <div className="flex flex-col items-center gap-6 my-auto text-center">
               {[

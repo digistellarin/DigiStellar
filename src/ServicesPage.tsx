@@ -99,7 +99,7 @@ export default function ServicesPage({
           transition={{ duration: 0.6 }}
         >
           <p className="text-accent text-sm font-semibold uppercase tracking-widest mb-4">Our Expertise</p>
-          <h1 className="font-display text-[clamp(2.5rem,6vw,4.5rem)] font-extrabold tracking-tight leading-[1.05] mb-8">
+          <h1 className="font-display text-[clamp(min(2.5rem,8.2vw),6vw,4.5rem)] font-extrabold tracking-tight leading-[1.05] mb-8">
             Services Built For <span className="text-accent">Exponential Growth.</span>
           </h1>
           <p className="text-muted text-lg leading-[1.7] max-w-[600px] mx-auto">

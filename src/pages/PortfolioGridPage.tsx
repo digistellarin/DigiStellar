@@ -69,7 +69,7 @@ export default function PortfolioGridPage({
           <p className="text-[11px] sm:text-xs uppercase tracking-[0.25em] font-semibold text-accent mb-3">
             OUR WORK
           </p>
-          <h1 className="font-display uppercase text-[clamp(2.25rem,5.5vw,4.25rem)] leading-[0.98] font-black tracking-tight text-white-soft mb-5">
+          <h1 className="font-display uppercase text-[clamp(min(2.25rem,8.2vw),5.5vw,4.25rem)] leading-[0.98] font-black tracking-tight text-white-soft mb-5">
             PROJECTS WE'VE BUILT
           </h1>
           <p className="text-muted text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
@@ -182,7 +182,7 @@ export default function PortfolioGridPage({
             aria-hidden="true" 
             className="absolute w-80 h-80 rounded-full bg-[radial-gradient(circle,rgba(249,69,45,0.12)_0%,transparent_70%)] blur-3xl -top-20 -right-20 pointer-events-none"
           />
-          <h2 className="font-display uppercase text-2xl sm:text-4xl font-extrabold text-white-soft tracking-tight mb-4">
+          <h2 className="font-display uppercase text-[length:min(1.5rem,7vw)] sm:text-4xl font-extrabold text-white-soft tracking-tight mb-4">
             HAVE A WEB OR PLATFORM PROJECT IN MIND?
           </h2>
           <p className="text-muted text-sm sm:text-base max-w-xl mx-auto mb-8 leading-relaxed">

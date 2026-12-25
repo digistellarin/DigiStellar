@@ -213,7 +213,7 @@ export default function ServicesCarousel({
         className={`${
           isDesktop
             ? 'sticky top-0 h-screen flex flex-col justify-center pt-20 pb-8 overflow-hidden'
-            : 'w-full'
+            : 'relative w-full overflow-hidden'
         }`}
       >
         {/* Ambient subtle background glow */}

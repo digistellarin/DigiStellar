@@ -68,7 +68,7 @@ export default function WebsiteDesignCostPage({
             <span>Market Analysis & Cost Breakdown</span>
           </div>
 
-          <h1 className="font-display uppercase text-[clamp(2.25rem,5.5vw,3.75rem)] leading-[1.02] font-black tracking-tight text-white-soft mb-6">
+          <h1 className="font-display uppercase text-[clamp(min(2.25rem,8.2vw),5.5vw,3.75rem)] leading-[1.02] font-black tracking-tight text-white-soft mb-6">
             Website Design Cost in India
           </h1>
 

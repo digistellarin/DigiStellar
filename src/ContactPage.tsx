@@ -87,7 +87,7 @@ export default function ContactPage({
             transition={{ duration: 0.6 }}
           >
             <p className="text-accent text-sm font-semibold uppercase tracking-widest mb-4">Get In Touch</p>
-            <h1 className="font-display text-[clamp(2.5rem,5vw,4rem)] font-extrabold tracking-tight leading-[1.1] mb-8">
+            <h1 className="font-display text-[clamp(min(2.5rem,8.2vw),5vw,4rem)] font-extrabold tracking-tight leading-[1.1] mb-8">
               Let's Start Your <span className="text-accent">Stellar Journey.</span>
             </h1>
             <p className="text-muted text-lg leading-[1.7] mb-12 max-w-[500px]">

@@ -124,7 +124,7 @@ export default function CaseStudyDetailPage({
             <span>{project.tag}</span>
           </div>
 
-          <h1 className="font-display uppercase text-[clamp(2.25rem,5.5vw,4rem)] leading-[0.98] font-black tracking-tight text-white-soft mb-6">
+          <h1 className="font-display uppercase text-[clamp(min(2.25rem,8.2vw),5.5vw,4rem)] leading-[0.98] font-black tracking-tight text-white-soft mb-6">
             {project.client}
           </h1>
 
@@ -476,7 +476,7 @@ export default function CaseStudyDetailPage({
             9. FINAL CTA
         ========================================================================= */}
         <section className="bg-bg-secondary border border-accent/30 rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden shadow-2xl">
-          <h2 className="font-display uppercase text-2xl sm:text-4xl font-extrabold text-white-soft tracking-tight mb-4">
+          <h2 className="font-display uppercase text-[length:min(1.5rem,7vw)] sm:text-4xl font-extrabold text-white-soft tracking-tight mb-4">
             NEED SOMETHING LIKE THIS BUILT?
           </h2>
           <p className="text-muted text-sm sm:text-base max-w-xl mx-auto mb-8 leading-relaxed">
