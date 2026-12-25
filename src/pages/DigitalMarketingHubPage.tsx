@@ -374,7 +374,7 @@ export default function DigitalMarketingHubPage({ handleMouseEnter, handleMouseL
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="pg-card">
             <div className="flex items-center gap-3 mb-3">
-              <span className="w-8 h-8 rounded-full bg-accent text-white font-bold text-base flex items-center justify-center">1</span>
+              <span className="w-8 h-8 shrink-0 rounded-full bg-accent text-white font-bold text-base flex items-center justify-center">1</span>
               <h3 className="pg-h3">Discovery & Audit</h3>
             </div>
             <p className="text-base text-muted leading-relaxed">
@@ -384,7 +384,7 @@ export default function DigitalMarketingHubPage({ handleMouseEnter, handleMouseL
 
           <div className="pg-card">
             <div className="flex items-center gap-3 mb-3">
-              <span className="w-8 h-8 rounded-full bg-accent text-white font-bold text-base flex items-center justify-center">2</span>
+              <span className="w-8 h-8 shrink-0 rounded-full bg-accent text-white font-bold text-base flex items-center justify-center">2</span>
               <h3 className="pg-h3">Strategic Architecture</h3>
             </div>
             <p className="text-base text-muted leading-relaxed">
@@ -394,7 +394,7 @@ export default function DigitalMarketingHubPage({ handleMouseEnter, handleMouseL
 
           <div className="pg-card">
             <div className="flex items-center gap-3 mb-3">
-              <span className="w-8 h-8 rounded-full bg-accent text-white font-bold text-base flex items-center justify-center">3</span>
+              <span className="w-8 h-8 shrink-0 rounded-full bg-accent text-white font-bold text-base flex items-center justify-center">3</span>
               <h3 className="pg-h3">Execution Sprints</h3>
             </div>
             <p className="text-base text-muted leading-relaxed">
@@ -404,7 +404,7 @@ export default function DigitalMarketingHubPage({ handleMouseEnter, handleMouseL
 
           <div className="pg-card">
             <div className="flex items-center gap-3 mb-3">
-              <span className="w-8 h-8 rounded-full bg-accent text-white font-bold text-base flex items-center justify-center">4</span>
+              <span className="w-8 h-8 shrink-0 rounded-full bg-accent text-white font-bold text-base flex items-center justify-center">4</span>
               <h3 className="pg-h3">Continuous Optimization</h3>
             </div>
             <p className="text-base text-muted leading-relaxed">
