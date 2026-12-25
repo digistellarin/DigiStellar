@@ -672,7 +672,7 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
           <div>
             <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Visual Proof & Identity Systems</div>
             <div className="text-sm font-semibold text-white-soft">
-              See identity implementations for <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Healthcare</Link> and consumer application styling for <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Cravio</Link>.
+              See identity implementations for <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Healthcare</Link> and consumer application styling for <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Quick Bite</Link>.
             </div>
           </div>
           <Link

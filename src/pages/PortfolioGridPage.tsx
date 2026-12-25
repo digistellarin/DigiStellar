@@ -124,17 +124,19 @@ export default function PortfolioGridPage({
                   <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold text-accent bg-accent/10 border border-accent/20 uppercase tracking-wider">
                     {project.tag}
                   </span>
-                  <a
-                    href={project.liveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-xs text-muted hover:text-accent transition-colors"
-                    title="Open live website in new tab"
-                  >
-                    <Globe size={13} />
-                    <span className="hidden sm:inline">Visit Live</span>
-                    <ExternalLink size={12} />
-                  </a>
+                  {project.liveUrl && (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs text-muted hover:text-accent transition-colors"
+                      title="Open live website in new tab"
+                    >
+                      <Globe size={13} />
+                      <span className="hidden sm:inline">Visit Live</span>
+                      <ExternalLink size={12} />
+                    </a>
+                  )}
                 </div>
 
                 {/* Client & Description */}

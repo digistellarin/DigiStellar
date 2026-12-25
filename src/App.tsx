@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useLayoutEffect, useRef } from 'react';
 import { motion, AnimatePresence, useScroll, useSpring, useTransform } from 'motion/react';
 import { Routes, Route, Link, useLocation, useNavigate } from 'react-router-dom';
 import WorksPage from './WorksPage.tsx';
@@ -108,6 +108,12 @@ export default function App() {
     }
   };
 
+  // The homepage uses the light theme in home.css; every other page keeps the dark one.
+  const isHome = location.pathname === '/';
+  useLayoutEffect(() => {
+    document.documentElement.classList.toggle('theme-paper', isHome);
+  }, [isHome]);
+
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 40);
@@ -194,7 +200,7 @@ export default function App() {
 
       {/* Global Navigation */}
       <nav className={`fixed top-0 left-0 right-0 z-[100] flex items-center justify-between px-[5vw] py-5 transition-all duration-300 ${isMobileMenuOpen ? 'bg-bg' : isScrolled ? 'bg-bg/90 backdrop-blur-lg border-b border-border-soft' : 'bg-transparent'}`}>
-        <Link to="/" className="font-display font-extrabold text-2xl tracking-tighter text-white-soft" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>
+        <Link to="/" className="site-logo font-extrabold text-2xl tracking-tighter text-white-soft" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>
           Digi<span className="text-accent">Stellar</span>
         </Link>
         
@@ -389,13 +395,7 @@ export default function App() {
 
       <Routes>
         <Route path="/" element={
-          <HomePage 
-            handleMouseEnter={handleMouseEnter} 
-            handleMouseLeave={handleMouseLeave} 
-            openContactModal={openContactModal}
-            selectedService={selectedService}
-            setSelectedService={setSelectedService}
-          />
+          <HomePage />
         } />
         <Route path="/works" element={
           <PortfolioGridPage 
@@ -571,6 +571,7 @@ export default function App() {
 
       {/* Shared Footer */}
       <Footer 
+        showWordmark={isHome}
         handleMouseEnter={handleMouseEnter} 
         handleMouseLeave={handleMouseLeave} 
       />

@@ -134,17 +134,19 @@ export default function CaseStudyDetailPage({
 
           {/* Prominent Live Link CTA */}
           <div className="flex flex-wrap items-center gap-4 mb-10">
-            <a
-              href={project.liveUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onMouseEnter={handleMouseEnter}
-              onMouseLeave={handleMouseLeave}
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-bold text-sm text-white-soft bg-accent hover:bg-[#e33420] shadow-[0_0_24px_rgba(249,69,45,0.35)] transition-all hover:-translate-y-0.5 active:translate-y-0"
-            >
-              <span>Visit Live Site</span>
-              <ExternalLink size={16} />
-            </a>
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onMouseEnter={handleMouseEnter}
+                onMouseLeave={handleMouseLeave}
+                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-bold text-sm text-white-soft bg-accent hover:bg-[#e33420] shadow-[0_0_24px_rgba(249,69,45,0.35)] transition-all hover:-translate-y-0.5 active:translate-y-0"
+              >
+                <span>Visit Live Site</span>
+                <ExternalLink size={16} />
+              </a>
+            )}
 
             <button
               type="button"
@@ -206,19 +208,21 @@ export default function CaseStudyDetailPage({
             screenTitle={`Live Preview: ${project.client}`}
             aspectRatio="aspect-[16/10]"
           />
-          <div className="mt-3 text-center text-xs text-muted flex items-center justify-center gap-2">
-            <span>Verified live deployment</span>
-            <span>·</span>
-            <a 
-              href={project.liveUrl} 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              className="text-accent hover:underline inline-flex items-center gap-1"
-            >
-              <span>Open in full tab ({project.liveUrl})</span>
-              <ExternalLink size={11} />
-            </a>
-          </div>
+          {project.liveUrl && (
+            <div className="mt-3 text-center text-xs text-muted flex items-center justify-center gap-2">
+              <span>Verified live deployment</span>
+              <span>·</span>
+              <a 
+                href={project.liveUrl} 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-accent hover:underline inline-flex items-center gap-1"
+              >
+                <span>Open in full tab ({project.liveUrl})</span>
+                <ExternalLink size={11} />
+              </a>
+            </div>
+          )}
         </section>
 
         {/* =========================================================================
@@ -355,9 +359,11 @@ export default function CaseStudyDetailPage({
                   <p className="text-muted text-base sm:text-lg leading-relaxed mb-4">
                     {project.outcome}
                   </p>
-                  <div className="text-xs text-muted">
-                    Live system console: <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-mono">{project.liveUrl}</a>
-                  </div>
+                  {project.liveUrl && (
+                    <div className="text-xs text-muted">
+                      Live system console: <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-mono">{project.liveUrl}</a>
+                    </div>
+                  )}
                 </div>
               </div>
             </div>

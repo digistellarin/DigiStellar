@@ -631,7 +631,7 @@ export default function PricingPage({
             <div>
               <div className="text-sm font-bold text-white-soft mb-1">Want to review verified software & site builds first?</div>
               <div className="text-xs text-muted">
-                Inspect our multi-city food delivery platform (<Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Cravio</Link>) or pharmaceutical catalog (<Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic</Link>).
+                Inspect our multi-city food delivery platform (<Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Quick Bite</Link>) or pharmaceutical catalog (<Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic</Link>).
               </div>
             </div>
             <Link

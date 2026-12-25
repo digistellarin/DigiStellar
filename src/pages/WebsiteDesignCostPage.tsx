@@ -126,7 +126,7 @@ export default function WebsiteDesignCostPage({
           </div>
 
           <p className="text-xs text-muted leading-relaxed">
-            See our live references: Inspect our <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Cravio Multi-City Admin Console</Link> and <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Corporate Healthcare Platform</Link> to see the exact fidelity these tiers represent.
+            See our live references: Inspect our <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Quick Bite Multi-City Admin Console</Link> and <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Corporate Healthcare Platform</Link> to see the exact fidelity these tiers represent.
           </p>
         </section>
 

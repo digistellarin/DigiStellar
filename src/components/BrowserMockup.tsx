@@ -33,24 +33,28 @@ export default function BrowserMockup({
         <div className="flex-1 max-w-md mx-auto bg-[#0e0e12] border border-white/[0.06] rounded-md px-3 py-1 flex items-center justify-between text-[11px] text-muted truncate">
           <div className="flex items-center gap-1.5 truncate">
             <Lock size={11} className="text-accent shrink-0" />
-            <span className="truncate text-white-soft/80">{url}</span>
+            <span className="truncate text-white-soft/80">{url || 'Android app'}</span>
           </div>
-          <a 
-            href={url} 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            title="Open live website in new tab"
-            className="text-muted hover:text-accent ml-2 shrink-0 transition-colors"
-          >
-            <ExternalLink size={12} />
-          </a>
+          {url && (
+            <a 
+              href={url} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              title="Open live website in new tab"
+              className="text-muted hover:text-accent ml-2 shrink-0 transition-colors"
+            >
+              <ExternalLink size={12} />
+            </a>
+          )}
         </div>
 
         {/* Status indicator */}
-        <div className="hidden sm:flex items-center gap-1.5 text-[10px] text-muted shrink-0">
-          <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-          <span>Live Site</span>
-        </div>
+        {url && (
+          <div className="hidden sm:flex items-center gap-1.5 text-[10px] text-muted shrink-0">
+            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+            <span>Live Site</span>
+          </div>
+        )}
       </div>
 
       {/* Screen Mockup Body */}
@@ -70,12 +74,12 @@ export default function BrowserMockup({
         ) : (
           /* 2. Fallback UI Mockups */
           <>
-            {/* CRAVIO ADMIN MOCKUP */}
+            {/* QUICK BITE ADMIN MOCKUP */}
             {type === 'cravio' && (
               <div className="w-full h-full flex flex-col bg-[#0f1117] text-xs font-sans">
                 <div className="bg-[#161922] border-b border-white/[0.08] px-4 py-2.5 flex items-center justify-between">
                   <div className="flex items-center gap-3">
-                    <span className="font-display font-black text-sm tracking-wider text-accent">CRAVIO</span>
+                    <span className="font-display font-black text-sm tracking-wider text-accent">QUICK BITE</span>
                     <span className="text-[10px] px-2 py-0.5 rounded bg-accent/15 text-accent font-semibold">ADMIN CONSOLE</span>
                   </div>
                   <div className="flex items-center gap-2">

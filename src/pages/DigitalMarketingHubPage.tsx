@@ -693,7 +693,7 @@ export default function DigitalMarketingHubPage({ handleMouseEnter, handleMouseL
           <div>
             <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Growth Benchmarks</div>
             <div className="text-sm font-semibold text-white-soft">
-              See how our digital solutions drove growth for <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Cravio Multi-City Platform</Link> and <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Healthcare</Link>.
+              See how our digital solutions drove growth for <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Quick Bite Multi-City Platform</Link> and <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Healthcare</Link>.
             </div>
           </div>
           <Link

@@ -644,7 +644,7 @@ export default function SocialMediaHubPage({ handleMouseEnter, handleMouseLeave,
           <div>
             <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Brand Experiences</div>
             <div className="text-sm font-semibold text-white-soft">
-              See consumer engagement platforms like <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Cravio Multi-City</Link> and institutional portals like <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic</Link>.
+              See consumer engagement platforms like <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Quick Bite Multi-City</Link> and institutional portals like <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic</Link>.
             </div>
           </div>
           <Link

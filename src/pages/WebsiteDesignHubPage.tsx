@@ -486,12 +486,12 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
           {[
             {
               slug: 'cravio-food-delivery-platform',
-              client: 'Cravio',
+              client: 'Quick Bite',
               tag: 'Full-Stack Platform & Admin Console',
               desc: 'Food delivery operations console with multi-city dispatch, RBAC, live driver monitoring, and merchant settlement automation.',
               stack: 'Next.js · React · TypeScript · RBAC',
-              liveUrl: 'https://cravio-admin.vercel.app/',
-              imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225231.png'
+              liveUrl: '',
+              imageUrl: '/images/home/quick-bite-cover.webp'
             },
             {
               slug: 'reymedic',
@@ -555,15 +555,17 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
                     <h3 className="font-display font-bold text-lg text-white-soft group-hover:text-accent transition-colors">
                       {item.client}
                     </h3>
-                    <a
-                      href={item.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-muted hover:text-accent transition-colors p-1"
-                      title="Open live site"
-                    >
-                      <ExternalLink size={13} />
-                    </a>
+                    {item.liveUrl && (
+                      <a
+                        href={item.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-muted hover:text-accent transition-colors p-1"
+                        title="Open live site"
+                      >
+                        <ExternalLink size={13} />
+                      </a>
+                    )}
                   </div>
                   <p className="text-xs text-muted leading-relaxed mb-4">
                     {item.desc}
@@ -785,7 +787,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
           <div>
             <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Live Technical References</div>
             <div className="text-sm font-semibold text-white-soft">
-              Explore our custom builds: <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Cravio Multi-City Console</Link>, <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Healthcare</Link>, and <Link to="/portfolio/rapid-care-pharma" className="text-accent hover:underline">Rapid Care Pharma</Link>.
+              Explore our custom builds: <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Quick Bite Multi-City Console</Link>, <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Healthcare</Link>, and <Link to="/portfolio/rapid-care-pharma" className="text-accent hover:underline">Rapid Care Pharma</Link>.
             </div>
           </div>
           <Link

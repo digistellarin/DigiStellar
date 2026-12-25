@@ -17,6 +17,7 @@ export interface ProjectData {
   filterCategories: string[];
   oneLine: string;
   summary: string;
+  /** Empty when there is no public site to open. */
   liveUrl: string;
   imageUrl: string;
   industry: string;
@@ -43,24 +44,24 @@ export interface ProjectData {
 export const projectsData: ProjectData[] = [
   {
     slug: 'cravio-food-delivery-platform',
-    client: 'Cravio',
-    title: 'Cravio — Food Delivery Platform Case Study | Digistellar',
-    metaTitle: 'Cravio — Food Delivery Platform Case Study | Digistellar',
-    metaDescription: 'How we built Cravio: a multi-city food delivery platform with a full operations console — live order tracking, per-city reporting, payments and settlements.',
-    h1: 'Cravio',
+    client: 'Quick Bite',
+    title: 'Quick Bite — Food Delivery Platform Case Study | Digistellar',
+    metaTitle: 'Quick Bite — Food Delivery Platform Case Study | Digistellar',
+    metaDescription: 'How we built Quick Bite: a multi-city food delivery platform with a full operations console — live order tracking, per-city reporting, payments and settlements.',
+    h1: 'Quick Bite',
     tag: 'Web Development · Operations Console · SaaS',
     category: 'Admin Dashboards',
     filterCategories: ['Web Development', 'Admin Dashboards'],
-    oneLine: 'How we built Cravio: a multi-city food delivery platform with a full operations console — live order tracking, per-city reporting, payments and settlements.',
-    summary: 'How we built Cravio: a multi-city food delivery platform with a full operations console — live order tracking, per-city reporting, payments and settlements.',
-    liveUrl: 'https://cravio-admin.vercel.app/',
-    imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225231.png',
+    oneLine: 'How we built Quick Bite: a multi-city food delivery platform with a full operations console — live order tracking, per-city reporting, payments and settlements.',
+    summary: 'How we built Quick Bite: a multi-city food delivery platform with a full operations console — live order tracking, per-city reporting, payments and settlements.',
+    liveUrl: '',
+    imageUrl: '/images/home/quick-bite-cover.webp',
     industry: 'Food Tech, On-Demand Logistics & Marketplace Platforms',
     scope: 'Full-Stack Architecture, Customer Frontend, Multi-City Operations Console, RBAC & Financial Settlements',
     stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Server-Side Rendering (SSR)', 'Role-Based Access Control (RBAC)', 'REST APIs'],
     year: '2025 – 2026',
     overview: [
-      'Cravio is a food delivery platform operating across four cities. Unlike a single-audience website, it is a three-sided marketplace: customers ordering food, restaurants receiving and fulfilling those orders, and delivery partners moving between them. Each side needs a different interface, and all three need to stay in sync in real time.',
+      'Quick Bite is a food delivery platform operating across four cities. Unlike a single-audience website, it is a three-sided marketplace: customers ordering food, restaurants receiving and fulfilling those orders, and delivery partners moving between them. Each side needs a different interface, and all three need to stay in sync in real time.',
       'We built the customer-facing frontend, the backend services underneath it, and the internal operations console the team uses to run the business day to day.',
       'In high-velocity urban logistics, managing on-demand meal delivery is not merely about presenting digital menus. It requires orchestrating time-sensitive dispatches, monitoring rider availability across zones, resolving payment authorization hiccups, and keeping accounting ledgers synchronized. Digistellar engineered the centralized architecture that makes multi-city operations sustainable.'
     ],
@@ -92,13 +93,13 @@ export const projectsData: ProjectData[] = [
     technicalApproach: 'Built on Next.js and React with server-side rendering, so the console loads fast even on the slower cellular and hotspot connections field staff often work from. Twelve distinct modules share one design system, so a new section looks and behaves like every existing one and staff do not have to relearn the interface. Authentication is role-based with city-level scoping applied at the data layer rather than hidden in the UI — the correct place for it, since hiding a menu item is not access control.',
     screenshots: [
       {
-        title: 'Cravio Multi-City Operations Console',
-        caption: 'Central operations command center featuring real-time orders, net revenue analytics, delivery turnaround telemetry, and the live Needs Attention triage queue.',
-        imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225231.png',
+        title: 'Quick Bite Customer, Restaurant and Rider Apps',
+        caption: 'Ordering and payment in the customer app, order handling in the restaurant app, and earnings in the rider app. Shown with sample restaurants and orders.',
+        imageUrl: '/images/home/quick-bite-cover.webp',
         type: 'admin'
       }
     ],
-    outcome: 'Cravio\'s team runs a multi-city operation from one interface — tracking live orders, catching failed payments the day they happen, settling restaurant payouts, and comparing city performance without exporting anything to a spreadsheet.',
+    outcome: 'Quick Bite\'s team runs a multi-city operation from one interface — tracking live orders, catching failed payments the day they happen, settling restaurant payouts, and comparing city performance without exporting anything to a spreadsheet.',
     whatThisDemonstrates: 'Most agency portfolios contain brochure websites. This is an operational platform with real financial flows, live data, multi-tenant access control and reporting a business makes decisions on. If you need something closer to software than to a website, this is the relevant reference.',
     relatedServices: [
       { name: 'Website Design & Custom Web Development', path: '/website-design-and-development' },
@@ -164,7 +165,7 @@ export const projectsData: ProjectData[] = [
     ],
     relatedProjects: [
       { name: 'Rapid Care Pharma', slug: 'rapid-care-pharma', desc: 'Corporate pharmaceutical formulations and commercial distributor inquiry portal.' },
-      { name: 'Cravio Operations Console', slug: 'cravio-food-delivery-platform', desc: 'Multi-city on-demand food delivery platform & administrative console.' }
+      { name: 'Quick Bite Operations Console', slug: 'cravio-food-delivery-platform', desc: 'Multi-city on-demand food delivery platform & administrative console.' }
     ],
     prevSlug: 'cravio-food-delivery-platform',
     nextSlug: 'websynix'
@@ -317,7 +318,7 @@ export const projectsData: ProjectData[] = [
     ],
     relatedProjects: [
       { name: 'Reymedic Healthcare', slug: 'reymedic', desc: 'Server-rendered corporate healthcare and medical supplies catalog.' },
-      { name: 'Cravio Operations Console', slug: 'cravio-food-delivery-platform', desc: 'Multi-city on-demand food delivery platform & administrative console.' }
+      { name: 'Quick Bite Operations Console', slug: 'cravio-food-delivery-platform', desc: 'Multi-city on-demand food delivery platform & administrative console.' }
     ],
     prevSlug: 'satyanarayan-group-of-institutions',
     nextSlug: 'cravio-food-delivery-platform'
