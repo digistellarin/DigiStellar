@@ -92,7 +92,7 @@ function AuditForm() {
   };
 
   return (
-    <form className="hp-form" onSubmit={handleSubmit}>
+    <form className="hp-form" data-clarity-mask="true" onSubmit={handleSubmit}>
       <input type="hidden" name="_source" value="homepage_audit" />
       <input type="hidden" name="_subject" value="New video audit request — Digistellar" />
       <div>

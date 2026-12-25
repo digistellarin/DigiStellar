@@ -452,7 +452,7 @@ export default function LeadPopup({
                 </div>
               )}
 
-              <form onSubmit={handleSubmit} className="space-y-3.5">
+              <form data-clarity-mask="true" onSubmit={handleSubmit} className="space-y-3.5">
                 {/* Name Field */}
                 <div>
                   <label htmlFor="lead-name" className="block text-[0.75rem] font-semibold text-muted uppercase tracking-wider mb-1">

@@ -30,6 +30,7 @@ import PortfolioGridPage from './pages/PortfolioGridPage.tsx';
 import CaseStudyDetailPage from './pages/CaseStudyDetailPage.tsx';
 import BlogPage from './pages/BlogPage.tsx';
 import ArticlePage from './pages/ArticlePage.tsx';
+import PrivacyPage from './pages/PrivacyPage.tsx';
 import NotFoundPage from './pages/NotFoundPage.tsx';
 import Footer from './components/Footer.tsx';
 import StickyWhatsApp from './components/StickyWhatsApp.tsx';
@@ -483,6 +484,7 @@ export default function App() {
           />
         } />
 
+        <Route path="/privacy-policy" element={<PrivacyPage />} />
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/blog/:slug" element={<ArticlePage openContactModal={openContactModal} />} />
 
@@ -600,7 +602,7 @@ export default function App() {
                 </ul>
               </div>
 
-              <form className="hp-form" onSubmit={handleModalSubmit}>
+              <form className="hp-form" data-clarity-mask="true" onSubmit={handleModalSubmit}>
                 <input type="hidden" name="_next" value="https://digistellar.in/thank-you" />
                 <input type="hidden" name="_source" value="contact_modal" />
                 <div>

@@ -73,7 +73,7 @@ export default function ContactPage({ selectedService, setSelectedService }: {
             </div>
           </div>
 
-          <form className="hp-form" onSubmit={handleSubmit} action="https://formspree.io/f/xlgpkden" method="POST">
+          <form className="hp-form" data-clarity-mask="true" onSubmit={handleSubmit} action="https://formspree.io/f/xlgpkden" method="POST">
             <h2 className="sr-only">Send us a message</h2>
             <input type="hidden" name="_next" value="https://digistellar.in/thank-you" />
             <input type="hidden" name="_source" value="contact_page" />

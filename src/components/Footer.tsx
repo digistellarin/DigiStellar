@@ -137,7 +137,7 @@ export default function Footer({ handleMouseEnter, handleMouseLeave }: FooterPro
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
           <p>© 2026 Digistellar Digital Marketing. All rights reserved.</p>
           <div className="flex items-center gap-6">
-            <Link to="/contact" className="hover:text-white-soft transition-colors">Privacy Policy</Link>
+            <Link to="/privacy-policy" className="hover:text-white-soft transition-colors">Privacy Policy</Link>
             <Link to="/contact" className="hover:text-white-soft transition-colors">Terms of Service</Link>
             <span className="text-accent">✦ Built with precision in Hyderabad</span>
           </div>
