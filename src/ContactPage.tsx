@@ -5,7 +5,7 @@ import { SendError, ServiceOptions } from './components/LeadFormParts';
 import { sendLead } from './utils/sendLead';
 
 const contacts = [
-  { title: 'Email', value: 'hello@digistellar.in', link: 'mailto:hello@digistellar.in' },
+  { title: 'Email', value: 'digistellar.in@gmail.com', link: 'mailto:digistellar.in@gmail.com' },
   { title: 'Call', value: '+91 99511 12341', link: 'tel:+919951112341' },
   { title: 'WhatsApp', value: '+91 76848 65330', link: 'https://wa.me/917684865330' },
   { title: 'Visit', value: 'Hyderabad, Telangana', link: 'https://maps.google.com/?q=Hyderabad,Telangana' },
@@ -37,7 +37,7 @@ export default function ContactPage({ selectedService, setSelectedService }: {
     <main id="contact-main" className="hp">
       <SEO
         title="Contact Us | Digistellar Digital Marketing Hyderabad"
-        description="Get in touch with Digistellar for digital marketing, SEO, Google Ads, website design and branding in Hyderabad. Call +91 99511 12341 or email hello@digistellar.in."
+        description="Get in touch with Digistellar for digital marketing, SEO, Google Ads, website design and branding in Hyderabad. Call +91 99511 12341 or email digistellar.in@gmail.com."
         canonical="https://digistellar.in/contact"
         schema={{
           "@context": "https://schema.org",
@@ -49,7 +49,7 @@ export default function ContactPage({ selectedService, setSelectedService }: {
             "@type": "ProfessionalService",
             "name": "Digistellar Digital Marketing",
             "telephone": "+91-99511-12341",
-            "email": "hello@digistellar.in"
+            "email": "digistellar.in@gmail.com"
           }
         }}
       />

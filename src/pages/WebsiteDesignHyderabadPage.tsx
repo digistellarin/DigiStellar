@@ -61,7 +61,7 @@ export default function WebsiteDesignHyderabadPage({ handleMouseEnter, handleMou
         "@id": "https://digistellar.in/#organization",
         "name": "Digistellar Digital Marketing",
         "telephone": "+91-99511-12341",
-        "email": "hello@digistellar.in"
+        "email": "digistellar.in@gmail.com"
       },
       "areaServed": [
         { "@type": "City", "name": "Hyderabad" },

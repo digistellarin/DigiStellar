@@ -32,11 +32,11 @@ export default function Footer({ handleMouseEnter, handleMouseLeave }: FooterPro
 
             <div className="space-y-3 mb-6">
               <a 
-                href="mailto:hello@digistellar.in" 
+                href="mailto:digistellar.in@gmail.com" 
                 className="flex items-center gap-3 text-xs sm:text-sm text-muted hover:text-white-soft transition-colors"
               >
                 <Mail size={16} className="text-accent shrink-0" />
-                <span>hello@digistellar.in</span>
+                <span>digistellar.in@gmail.com</span>
               </a>
               <a 
                 href="tel:+919951112341" 

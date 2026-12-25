@@ -583,7 +583,7 @@ export default function App() {
               <div className="lead-modal-side">
                 <h2 id="contact-modal-title">Tell us about your project</h2>
                 <ul>
-                  <li><a href="mailto:hello@digistellar.in">hello@digistellar.in</a></li>
+                  <li><a href="mailto:digistellar.in@gmail.com">digistellar.in@gmail.com</a></li>
                   <li><a href="tel:+919951112341">+91 99511 12341</a></li>
                   <li><a href="https://wa.me/917684865330">WhatsApp +91 76848 65330</a></li>
                 </ul>
