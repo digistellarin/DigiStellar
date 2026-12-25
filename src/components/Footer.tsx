@@ -94,6 +94,7 @@ export default function Footer({ handleMouseEnter, handleMouseLeave }: FooterPro
               <li><Link to="/pricing" className="text-muted hover:text-white-soft transition-colors text-accent font-medium">Pricing & Packages</Link></li>
               <li><Link to="/website-design-cost" className="text-muted hover:text-white-soft transition-colors">Website Cost Guide</Link></li>
               <li><Link to="/seo-packages-and-pricing" className="text-muted hover:text-white-soft transition-colors">SEO Pricing Guide</Link></li>
+              <li><Link to="/blog" className="text-muted hover:text-white-soft transition-colors">Blog</Link></li>
               <li><Link to="/contact" className="text-muted hover:text-white-soft transition-colors">Contact Us</Link></li>
             </ul>
           </div>

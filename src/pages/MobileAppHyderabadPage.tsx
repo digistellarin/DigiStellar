@@ -175,7 +175,7 @@ export default function MobileAppHyderabadPage({ openContactModal }: { openConta
               Ask for a quote
             </button>
           </div>
-          <p className="mb-6">Four things move the price up or down:</p>
+          <p className="mb-6">Four things move the price up or down. Our <Link to="/blog/mobile-app-development-cost-in-india" className="underline underline-offset-4 font-semibold">app cost guide</Link> explains them in more detail.</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {costDrivers.map(driver => (
               <div key={driver.title} className="pg-card">

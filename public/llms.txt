@@ -19,6 +19,7 @@ Digistellar works with growing businesses of most kinds: local service businesse
 - [Home](https://digistellar.in/): Overview of Digistellar, services and process.
 - [Services](https://digistellar.in/services): All six service lines explained.
 - [Portfolio](https://digistellar.in/portfolio): Client work and case studies.
+- [Blog](https://digistellar.in/blog): Guides on app costs, Google Maps and healthcare advertising rules.
 - [Contact](https://digistellar.in/contact): Enquiry form, phone, WhatsApp and email.
 
 ## How Digistellar works

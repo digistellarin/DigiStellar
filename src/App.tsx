@@ -28,6 +28,8 @@ import SEO from './components/SEO.tsx';
 import HomePage from './pages/HomePage.tsx';
 import PortfolioGridPage from './pages/PortfolioGridPage.tsx';
 import CaseStudyDetailPage from './pages/CaseStudyDetailPage.tsx';
+import BlogPage from './pages/BlogPage.tsx';
+import ArticlePage from './pages/ArticlePage.tsx';
 import NotFoundPage from './pages/NotFoundPage.tsx';
 import Footer from './components/Footer.tsx';
 import StickyWhatsApp from './components/StickyWhatsApp.tsx';
@@ -336,6 +338,7 @@ export default function App() {
                 { name: 'Services Overview', path: '/services' },
                 { name: 'Portfolio', path: '/portfolio' },
                 { name: 'Pricing & Packages', path: '/pricing' },
+                { name: 'Blog', path: '/blog' },
                 { name: 'Contact Us', path: '/contact' }
               ].map((item) => (
                 <Link 
@@ -479,6 +482,9 @@ export default function App() {
             openContactModal={openContactModal} 
           />
         } />
+
+        <Route path="/blog" element={<BlogPage />} />
+        <Route path="/blog/:slug" element={<ArticlePage openContactModal={openContactModal} />} />
 
         {/* Hyderabad Specialized SEO Landing Pages */}
         <Route path="/digital-marketing-services-in-hyderabad" element={
