@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { ArrowRight, ShieldCheck, Video, MessageCircle, CheckCircle2, XCircle } from 'lucide-react';
 import SEO from '../components/SEO';
+import { websitePackages } from '../data/websitePackages';
 
 interface PricingPageProps {
   handleMouseEnter?: () => void;
@@ -15,77 +16,10 @@ export default function PricingPage({
   handleMouseLeave,
   openContactModal
 }: PricingPageProps) {
-  const websitePackages = [
-    {
-      name: 'Starter Website',
-      price: '₹25,000 – ₹40,000',
-      period: 'one-time',
-      desc: 'Ideal for local businesses, clinics, and professional practices needing an authoritative online foundation.',
-      features: [
-        'Up to 5 pages engineered for conversion',
-        'Fully mobile-responsive & fast loading',
-        'Foundational technical & on-page SEO setup',
-        'Google Business Profile integration & map setup',
-        'Direct inquiry contact form & spam protection',
-        '1 month post-launch technical support'
-      ],
-      ctaText: 'Get Starter Scope',
-      popular: false
-    },
-    {
-      name: 'Business Website',
-      price: '₹50,000 – ₹85,000',
-      period: 'one-time',
-      desc: 'For growing companies that require self-serve editing, multi-service architecture, and search indexation.',
-      features: [
-        '10–15 structured content pages',
-        'Content management system (CMS) so you edit yourself',
-        'Full on-page SEO, schema markup & meta hierarchy',
-        'Google Analytics 4 & conversion event tracking',
-        'High-speed server architecture & caching',
-        '3 months post-launch technical support'
-      ],
-      ctaText: 'Get Business Scope',
-      popular: true
-    },
-    {
-      name: 'E-commerce Store',
-      price: '₹85,000 – ₹1,50,000',
-      period: 'one-time',
-      desc: 'Complete commercial digital storefront built for seamless transaction flows and mobile checkout speed.',
-      features: [
-        'Full online store architecture',
-        'Indian & international payment gateway integration',
-        'Structured product catalogue & taxonomy',
-        'Automated order management & notifications',
-        'Product-level schema & commercial SEO',
-        'Inventory tracking & customer portal'
-      ],
-      ctaText: 'Get E-commerce Scope',
-      popular: false
-    },
-    {
-      name: 'Web Application',
-      price: 'From ₹1,50,000',
-      period: 'custom quote',
-      desc: 'Custom software platforms, operations consoles, and multi-tenant systems engineered to scale.',
-      features: [
-        'Custom frontend & backend engineering (Next.js/React)',
-        'Administrative operations consoles & dashboards',
-        'Role-Based Access Control (RBAC) & permissions',
-        'Third-party API integrations & database systems',
-        'Live data telemetry, audit logs & settlements',
-        'Dedicated deployment infrastructure'
-      ],
-      ctaText: 'Discuss Custom App',
-      popular: false
-    }
-  ];
-
   const monthlyRetainers = [
     {
       name: 'Growth Essentials',
-      price: '₹20,000 – ₹30,000',
+      price: '₹15,000 – ₹25,000',
       period: '/ month',
       desc: 'Foundation for steady search authority and local customer acquisition.',
       features: [
@@ -131,7 +65,7 @@ export default function PricingPage({
     '@type': 'WebPage',
     'name': 'Digital Marketing & Website Pricing in India | Digistellar',
     'url': 'https://digistellar.in/pricing',
-    'description': 'Clear pricing for websites, SEO, ads and branding. Websites from ₹25,000, monthly retainers from ₹20,000. No hidden costs, no lock-in contracts.',
+    'description': 'Clear pricing for websites, apps, SEO, ads and branding. Websites from ₹7,000, monthly marketing from ₹15,000. No hidden costs, no lock-in contracts.',
     'breadcrumb': {
       '@type': 'BreadcrumbList',
       'itemListElement': [
@@ -152,8 +86,8 @@ export default function PricingPage({
     'mainEntity': {
       '@type': 'PriceSpecification',
       'priceCurrency': 'INR',
-      'minPrice': '20000',
-      'description': 'Website development from ₹25,000, monthly marketing retainers from ₹20,000.'
+      'minPrice': '7000',
+      'description': 'Websites from ₹7,000, monthly marketing from ₹15,000.'
     }
   };
 
@@ -161,7 +95,7 @@ export default function PricingPage({
     <main id="pricing-main" className="pg pg-sun">
       <SEO
         title="Digital Marketing & Website Pricing in India | Digistellar"
-        description="Clear pricing for websites, SEO, ads and branding. Websites from ₹25,000, monthly retainers from ₹20,000. No hidden costs, no lock-in contracts."
+        description="Clear pricing for websites, apps, SEO, ads and branding. Websites from ₹7,000, monthly marketing from ₹15,000. No hidden costs, no lock-in contracts."
         canonical="https://digistellar.in/pricing"
         schema={pricingSchema}
       />
@@ -217,7 +151,7 @@ export default function PricingPage({
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-x-4 mb-6">
             <div>
               <h2 className="pg-h2">
-                Website Projects
+                Websites and Apps
               </h2>
             </div>
             <Link 
@@ -229,7 +163,7 @@ export default function PricingPage({
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
             {websitePackages.map((pkg, idx) => (
               <div 
                 key={idx} 
@@ -267,7 +201,7 @@ export default function PricingPage({
 
                 <button
                   type="button"
-                  onClick={() => openContactModal && openContactModal(`Website Project: ${pkg.name}`)}
+                  onClick={() => openContactModal && openContactModal(`Package: ${pkg.name}`)}
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}
                   className={`pg-btn w-full ${pkg.popular ? 'pg-btn-solid' : 'pg-btn-line'}`}
@@ -424,10 +358,10 @@ export default function PricingPage({
               <div className="pg-card-in mb-6">
                 <div className="text-base text-muted mb-1">Standard Fee Structure</div>
                 <div className="text-xl sm:text-2xl font-extrabold text-accent mb-2">
-                  15–20% <span className="text-base font-normal text-muted">of monthly ad spend</span>
+                  15% <span className="text-base font-normal text-muted">of monthly ad spend</span>
                 </div>
                 <div className="text-base text-muted">
-                  Minimum management fee: <strong className="text-white-soft">₹15,000 / month</strong>
+                  Or, if higher: <strong className="text-white-soft">₹15,000 / month</strong>
                 </div>
               </div>
 

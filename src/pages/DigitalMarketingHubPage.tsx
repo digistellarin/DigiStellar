@@ -465,7 +465,7 @@ export default function DigitalMarketingHubPage({ handleMouseEnter, handleMouseL
                 <td className="p-4 sm:p-5 font-semibold text-white-soft">Monthly Overhead</td>
                 <td className="p-4 sm:p-5">₹1,50,000 – ₹3,50,000+ (Salaries, ESI, PF, SaaS tools)</td>
                 <td className="p-4 sm:p-5">₹15,000 – ₹40,000 per person (Fractured across 3–4 roles)</td>
-                <td className="p-4 sm:p-5 text-white-soft font-medium">₹20,000 – ₹80,000 flat retainer (All-inclusive expertise)</td>
+                <td className="p-4 sm:p-5 text-white-soft font-medium">₹20,000 – ₹1,20,000 flat retainer (All-inclusive expertise)</td>
               </tr>
               <tr>
                 <td className="p-4 sm:p-5 font-semibold text-white-soft">Skill Breadth</td>
@@ -554,13 +554,13 @@ export default function DigitalMarketingHubPage({ handleMouseEnter, handleMouseL
                 Most Popular
               </div>
               <h3 className="pg-h3">Multi-Channel Scale</h3>
-              <p className="text-2xl font-extrabold text-accent mb-3">₹45,000 – ₹80,000<span className="text-base text-muted font-normal"> /mo</span></p>
+              <p className="text-2xl font-extrabold text-accent mb-3">₹40,000 – ₹60,000<span className="text-base text-muted font-normal"> /mo</span></p>
               <p className="text-base text-muted leading-relaxed mb-4">
-                Full-funnel customer acquisition combining technical SEO, Google Ads management, paid social ads, and weekly short-form video production.
+                Technical SEO, social media on two platforms, content and weekly short-form video, planned together.
               </p>
               <ul className="text-base text-muted space-y-2">
                 <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Comprehensive SEO Sprints</li>
-                <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Google & Meta Ads Management</li>
+                <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Articles, Creatives & Copy</li>
                 <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Weekly Video Reels & SMM</li>
                 <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Landing Page Optimization</li>
               </ul>
@@ -568,12 +568,12 @@ export default function DigitalMarketingHubPage({ handleMouseEnter, handleMouseL
 
             <div className="pg-card">
               <h3 className="pg-h3">Market Leader</h3>
-              <p className="text-2xl font-extrabold text-accent mb-3">₹1,00,000+<span className="text-base text-muted font-normal"> /mo</span></p>
+              <p className="text-2xl font-extrabold text-accent mb-3">₹75,000 – ₹1,20,000<span className="text-base text-muted font-normal"> /mo</span></p>
               <p className="text-base text-muted leading-relaxed mb-4">
                 Enterprise omnichannel domination for rapid-growth companies requiring daily multi-platform campaigns, custom web engineering, and dedicated strategists.
               </p>
               <ul className="text-base text-muted space-y-2">
-                <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Omnichannel Ad Management</li>
+                <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Google & Meta Ads Included</li>
                 <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> High-Volume Video Production</li>
                 <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Dedicated Account Lead</li>
               </ul>

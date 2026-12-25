@@ -553,12 +553,13 @@ export default function LeadPopup({
                     onMouseLeave={handleMouseLeave}
                   >
                     <option value="" disabled>Select estimated budget…</option>
-                    <option value="Under ₹25,000">Under ₹25,000</option>
+                    <option value="Under ₹10,000">Under ₹10,000</option>
+                    <option value="₹10,000 – ₹25,000">₹10,000 – ₹25,000</option>
                     <option value="₹25,000 – ₹50,000">₹25,000 – ₹50,000</option>
                     <option value="₹50,000 – ₹1,00,000">₹50,000 – ₹1,00,000</option>
                     <option value="₹1,00,000 – ₹3,00,000">₹1,00,000 – ₹3,00,000</option>
                     <option value="₹3,00,000+">₹3,00,000+</option>
-                    <option value="Monthly retainer — ₹20,000–₹40,000/mo">Monthly retainer — ₹20,000–₹40,000/mo</option>
+                    <option value="Monthly retainer — ₹15,000–₹40,000/mo">Monthly retainer — ₹15,000–₹40,000/mo</option>
                     <option value="Monthly retainer — ₹40,000+/mo">Monthly retainer — ₹40,000+/mo</option>
                     <option value="Not sure yet">Not sure yet</option>
                   </select>

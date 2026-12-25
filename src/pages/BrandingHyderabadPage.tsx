@@ -12,7 +12,7 @@ interface PageProps {
 const faqs = [
   {
     q: 'How much does logo design and branding cost in Hyderabad?',
-    a: 'In Hyderabad, our dedicated logo design packages start from ₹10,000 for an essential vector mark with color variations and high-resolution exports. Complete corporate brand identity systems—which include multiple creative design concepts, full typography hierarchies, color systems, comprehensive brand guidelines documentation, social media toolkits, and stationery design—range between ₹25,000 and ₹50,000+. We operate with clear, fixed-fee proposals with zero hidden licensing charges.'
+    a: 'In Hyderabad, our dedicated logo design packages start from ₹8,000 for an essential vector mark with color variations and high-resolution exports. Complete corporate brand identity systems—which include multiple creative design concepts, full typography hierarchies, color systems, comprehensive brand guidelines documentation, social media toolkits, and stationery design—range between ₹20,000 and ₹50,000. We operate with clear, fixed-fee proposals with zero hidden licensing charges.'
   },
   {
     q: 'How long does the branding process take?',
@@ -352,10 +352,10 @@ export default function BrandingHyderabadPage({ handleMouseEnter, handleMouseLea
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-4">
             <div className="pg-card">
               <h3 className="pg-h3">Essential Mark</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹10,000 – ₹15,000</p>
+              <p className="text-2xl font-bold text-accent mb-3">₹8,000 – ₹20,000</p>
               <p className="text-base text-muted mb-4">Ideal for early-stage founders and small local ventures needing a clean, professional vector logo.</p>
               <ul className="text-base space-y-2 text-white-soft">
-                <li>• 2 distinct conceptual directions</li>
+                <li>• 3 distinct conceptual directions</li>
                 <li>• Full vector source files (.AI, .EPS, .SVG)</li>
                 <li>• Color & monochrome variants</li>
                 <li>• Commercial copyright transfer</li>
@@ -364,7 +364,7 @@ export default function BrandingHyderabadPage({ handleMouseEnter, handleMouseLea
             <div className="pg-card pg-card-pick relative">
               <span className="pg-flag">Most Popular</span>
               <h3 className="pg-h3">Complete Identity</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹25,000 – ₹38,000</p>
+              <p className="text-2xl font-bold text-accent mb-3">₹20,000 – ₹50,000</p>
               <p className="text-base text-muted mb-4">Designed for commercial SMEs, professional clinics, and startups requiring a complete visual system.</p>
               <ul className="text-base space-y-2 text-white-soft">
                 <li>• 4 distinct logo concept directions</li>
@@ -376,7 +376,7 @@ export default function BrandingHyderabadPage({ handleMouseEnter, handleMouseLea
             </div>
             <div className="pg-card">
               <h3 className="pg-h3">Corporate Rebrand</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹45,000 – ₹70,000+</p>
+              <p className="text-2xl font-bold text-accent mb-3">₹75,000+</p>
               <p className="text-base text-muted mb-4">For established commercial enterprises, manufacturing firms, and regional chains repositioning market share.</p>
               <ul className="text-base space-y-2 text-white-soft">
                 <li>• Complete brand equity audit</li>

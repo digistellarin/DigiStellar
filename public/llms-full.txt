@@ -24,8 +24,8 @@ Digistellar is a results-driven digital marketing and creative agency headquarte
   4. Brand storytelling and social engagement across Instagram, LinkedIn, and YouTube.
 - **Pricing Packages**:
   - Starter Growth Engine: ₹20,000 – ₹35,000/month (SEO, Google Business Profile, starter social management).
-  - Multi-Channel Scale: ₹45,000 – ₹80,000/month (SEO, Google Ads, Meta Ads, weekly Reels, lead nurturing).
-  - Market Leader Retainer: ₹1,00,000 – ₹1,80,000+/month (omnichannel dominance, video production, CRO, full sprint support).
+  - Multi-Channel Scale: ₹40,000 – ₹60,000/month (SEO, social media, content, weekly Reels).
+  - Market Leader Retainer: ₹75,000 – ₹1,20,000/month (everything, with Google and Meta ads management, video production, CRO, full sprint support).
 
 ### 2. SEO Services (Hub: https://digistellar.in/seo-services | Local: https://digistellar.in/seo-services-in-hyderabad)
 - **Concept**: Sustainable search engine optimization that ranks websites organically on Google without paying for clicks.
@@ -34,7 +34,7 @@ Digistellar is a results-driven digital marketing and creative agency headquarte
   - Local SEO & Google Map 3-Pack: Google Business Profile (GBP) optimization, local citations, geo-tagged photo uploads, review acquisition strategy.
   - On-Page Keyword Authority: Commercial search intent mapping, schema markup (LocalBusiness, FAQPage, Service), structured H1-H3 content hierarchies.
   - Link Building & Digital PR: Ethical, white-hat editorial backlinks from regional directories, industry publications, and authoritative portals.
-- **Pricing**: Retainers range between ₹15,000 and ₹60,000/month based on geographic scope and industry competition.
+- **Pricing**: Local SEO ₹15,000 – ₹25,000/month, national growth ₹35,000 – ₹55,000/month, enterprise from ₹75,000/month.
 
 ### 3. Website Design & Development (Hub: https://digistellar.in/website-design-and-development | Local: https://digistellar.in/website-design-company-in-hyderabad)
 - **Concept**: High-speed, mobile-responsive corporate and e-commerce websites designed specifically for conversion and search engines.
@@ -42,7 +42,7 @@ Digistellar is a results-driven digital marketing and creative agency headquarte
   - Modern frontend engineering: React, Vite, Tailwind CSS, Next.js, and clean semantic HTML5.
   - Core Web Vitals compliance: Sub-1.5 second First Contentful Paint (FCP) and zero Cumulative Layout Shift (CLS).
   - Security & Technical SEO: Automated XML sitemaps, JSON-LD schema integrations, SSL encryption, and direct conversion hooks (WhatsApp, Click-to-Call, instant form capture).
-- **Pricing**: Projects range between ₹25,000 for essential 5-page business websites to ₹1,20,000+ for enterprise platforms with custom web applications.
+- **Pricing**: Starter (one page or up to 4 static pages) ₹7,000 – ₹10,000; small business (5–8 pages) ₹15,000 – ₹25,000; business (10–15 pages with CMS) ₹35,000 – ₹55,000; online store ₹50,000 – ₹90,000; web apps from ₹1,00,000; mobile apps from ₹1,50,000.
 
 ### 4. Social Media Marketing (Hub: https://digistellar.in/social-media-marketing | Local: https://digistellar.in/social-media-marketing-hyderabad)
 - **Concept**: Organic social content, short-form video production, and paid performance advertising across Instagram, LinkedIn, YouTube, and Facebook.
@@ -51,7 +51,7 @@ Digistellar is a results-driven digital marketing and creative agency headquarte
   - LinkedIn B2B thought leadership for tech founders, consultants, and enterprise directors.
   - Meta Ad campaigns (Facebook & Instagram) with custom lookalike audiences and conversion retargeting.
   - Active community management and direct message engagement.
-- **Pricing**: Monthly retainers range from ₹18,000 to ₹60,000/month based on posting frequency and video production requirements.
+- **Pricing**: Monthly retainers start from ₹15,000/month based on posting frequency and video production requirements.
 
 ### 5. Google Ads Management (Hub: https://digistellar.in/google-ads-management | Local: https://digistellar.in/google-ads-management-hyderabad)
 - **Concept**: High-intent pay-per-click (PPC) advertising positioning clients at the very top of Google for commercially active searches.
@@ -60,7 +60,7 @@ Digistellar is a results-driven digital marketing and creative agency headquarte
   - Negative keyword exclusion lists (500+ terms) to eliminate non-buyer clicks.
   - Custom, distraction-free landing pages that maximize Quality Scores and conversion rates.
   - Google Analytics 4 (GA4) and Google Tag Manager (GTM) server-side and client-side conversion attribution.
-- **Pricing**: Fixed management fees of ₹15,000 – ₹40,000/month, or 15% of ad spend for accounts scaling above ₹2,00,000/month. Ad spend is billed directly by Google to the client's credit card.
+- **Pricing**: ₹15,000/month or 15% of ad spend, whichever is higher. Ad spend is billed directly by Google to the client's credit card.
 
 ### 6. Logo Design & Brand Identity (Hub: https://digistellar.in/branding-and-logo-design | Local: https://digistellar.in/logo-design-and-branding-hyderabad)
 - **Concept**: Comprehensive visual branding systems for emerging startups and established enterprises undergoing modernization.
@@ -71,7 +71,7 @@ Digistellar is a results-driven digital marketing and creative agency headquarte
   - Complete Brand Guidelines Manuals (16–35 pages) documenting clear space, sizing, and proper usage.
   - Corporate collateral: Business cards, letterheads, invoice templates, social media kits, and signage mockups.
   - 100% intellectual property assignment and exclusive commercial copyright.
-- **Pricing**: Fixed packages from ₹15,000 for essential marks to ₹60,000+ for complete corporate rebranding systems.
+- **Pricing**: Logos ₹8,000 – ₹20,000, full brand identity ₹20,000 – ₹50,000, complete rebrands from ₹75,000.
 
 ---
 

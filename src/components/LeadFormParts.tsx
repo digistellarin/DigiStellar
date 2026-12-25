@@ -3,6 +3,7 @@ const SERVICES = [
   'Paid Advertising',
   'Social Media Management',
   'Website Building',
+  'Web or Mobile App',
   'Brand Identity & Design',
   'Content Marketing',
   'Full-Service Partnership',

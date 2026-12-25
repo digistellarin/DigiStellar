@@ -497,7 +497,7 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="pg-card">
             <h3 className="pg-h3">Starter PPC Campaign</h3>
-            <p className="text-2xl font-extrabold text-accent mb-3">₹15,000 – ₹25,000<span className="text-base text-muted font-normal"> /mo</span></p>
+            <p className="text-2xl font-extrabold text-accent mb-3">₹15,000<span className="text-base text-muted font-normal"> /mo</span></p>
             <p className="text-base text-muted leading-relaxed mb-4">
               For local service providers with monthly ad spend up to ₹1,00,000. Covers targeted Google Search campaigns and conversion setup.
             </p>
@@ -513,7 +513,7 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
               Most Popular
             </div>
             <h3 className="pg-h3">Growth & Remarketing</h3>
-            <p className="text-2xl font-extrabold text-accent mb-3">₹35,000 – ₹50,000<span className="text-base text-muted font-normal"> /mo</span></p>
+            <p className="text-2xl font-extrabold text-accent mb-3">15%<span className="text-base text-muted font-normal"> of ad spend</span></p>
             <p className="text-base text-muted leading-relaxed mb-4">
               For expanding businesses with monthly ad spend between ₹1,00,000 and ₹3,00,000. Includes remarketing and landing page CRO.
             </p>
@@ -527,7 +527,7 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
 
           <div className="pg-card">
             <h3 className="pg-h3">Enterprise Scale</h3>
-            <p className="text-2xl font-extrabold text-accent mb-3">12% – 15%<span className="text-base text-muted font-normal"> of spend</span></p>
+            <p className="text-2xl font-extrabold text-accent mb-3">15%<span className="text-base text-muted font-normal"> of ad spend</span></p>
             <p className="text-base text-muted leading-relaxed mb-4">
               For high-volume accounts spending ₹3,00,000+ monthly. Dedicated senior media buyer, custom reporting, and offline conversion sync.
             </p>

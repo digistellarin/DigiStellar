@@ -13,7 +13,7 @@ interface PageProps {
 const faqs = [
   {
     q: 'How much do digital marketing services cost in Hyderabad?',
-    a: 'In Hyderabad, typical monthly retainers for comprehensive digital marketing range between ₹20,000 and ₹1,20,000 per month, depending heavily on the scope of work, competitive density in your sector, and the channels involved. Standalone one-time website design and development projects generally start from ₹25,000 for structured corporate sites and scale upward for custom features or e-commerce. Paid ads management is commonly structured as a percentage of total spend (15–20%) with a baseline minimum monthly retainer. Pricing reflects real operational inputs: technical engineering, copy writing, design production, and active campaign management rather than arbitrary markup.'
+    a: 'In Hyderabad, typical monthly retainers for comprehensive digital marketing range between ₹20,000 and ₹1,20,000 per month, depending heavily on the scope of work, competitive density in your sector, and the channels involved. Standalone one-time website design and development projects start from ₹7,000 for a starter site and scale upward for custom features or e-commerce. Paid ads management is ₹15,000 a month or 15% of ad spend, whichever is higher. Pricing reflects real operational inputs: technical engineering, copy writing, design production, and active campaign management rather than arbitrary markup.'
   },
   {
     q: 'How long does it take to see results from digital marketing?',
@@ -426,28 +426,28 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
               <ul className="text-base space-y-2 text-white-soft">
                 <li>• Local SEO & Google Business Profile</li>
                 <li>• Essential social media presence</li>
-                <li>• Basic search campaign management</li>
+                <li>• Monthly content updates</li>
                 <li>• Monthly reporting</li>
               </ul>
             </div>
             <div className="pg-card pg-card-pick relative">
               <span className="pg-flag">Most Common</span>
               <h3 className="pg-h3">Growth Tier</h3>
-              <p className="text-2xl font-bold text-accent mb-4">₹40,000 – ₹75,000 <span className="text-base text-muted font-normal">/ month</span></p>
-              <p className="text-base text-muted mb-4">Built for competitive businesses requiring aggressive lead generation, full SEO development, and multi-channel paid ads.</p>
+              <p className="text-2xl font-bold text-accent mb-4">₹40,000 – ₹60,000 <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-base text-muted mb-4">Built for competitive businesses that need full SEO, active social media and regular content.</p>
               <ul className="text-base space-y-2 text-white-soft">
                 <li>• Full technical & on-page SEO</li>
-                <li>• Multi-channel Google & Meta campaigns</li>
+                <li>• Social media on two platforms</li>
                 <li>• High-quality custom social creatives</li>
                 <li>• Conversion rate optimization</li>
               </ul>
             </div>
             <div className="pg-card">
               <h3 className="pg-h3">Enterprise Scale</h3>
-              <p className="text-2xl font-bold text-accent mb-4">₹80,000 – ₹1,20,000+ <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-2xl font-bold text-accent mb-4">₹75,000 – ₹1,20,000 <span className="text-base text-muted font-normal">/ month</span></p>
               <p className="text-base text-muted mb-4">Designed for multi-location firms, regional institutions, and high-volume e-commerce ventures scaling market share.</p>
               <ul className="text-base space-y-2 text-white-soft">
-                <li>• National & regional SEO domination</li>
+                <li>• Everything in Growth, plus Google & Meta ads</li>
                 <li>• Advanced funnel tracking & analytics</li>
                 <li>• Extensive creative video & design suite</li>
                 <li>• Dedicated strategist & rapid iterations</li>

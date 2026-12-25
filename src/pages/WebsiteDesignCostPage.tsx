@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, AlertTriangle } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import SEO from '../components/SEO';
+import { websitePackages } from '../data/websitePackages';
 
 interface PageProps {
   handleMouseEnter?: () => void;
@@ -19,7 +20,7 @@ export default function WebsiteDesignCostPage({
     '@type': 'Article',
     'name': 'Website Design Cost in India: 2025–2026 Price Guide | Digistellar',
     'headline': 'Website Design Cost in India: Complete Transparent Price Breakdown',
-    'description': 'Real website design costs in India. Starter sites from ₹25,000, business sites from ₹50,000, and e-commerce from ₹85,000. Understand what drives price and avoid common agency traps.',
+    'description': 'Real website design costs in India. Starter sites from ₹7,000, business sites from ₹35,000, online stores from ₹50,000 and mobile apps from ₹1,50,000. Understand what drives the price.',
     'url': 'https://digistellar.in/website-design-cost',
     'author': {
       '@type': 'Organization',
@@ -35,7 +36,7 @@ export default function WebsiteDesignCostPage({
     <main id="website-design-cost-main" className="pg pg-sun">
       <SEO
         title="Website Design Cost in India (2025–2026 Price Guide) | Digistellar"
-        description="Detailed breakdown of website design costs in India. Starter sites from ₹25,000, business sites from ₹50,000, e-commerce from ₹85,000. Honest pricing by Digistellar."
+        description="Detailed breakdown of website design costs in India. Starter sites from ₹7,000, business sites from ₹35,000, online stores from ₹50,000. Honest pricing by Digistellar."
         canonical="https://digistellar.in/website-design-cost"
         schema={schema}
       />
@@ -58,7 +59,7 @@ export default function WebsiteDesignCostPage({
           </h1>
 
           <p className="text-muted text-base sm:text-xl leading-relaxed mb-6">
-            A practical, no-nonsense breakdown of what professional website design costs in India, what variables dictate the quote, and why cheap websites usually end up costing double.
+            A practical, no-nonsense breakdown of what professional website design costs in India, what changes the quote, and what you should get at each price.
           </p>
 
           <div className="pg-lead">
@@ -73,7 +74,7 @@ export default function WebsiteDesignCostPage({
         {/* QUICK COST SUMMARY TABLE */}
         <section className="pg-section">
           <h2 className="pg-h2">
-            Realistic Cost Ranges for Website Projects in India
+            Website and App Prices
           </h2>
 
           <div className="pg-table">
@@ -81,31 +82,18 @@ export default function WebsiteDesignCostPage({
               <thead>
                 <tr className="border-b border-white-soft">
                   <th className="py-3.5 px-4 font-bold text-white-soft text-base">Project Type</th>
-                  <th className="py-3.5 px-4 font-bold text-accent text-base">Realistic Price</th>
+                  <th className="py-3.5 px-4 font-bold text-accent text-base">Our Price</th>
                   <th className="py-3.5 px-4 font-bold text-white-soft text-base">Typical Scope</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-border-soft text-muted">
-                <tr>
-                  <td className="py-3.5 px-4 font-semibold text-white-soft">Starter Business Site</td>
-                  <td className="py-3.5 px-4 font-bold text-white-soft">₹25,000 – ₹40,000</td>
-                  <td className="py-3.5 px-4">Up to 5 pages, mobile-first design, basic SEO, contact forms, Google Maps.</td>
-                </tr>
-                <tr>
-                  <td className="py-3.5 px-4 font-semibold text-white-soft">Custom Corporate Site</td>
-                  <td className="py-3.5 px-4 font-bold text-white-soft">₹50,000 – ₹85,000</td>
-                  <td className="py-3.5 px-4">10–15 pages, self-editable CMS, complete on-page SEO, analytics, 3-month support.</td>
-                </tr>
-                <tr>
-                  <td className="py-3.5 px-4 font-semibold text-white-soft">E-commerce Store</td>
-                  <td className="py-3.5 px-4 font-bold text-white-soft">₹85,000 – ₹1,50,000</td>
-                  <td className="py-3.5 px-4">Payment gateway, inventory, product catalog, customer accounts, tax rules.</td>
-                </tr>
-                <tr>
-                  <td className="py-3.5 px-4 font-semibold text-white-soft">Custom Web Application</td>
-                  <td className="py-3.5 px-4 font-bold text-white-soft">From ₹1,50,000</td>
-                  <td className="py-3.5 px-4">Custom backend/frontend, admin consoles, user roles, real-time data integrations.</td>
-                </tr>
+                {websitePackages.map(pkg => (
+                  <tr key={pkg.name}>
+                    <td className="py-3.5 px-4 font-semibold text-white-soft">{pkg.name}</td>
+                    <td className="py-3.5 px-4 font-bold text-white-soft">{pkg.price}</td>
+                    <td className="py-3.5 px-4">{pkg.scope}</td>
+                  </tr>
+                ))}
               </tbody>
             </table>
           </div>
@@ -160,29 +148,26 @@ export default function WebsiteDesignCostPage({
           </div>
         </section>
 
-        {/* SECTION: THE DANGER OF "₹5,000 WEBSITES" */}
+        {/* SECTION: WHAT A STARTER SITE INCLUDES */}
         <section className="pg-section pg-split">
-          <div className="flex items-center gap-2 text-accent font-bold text-base mb-3">
-            <AlertTriangle size={16} />
-            <span>The Reality of Cheap Web Design</span>
-          </div>
 
           <h2 className="pg-h2">
-            Why ₹5,000 – ₹10,000 Websites End Up Costing Double
+            What You Should Get for ₹7,000 – ₹10,000
           </h2>
 
           <div className="space-y-4 text-base text-muted leading-relaxed">
             <p>
-              In India, thousands of freelancers and budget agencies offer "complete websites for ₹6,999". Here is what usually happens:
+              A small budget buys a small site, and that is enough for many new businesses. Our Starter Website keeps the price low by keeping the scope clear:
             </p>
             <ul className="space-y-2 list-disc list-inside">
-              <li>They install a pirated, bloated theme containing unpatched security vulnerabilities.</li>
-              <li>The site takes 5–8 seconds to open on phones, causing 70%+ of prospective buyers to bounce immediately.</li>
-              <li>No SEO is implemented — meta descriptions are left blank, headings are broken, and the site cannot be found on Google.</li>
-              <li>When something breaks after launch, the freelancer stops answering calls, forcing you to pay an agency to rebuild the site from scratch.</li>
+              <li>One page, or a static site of up to 4 pages, that works properly on phones.</li>
+              <li>A contact form and a WhatsApp button, so customers can reach you.</li>
+              <li>Basic Google setup and 2 rounds of changes.</li>
+              <li>You send the text, photos and logo. Domain and hosting are separate.</li>
+              <li>Extra pages cost ₹1,500 each.</li>
             </ul>
             <p>
-              A website is a commercial tool meant to win trust and generate inquiries. Paying a realistic amount up front protects your brand and produces compounding business returns.
+              Whoever you hire at this price, check three things: that the site opens quickly on a phone, that Google can read it, and that someone will answer if it breaks. If you want to edit pages yourself or sell online, choose a bigger package.
             </p>
           </div>
         </section>

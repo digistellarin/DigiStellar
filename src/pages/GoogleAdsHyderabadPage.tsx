@@ -12,7 +12,7 @@ interface PageProps {
 const faqs = [
   {
     q: 'How much does Google Ads management cost in Hyderabad?',
-    a: 'Our agency management fee typically ranges between ₹15,000 and ₹40,000 per month for small to mid-sized businesses, or 15% to 20% of ad spend for accounts scaling above ₹2,00,000 per month in media spend. Your advertising budget is billed directly by Google to your own credit card, ensuring 100% transparency. Our management fee covers daily bid adjustments, negative keyword mining, landing page conversion rate optimization, ad copywriting, A/B variant testing, and weekly performance reporting.'
+    a: 'Our management fee is ₹15,000 per month or 15% of your ad spend, whichever is higher. Your advertising budget is billed directly by Google to your own credit card, ensuring 100% transparency. Our management fee covers daily bid adjustments, negative keyword mining, landing page conversion rate optimization, ad copywriting, A/B variant testing, and weekly performance reporting.'
   },
   {
     q: 'What is the minimum recommended ad budget for Hyderabad?',
@@ -369,13 +369,13 @@ export default function GoogleAdsHyderabadPage({ handleMouseEnter, handleMouseLe
             Management Fees & How We Charge
           </h2>
           <p className="mb-4">
-            We believe in complete financial separation between media ad spend and agency management retainers. You pay Google directly for your ad clicks, and you pay Digistellar a fixed, transparent management fee:
+            We believe in complete financial separation between media ad spend and agency management retainers. You pay Google directly for your ad clicks, and you pay Digistellar one simple management fee: ₹15,000 a month or 15% of your ad spend, whichever is higher.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 my-6">
             <div className="pg-card">
               <h3 className="pg-h3">Starter Campaign</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹15,000 – ₹22,000 <span className="text-base text-muted font-normal">/ month</span></p>
-              <p className="text-base text-muted mb-4">For local businesses and single-location practices with monthly ad spends up to ₹50,000.</p>
+              <p className="text-2xl font-bold text-accent mb-3">₹15,000 <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-base text-muted mb-4">For local businesses and single-location practices with monthly ad spends up to ₹1,00,000.</p>
               <ul className="text-base space-y-2 text-white-soft">
                 <li>• Search campaign setup & management</li>
                 <li>• Negative keyword mining</li>
@@ -386,8 +386,8 @@ export default function GoogleAdsHyderabadPage({ handleMouseEnter, handleMouseLe
             <div className="pg-card pg-card-pick relative">
               <span className="pg-flag">Most Popular</span>
               <h3 className="pg-h3">Growth PPC Suite</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹25,000 – ₹40,000 <span className="text-base text-muted font-normal">/ month</span></p>
-              <p className="text-base text-muted mb-4">For commercial enterprises and competitive verticals with ad spends between ₹50,000 and ₹2,00,000.</p>
+              <p className="text-2xl font-bold text-accent mb-3">15% <span className="text-base text-muted font-normal">of ad spend</span></p>
+              <p className="text-base text-muted mb-4">For commercial enterprises and competitive verticals with ad spends between ₹1,00,000 and ₹3,00,000.</p>
               <ul className="text-base space-y-2 text-white-soft">
                 <li>• Search + Remarketing + PMax</li>
                 <li>• Landing page design & A/B testing</li>
@@ -397,8 +397,8 @@ export default function GoogleAdsHyderabadPage({ handleMouseEnter, handleMouseLe
             </div>
             <div className="pg-card">
               <h3 className="pg-h3">Scale & Performance</h3>
-              <p className="text-2xl font-bold text-accent mb-3">15% of Ad Spend <span className="text-base text-muted font-normal">/ month</span></p>
-              <p className="text-base text-muted mb-4">For high-volume spenders scaling past ₹2,00,000+ monthly budget across regional and national campaigns.</p>
+              <p className="text-2xl font-bold text-accent mb-3">15% <span className="text-base text-muted font-normal">of ad spend</span></p>
+              <p className="text-base text-muted mb-4">For high-volume spenders scaling past ₹3,00,000 monthly budget across regional and national campaigns.</p>
               <ul className="text-base space-y-2 text-white-soft">
                 <li>• Multi-campaign full-funnel strategy</li>
                 <li>• Continuous landing page iteration</li>

@@ -67,7 +67,7 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
             'name': 'How much do SEO services cost?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Monthly SEO retainers typically run ₹20,000–₹60,000 depending on how competitive your market is and how much work the site needs up front. A local business in a smaller city sits at the lower end; a competitive metro market with established competitors sits higher. We quote after looking at your site and your competitors, not before.'
+              'text': 'Monthly SEO retainers typically run ₹15,000–₹55,000 depending on how competitive your market is and how much work the site needs up front. A local business in a smaller city sits at the lower end; a competitive metro market with established competitors sits higher. We quote after looking at your site and your competitors, not before.'
             }
           },
           {
@@ -572,7 +572,7 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
           {[
             {
               q: 'How much do SEO services cost?',
-              a: 'Monthly SEO retainers typically run ₹20,000–₹60,000 depending on how competitive your market is and how much work the site needs up front. A local business in a smaller city sits at the lower end; a competitive metro market with established competitors sits higher. We quote after looking at your site and your competitors, not before.',
+              a: 'Monthly SEO retainers typically run ₹15,000–₹55,000 depending on how competitive your market is and how much work the site needs up front. A local business in a smaller city sits at the lower end; a competitive metro market with established competitors sits higher. We quote after looking at your site and your competitors, not before.',
               link: { text: 'See our full breakdown on our pricing page.', to: '/pricing' }
             },
             {

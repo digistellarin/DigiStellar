@@ -12,7 +12,7 @@ interface PageProps {
 const faqs = [
   {
     q: 'How much does social media marketing cost in Hyderabad?',
-    a: 'Social media marketing retainers in Hyderabad typically range from ₹15,000 to ₹50,000 per month. A foundational package (₹15,000–₹25,000/mo) includes curated graphic design posts, strategic copy, and community monitoring on 1–2 primary platforms. Growth packages (₹30,000–₹50,000/mo) include short-form Reels video editing, active DM lead qualification, multi-platform distribution across Instagram and LinkedIn, and integrated paid social ad management. We outline exact deliverables and post frequencies up front with zero hidden fees.'
+    a: 'Social media marketing retainers in Hyderabad typically range from ₹15,000 to ₹50,000 per month. A foundational package (₹15,000–₹25,000/mo) includes curated graphic design posts, strategic copy, and community monitoring on 1–2 primary platforms. Growth packages (₹35,000–₹50,000/mo) include short-form Reels video editing, active DM lead qualification, multi-platform distribution across Instagram and LinkedIn, and integrated paid social ad management. We outline exact deliverables and post frequencies up front with zero hidden fees.'
   },
   {
     q: 'Which platform should my business focus on?',
@@ -388,7 +388,7 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-4">
             <div className="pg-card">
               <h3 className="pg-h3">Essential Presence</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹18,000 – ₹25,000 <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-2xl font-bold text-accent mb-3">₹15,000 – ₹25,000 <span className="text-base text-muted font-normal">/ month</span></p>
               <p className="text-base text-muted mb-4">For local service businesses, clinics, and professionals seeking a consistent, polished social presence.</p>
               <ul className="text-base space-y-2 text-white-soft">
                 <li>• 12 custom designed posts / month</li>
@@ -400,7 +400,7 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
             <div className="pg-card pg-card-pick relative">
               <span className="pg-flag">Most Popular</span>
               <h3 className="pg-h3">Growth & Conversion</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹30,000 – ₹45,000 <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-2xl font-bold text-accent mb-3">₹35,000 – ₹50,000 <span className="text-base text-muted font-normal">/ month</span></p>
               <p className="text-base text-muted mb-4">For ambitious brands, real estate firms, and growing consultancies actively acquiring clients on social.</p>
               <ul className="text-base space-y-2 text-white-soft">
                 <li>• 16–20 posts (including 6 edited Reels)</li>
@@ -411,7 +411,7 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
             </div>
             <div className="pg-card">
               <h3 className="pg-h3">Authority Domination</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹50,000 – ₹80,000+ <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-2xl font-bold text-accent mb-3">₹75,000+ <span className="text-base text-muted font-normal">/ month</span></p>
               <p className="text-base text-muted mb-4">For regional enterprises, multi-chain practices, and high-growth startups dominating category share.</p>
               <ul className="text-base space-y-2 text-white-soft">
                 <li>• Daily multi-format publishing & Reels</li>

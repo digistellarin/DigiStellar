@@ -19,7 +19,7 @@ export default function SeoPackagesPricingPage({
     '@type': 'Article',
     'name': 'SEO Packages & Pricing in India | Digistellar',
     'headline': 'SEO Packages and Monthly Retainer Pricing Guide in India',
-    'description': 'Transparent SEO packages and retainer pricing in India. Local SEO from ₹20,000/mo, national growth from ₹40,000/mo. No lock-in contracts, verifiable reporting.',
+    'description': 'Transparent SEO packages and retainer pricing in India. Local SEO from ₹15,000/mo, national growth from ₹35,000/mo. No lock-in contracts, verifiable reporting.',
     'url': 'https://digistellar.in/seo-packages-and-pricing',
     'author': {
       '@type': 'Organization',
@@ -35,7 +35,7 @@ export default function SeoPackagesPricingPage({
     <main id="seo-packages-pricing-main" className="pg pg-sky">
       <SEO
         title="SEO Packages & Pricing in India | Digistellar"
-        description="Transparent SEO packages and monthly retainer pricing in India. Local SEO from ₹20,000/mo, national growth from ₹40,000/mo. No lock-ins. Digistellar."
+        description="Transparent SEO packages and monthly retainer pricing in India. Local SEO from ₹15,000/mo, national growth from ₹35,000/mo. No lock-ins. Digistellar."
         canonical="https://digistellar.in/seo-packages-and-pricing"
         schema={schema}
       />
@@ -79,7 +79,7 @@ export default function SeoPackagesPricingPage({
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
             <div className="pg-card">
               <h3 className="pg-h3">Local SEO Package</h3>
-              <div className="text-xl font-extrabold text-white-soft mb-3">₹20,000 – ₹30,000<span className="text-base text-muted font-normal"> /mo</span></div>
+              <div className="text-xl font-extrabold text-white-soft mb-3">₹15,000 – ₹25,000<span className="text-base text-muted font-normal"> /mo</span></div>
               <p className="text-base text-muted leading-relaxed mb-4">
                 Google Business Profile optimization, local citations, map pack rankings, and geo-targeted keywords for service areas or clinics.
               </p>
@@ -95,7 +95,7 @@ export default function SeoPackagesPricingPage({
                 Most Common
               </div>
               <h3 className="pg-h3">Growth SEO Package</h3>
-              <div className="text-xl font-extrabold text-white-soft mb-3">₹40,000 – ₹60,000<span className="text-base text-muted font-normal"> /mo</span></div>
+              <div className="text-xl font-extrabold text-white-soft mb-3">₹35,000 – ₹55,000<span className="text-base text-muted font-normal"> /mo</span></div>
               <p className="text-base text-muted leading-relaxed mb-4">
                 For established businesses competing for high-volume commercial keywords nationwide against entrenched competitors.
               </p>

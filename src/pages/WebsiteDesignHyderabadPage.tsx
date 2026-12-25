@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Phone, MessageCircle, ChevronDown, ChevronUp, Smartphone, Zap, ShieldCheck, Search } from 'lucide-react';
 import SEO from '../components/SEO.tsx';
+import { websitePackages } from '../data/websitePackages';
 
 interface PageProps {
   handleMouseEnter?: () => void;
@@ -12,7 +13,7 @@ interface PageProps {
 const faqs = [
   {
     q: 'How much does a website cost in Hyderabad?',
-    a: 'At Digistellar, our structured business website packages start from ₹25,000 for high-performance informational corporate websites (typically 5–8 conversion-optimized pages with contact integrations). For custom web applications, advanced service portals, or full-featured e-commerce platforms with payment gateway integrations, pricing generally ranges between ₹45,000 and ₹85,000+. We maintain completely transparent, fixed-scope proposals so there are no surprise billing items or hidden post-launch licensing fees.'
+    a: 'At Digistellar, a starter website of one page, or up to 4 static pages, costs ₹7,000–₹10,000. A 5–8 page small business site costs ₹15,000–₹25,000, and a 10–15 page site you can edit yourself costs ₹35,000–₹55,000. Online stores cost ₹50,000–₹90,000, web apps start at ₹1,00,000 and mobile apps at ₹1,50,000. We maintain completely transparent, fixed-scope proposals so there are no surprise billing items or hidden post-launch licensing fees.'
   },
   {
     q: 'How long does it take to build a website?',
@@ -54,7 +55,7 @@ export default function WebsiteDesignHyderabadPage({ handleMouseEnter, handleMou
       "@id": "https://digistellar.in/website-design-company-in-hyderabad#service",
       "name": "Website Design Company in Hyderabad",
       "url": "https://digistellar.in/website-design-company-in-hyderabad",
-      "description": "Website design and development in Hyderabad. Fast, mobile-friendly, SEO-ready websites built to convert visitors into customers. Packages starting from ₹25,000.",
+      "description": "Website design and development in Hyderabad. Fast, mobile-friendly, SEO-ready websites built to convert visitors into customers. Packages starting from ₹7,000.",
       "provider": {
         "@type": "ProfessionalService",
         "@id": "https://digistellar.in/#organization",
@@ -71,9 +72,12 @@ export default function WebsiteDesignHyderabadPage({ handleMouseEnter, handleMou
         "@type": "OfferCatalog",
         "name": "Website Development Packages",
         "itemListElement": [
-          { "@type": "Offer", "name": "Starter Business Website", "price": "25000", "priceCurrency": "INR" },
-          { "@type": "Offer", "name": "Growth Corporate Portal", "price": "45000", "priceCurrency": "INR" },
-          { "@type": "Offer", "name": "Enterprise E-Commerce Suite", "price": "75000", "priceCurrency": "INR" }
+          { "@type": "Offer", "name": "Starter Website", "price": "7000", "priceCurrency": "INR" },
+          { "@type": "Offer", "name": "Small Business Website", "price": "15000", "priceCurrency": "INR" },
+          { "@type": "Offer", "name": "Business Website", "price": "35000", "priceCurrency": "INR" },
+          { "@type": "Offer", "name": "Online Store", "price": "50000", "priceCurrency": "INR" },
+          { "@type": "Offer", "name": "Web App", "price": "100000", "priceCurrency": "INR" },
+          { "@type": "Offer", "name": "Mobile App", "price": "150000", "priceCurrency": "INR" }
         ]
       }
     },
@@ -119,7 +123,7 @@ export default function WebsiteDesignHyderabadPage({ handleMouseEnter, handleMou
     <div className="pg pg-sun">
       <SEO 
         title="Website Design Company in Hyderabad | Digistellar"
-        description="Website design and development in Hyderabad. Fast, mobile-friendly, SEO-ready websites built to convert visitors into customers. Packages starting from ₹25,000."
+        description="Website design and development in Hyderabad. Fast, mobile-friendly, SEO-ready websites built to convert visitors into customers. Packages starting from ₹7,000."
         canonical="https://digistellar.in/website-design-company-in-hyderabad"
         schema={pageSchema}
       />
@@ -394,43 +398,17 @@ export default function WebsiteDesignHyderabadPage({ handleMouseEnter, handleMou
             We provide clear, fixed-scope investment packages designed to match your company’s growth stage:
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-4">
-            <div className="pg-card">
-              <h3 className="pg-h3">Starter Business</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹25,000</p>
-              <p className="text-base text-muted mb-4">Ideal for local service firms, professional clinics, and consultants needing a clean, trustworthy digital footprint.</p>
-              <ul className="text-base space-y-2 text-white-soft">
-                <li>• Up to 6 custom pages</li>
-                <li>• 100% Mobile-responsive UI</li>
-                <li>• WhatsApp & Contact Form routing</li>
-                <li>• Basic on-page SEO setup</li>
-                <li>• Turnaround: 2–3 weeks</li>
-              </ul>
-            </div>
-            <div className="pg-card pg-card-pick relative">
-              <span className="pg-flag">Most Popular</span>
-              <h3 className="pg-h3">Growth Corporate</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹45,000 – ₹60,000</p>
-              <p className="text-base text-muted mb-4">Designed for competitive commercial enterprises, B2B technology providers, and growing multi-service agencies.</p>
-              <ul className="text-base space-y-2 text-white-soft">
-                <li>• Up to 12 bespoke pages</li>
-                <li>• CMS blog / resources integration</li>
-                <li>• Full Schema.org JSON-LD architecture</li>
-                <li>• Advanced speed optimization</li>
-                <li>• Turnaround: 3–4 weeks</li>
-              </ul>
-            </div>
-            <div className="pg-card">
-              <h3 className="pg-h3">Custom E-Commerce</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹65,000 – ₹95,000+</p>
-              <p className="text-base text-muted mb-4">For retailers, direct-to-consumer brands, and custom portals requiring transaction processing and customer accounts.</p>
-              <ul className="text-base space-y-2 text-white-soft">
-                <li>• Complete product catalog architecture</li>
-                <li>• Razorpay / Stripe payment gateway</li>
-                <li>• Automated invoice & order alerts</li>
-                <li>• Security hardened checkout funnel</li>
-                <li>• Turnaround: 4–6 weeks</li>
-              </ul>
-            </div>
+            {websitePackages.map(pkg => (
+              <div key={pkg.name} className={pkg.popular ? 'pg-card pg-card-pick relative' : 'pg-card'}>
+                {pkg.popular && <span className="pg-flag">Most Popular</span>}
+                <h3 className="pg-h3">{pkg.name}</h3>
+                <p className="text-2xl font-bold text-accent mb-3">{pkg.price}</p>
+                <p className="text-base text-muted mb-4">{pkg.desc}</p>
+                <ul className="text-base space-y-2 text-white-soft">
+                  {pkg.features.map(feature => <li key={feature}>• {feature}</li>)}
+                </ul>
+              </div>
+            ))}
           </div>
         </section>
 

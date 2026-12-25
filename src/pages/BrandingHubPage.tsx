@@ -24,7 +24,7 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
         '@id': 'https://digistellar.in/branding-and-logo-design#service',
         'name': 'Branding and Logo Design Services',
         'url': 'https://digistellar.in/branding-and-logo-design',
-        'description': 'Brand identity and logo design that gives your business an unfair advantage. Complete brand guidelines, visual systems and design assets. Packages from ₹15,000. Clients across India and worldwide.',
+        'description': 'Brand identity and logo design that gives your business an unfair advantage. Complete brand guidelines, visual systems and design assets. Logos from ₹8,000. Clients across India and worldwide.',
         'provider': {
           '@id': 'https://digistellar.in/#organization'
         },
@@ -67,7 +67,7 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
             'name': 'How much does a logo or branding cost?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'A logo project starts at ₹15,000 (three initial concepts, revisions, and full file formats for print and web). Full brand identity packages — including colour palette, typography rules, brand guidelines, and social media templates — run ₹35,000–₹60,000.'
+              'text': 'A logo project starts at ₹8,000 (three initial concepts, revisions, and full file formats for print and web). Full brand identity packages — including colour palette, typography rules, brand guidelines, and social media templates — run ₹20,000–₹50,000.'
             }
           },
           {
@@ -140,7 +140,7 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
     <main className="pg pg-ink">
       <SEO
         title="Branding & Logo Design Services | Digistellar"
-        description="Brand identity and logo design that gives your business an unfair advantage. Complete brand guidelines, visual systems and design assets. Packages from ₹15,000. Clients across India and worldwide."
+        description="Brand identity and logo design that gives your business an unfair advantage. Complete brand guidelines, visual systems and design assets. Logos from ₹8,000. Clients across India and worldwide."
         canonical="https://digistellar.in/branding-and-logo-design"
         schema={schema}
       />
@@ -449,9 +449,9 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
             <tbody className="divide-y divide-border-soft/60 text-base text-muted">
               <tr>
                 <td className="p-4 sm:p-5 font-semibold text-white-soft">Starting Price</td>
-                <td className="p-4 sm:p-5 text-white-soft">₹15,000</td>
-                <td className="p-4 sm:p-5 text-accent font-bold">₹35,000 – ₹55,000</td>
-                <td className="p-4 sm:p-5 text-white-soft">₹75,000 – ₹1,20,000</td>
+                <td className="p-4 sm:p-5 text-white-soft">₹8,000 – ₹20,000</td>
+                <td className="p-4 sm:p-5 text-accent font-bold">₹20,000 – ₹50,000</td>
+                <td className="p-4 sm:p-5 text-white-soft">₹75,000+</td>
               </tr>
               <tr>
                 <td className="p-4 sm:p-5 font-semibold text-white-soft">Logo Concepts</td>
@@ -532,12 +532,12 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="pg-card">
             <h3 className="pg-h3">Foundational Logo</h3>
-            <p className="text-2xl font-extrabold text-accent mb-3">₹15,000 – ₹25,000</p>
+            <p className="text-2xl font-extrabold text-accent mb-3">₹8,000 – ₹20,000</p>
             <p className="text-base text-muted leading-relaxed mb-4">
               Designed for new ventures needing a distinctive vector logo, primary typography, and color palette.
             </p>
             <ul className="text-base text-muted space-y-2">
-              <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> 2 Custom Vector Concepts</li>
+              <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> 3 Custom Vector Concepts</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Full Vector Master Files (AI/SVG/EPS)</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Business Card Print Layout</li>
             </ul>
@@ -548,7 +548,7 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
               Most Popular
             </div>
             <h3 className="pg-h3">Full Brand Identity</h3>
-            <p className="text-2xl font-extrabold text-accent mb-3">₹35,000 – ₹55,000</p>
+            <p className="text-2xl font-extrabold text-accent mb-3">₹20,000 – ₹50,000</p>
             <p className="text-base text-muted leading-relaxed mb-4">
               Complete visual identity system for growing companies seeking unified, professional market presentation.
             </p>
@@ -584,7 +584,7 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
           {[
             {
               q: 'How much does a logo or branding cost?',
-              a: 'A logo project starts at ₹15,000 (three initial concepts, revisions, and full file formats for print and web). Full brand identity packages — including colour palette, typography rules, brand guidelines, and social media templates — run ₹35,000–₹60,000.',
+              a: 'A logo project starts at ₹8,000 (three initial concepts, revisions, and full file formats for print and web). Full brand identity packages — including colour palette, typography rules, brand guidelines, and social media templates — run ₹20,000–₹50,000.',
               link: { text: 'See our pricing page for what each tier includes.', to: '/pricing' }
             },
             {

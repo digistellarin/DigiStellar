@@ -12,7 +12,7 @@ interface PageProps {
 const faqs = [
   {
     q: 'How much does SEO cost in Hyderabad?',
-    a: 'SEO retainers in Hyderabad typically range from ₹20,000 to ₹60,000 per month for small-to-medium businesses. For highly competitive enterprise verticals (such as real estate developers in Gachibowli, specialized healthcare hospitals in Banjara Hills, or B2B SaaS firms in Hitech City), monthly retainers can range from ₹60,000 to ₹1,00,000+. This investment directly covers dedicated technical development, custom content generation, schema architecture, and authentic digital PR outreach.'
+    a: 'SEO retainers in Hyderabad typically range from ₹15,000 to ₹55,000 per month for small-to-medium businesses. For highly competitive enterprise verticals (such as real estate developers in Gachibowli, specialized healthcare hospitals in Banjara Hills, or B2B SaaS firms in Hitech City), monthly retainers start from ₹75,000. This investment directly covers dedicated technical development, custom content generation, schema architecture, and authentic digital PR outreach.'
   },
   {
     q: 'How long does SEO take to work?',
@@ -448,7 +448,7 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-4">
             <div className="pg-card">
               <h3 className="pg-h3">Local SEO Foundation</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹20,000 – ₹30,000 <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-2xl font-bold text-accent mb-3">₹15,000 – ₹25,000 <span className="text-base text-muted font-normal">/ month</span></p>
               <p className="text-base text-muted mb-4">Tailored for clinics, independent professionals, local consultants, and retail service outlets across Hyderabad.</p>
               <ul className="text-base space-y-2 text-white-soft">
                 <li>• Google Business Profile full management</li>
@@ -471,7 +471,7 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
             </div>
             <div className="pg-card">
               <h3 className="pg-h3">Enterprise Market Leader</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹60,000 – ₹95,000+ <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-2xl font-bold text-accent mb-3">₹75,000+ <span className="text-base text-muted font-normal">/ month</span></p>
               <p className="text-base text-muted mb-4">For large multi-location enterprises, regional institutes, and e-commerce portals scaling organic revenue nationally.</p>
               <ul className="text-base space-y-2 text-white-soft">
                 <li>• 100+ multi-cluster keyword strategies</li>

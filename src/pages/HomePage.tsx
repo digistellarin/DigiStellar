@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import SEO from '../components/SEO';
 import LineRocket from '../components/LineRocket';
 import { SendError } from '../components/LeadFormParts';
+import { websitePackages } from '../data/websitePackages';
 import { sendLead } from '../utils/sendLead';
 
 const quickBiteScreens = [
@@ -20,7 +21,7 @@ const projects = [
 ];
 
 const services = [
-  { name: 'Website design', text: 'Fast sites, online stores and custom dashboards.', path: '/website-design-and-development' },
+  { name: 'Websites and apps', text: 'Fast sites, online stores, web apps and mobile apps.', path: '/website-design-and-development' },
   { name: 'SEO', text: 'Technical fixes, keywords, content and your Google Business Profile.', path: '/seo-services' },
   { name: 'Paid ads', text: 'Google and Meta campaigns, tracked back to real enquiries.', path: '/google-ads-management' },
   { name: 'Social media', text: 'Content calendar, posts, reels and community replies.', path: '/social-media-marketing' },
@@ -37,19 +38,16 @@ const steps = [
 
 const prices = [
   {
-    title: 'Websites, one-time',
+    title: 'Websites and apps, one-time',
     rows: [
-      { name: 'Starter website', text: 'Up to 5 pages', price: '₹25,000–40,000' },
-      { name: 'Business website', text: '10–15 pages, edit it yourself. Most popular', price: '₹50,000–85,000', pick: true },
-      { name: 'Online store', text: 'Payments and order management', price: '₹85,000–1,50,000' },
-      { name: 'Web application', text: 'Dashboards and custom software', price: 'From ₹1,50,000' },
+      ...websitePackages.map(p => ({ name: p.name, text: p.popular ? `${p.scope}. Most popular` : p.scope, price: p.price.replace(' – ₹', '–'), pick: p.popular })),
     ],
     link: { to: '/website-design-cost', text: 'Website cost guide' },
   },
   {
     title: 'Marketing, per month',
     rows: [
-      { name: 'Growth essentials', text: 'SEO and Google Business Profile', price: '₹20,000–30,000' },
+      { name: 'Growth essentials', text: 'SEO and Google Business Profile', price: '₹15,000–25,000' },
       { name: 'Growth plus', text: 'SEO, social and content. Recommended', price: '₹40,000–60,000', pick: true },
       { name: 'Full partnership', text: 'Everything, ads included', price: '₹75,000–1,20,000' },
     ],

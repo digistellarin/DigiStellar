@@ -67,7 +67,7 @@ export default function SocialMediaHubPage({ handleMouseEnter, handleMouseLeave,
             'name': 'How much does social media marketing cost?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Retainers start at ₹15,000/month for organic content (design, copy, and scheduling for 12–15 posts/month). If you include paid Meta ad management, it\'s typically ₹25,000–₹40,000/month depending on ad spend and how much video content you need.'
+              'text': 'Retainers start at ₹15,000/month for organic content (design, copy, and scheduling for 12 posts/month). If you include paid Meta ad management, it\'s typically ₹35,000–₹50,000/month depending on ad spend and how much video content you need.'
             }
           },
           {
@@ -504,13 +504,13 @@ export default function SocialMediaHubPage({ handleMouseEnter, handleMouseLeave,
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="pg-card">
             <h3 className="pg-h3">Starter Brand Presence</h3>
-            <p className="text-2xl font-extrabold text-accent mb-3">₹18,000 – ₹28,000<span className="text-base text-muted font-normal"> /mo</span></p>
+            <p className="text-2xl font-extrabold text-accent mb-3">₹15,000 – ₹25,000<span className="text-base text-muted font-normal"> /mo</span></p>
             <p className="text-base text-muted leading-relaxed mb-4">
               Best for local businesses needing consistent, professional social media activity and active profile management.
             </p>
             <ul className="text-base text-muted space-y-2">
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> 12 Custom Posts per Month</li>
-              <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> 4 High-Retention Video Reels</li>
+              <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> 2 High-Retention Video Reels</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Community Comment Monitoring</li>
             </ul>
           </div>
@@ -520,13 +520,13 @@ export default function SocialMediaHubPage({ handleMouseEnter, handleMouseLeave,
               Most Popular
             </div>
             <h3 className="pg-h3">Growth & Reel Engine</h3>
-            <p className="text-2xl font-extrabold text-accent mb-3">₹38,000 – ₹55,000<span className="text-base text-muted font-normal"> /mo</span></p>
+            <p className="text-2xl font-extrabold text-accent mb-3">₹35,000 – ₹50,000<span className="text-base text-muted font-normal"> /mo</span></p>
             <p className="text-base text-muted leading-relaxed mb-4">
               Comprehensive social acceleration combining weekly video reels, carousels, and paid Meta ad campaign management.
             </p>
             <ul className="text-base text-muted space-y-2">
-              <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> 20 Strategic Content Pieces</li>
-              <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> 8–10 Edited Video Reels</li>
+              <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> 16–20 Posts, Including Reels</li>
+              <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> 6 Edited Video Reels</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Paid Meta Ads Campaign Setup</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Weekly Performance Attribution</li>
             </ul>
@@ -556,7 +556,7 @@ export default function SocialMediaHubPage({ handleMouseEnter, handleMouseLeave,
           {[
             {
               q: 'How much does social media marketing cost?',
-              a: 'Retainers start at ₹15,000/month for organic content (design, copy, and scheduling for 12–15 posts/month). If you include paid Meta ad management, it\'s typically ₹25,000–₹40,000/month depending on ad spend and how much video content you need.',
+              a: 'Retainers start at ₹15,000/month for organic content (design, copy, and scheduling for 12 posts/month). If you include paid Meta ad management, it\'s typically ₹35,000–₹50,000/month depending on ad spend and how much video content you need.',
               link: { text: 'Full pricing is on our pricing page.', to: '/pricing' }
             },
             {

@@ -24,7 +24,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
         '@id': 'https://digistellar.in/website-design-and-development#service',
         'name': 'Website Design and Development Services',
         'url': 'https://digistellar.in/website-design-and-development',
-        'description': 'Fast, mobile-friendly, SEO-ready websites built to convert visitors into customers. Business sites, e-commerce and redesigns. Packages from ₹25,000. Clients across India and worldwide.',
+        'description': 'Fast, mobile-friendly, SEO-ready websites built to convert visitors into customers. Business sites, e-commerce and redesigns. Packages from ₹7,000. Clients across India and worldwide.',
         'provider': {
           '@id': 'https://digistellar.in/#organization'
         },
@@ -67,7 +67,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
             'name': 'How much does a website cost?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'A 5-page starter site runs ₹25,000–₹40,000. A larger business site with a content management system runs ₹50,000–₹85,000. E-commerce starts around ₹85,000. The variables are page count, whether you need to edit it yourself, and whether content is ready.'
+              'text': 'A starter site of one page, or up to 4 static pages, costs ₹7,000–₹10,000. A 5–8 page small business site costs ₹15,000–₹25,000. A 10–15 page site you can edit yourself costs ₹35,000–₹55,000. Online stores start at ₹50,000, web apps at ₹1,00,000 and mobile apps at ₹1,50,000. The variables are page count, whether you need to edit it yourself, and whether content is ready.'
             }
           },
           {
@@ -140,7 +140,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
     <main className="pg pg-sun">
       <SEO
         title="Website Design & Development Services | Digistellar"
-        description="Fast, mobile-friendly, SEO-ready websites built to convert visitors into customers. Business sites, e-commerce and redesigns. Packages from ₹25,000. Clients across India and worldwide."
+        description="Fast, mobile-friendly, SEO-ready websites built to convert visitors into customers. Business sites, e-commerce and redesigns. Packages from ₹7,000. Clients across India and worldwide."
         canonical="https://digistellar.in/website-design-and-development"
         schema={schema}
       />
@@ -565,62 +565,73 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       {/* SECTION 11: Starter vs Business vs E-commerce Comparison Table */}
       <section className="pg-section">
         <h2 className="pg-h2">
-          Website Packages: Starter vs Business vs E-Commerce
+          Website Packages Compared
         </h2>
         <p className="text-muted text-base leading-relaxed mb-8 max-w-4xl">
           Compare our clear package tiers to determine the appropriate scope for your enterprise:
         </p>
 
         <div className="pg-table">
-          <table className="w-full text-left border-collapse min-w-[640px]">
+          <table className="w-full text-left border-collapse min-w-[820px]">
             <thead>
               <tr className="border-b border-white-soft text-base font-bold text-muted">
                 <th className="p-4 sm:p-5">Feature</th>
                 <th className="p-4 sm:p-5">Starter Site</th>
+                <th className="p-4 sm:p-5">Small Business</th>
                 <th className="p-4 sm:p-5 text-accent">Business Platform</th>
                 <th className="p-4 sm:p-5">E-Commerce Store</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-border-soft/60 text-base text-muted">
               <tr>
-                <td className="p-4 sm:p-5 font-semibold text-white-soft">Starting Investment</td>
-                <td className="p-4 sm:p-5 text-white-soft">₹25,000</td>
-                <td className="p-4 sm:p-5 text-accent font-bold">₹45,000 – ₹75,000</td>
-                <td className="p-4 sm:p-5 text-white-soft">₹75,000 – ₹1,50,000+</td>
+                <td className="p-4 sm:p-5 font-semibold text-white-soft">Price</td>
+                <td className="p-4 sm:p-5 text-white-soft">₹7,000 – ₹10,000</td>
+                <td className="p-4 sm:p-5 text-white-soft">₹15,000 – ₹25,000</td>
+                <td className="p-4 sm:p-5 text-accent font-bold">₹35,000 – ₹55,000</td>
+                <td className="p-4 sm:p-5 text-white-soft">₹50,000 – ₹90,000</td>
               </tr>
               <tr>
                 <td className="p-4 sm:p-5 font-semibold text-white-soft">Typical Page Scope</td>
-                <td className="p-4 sm:p-5">1 to 5 core pages</td>
-                <td className="p-4 sm:p-5">8 to 15 comprehensive pages</td>
-                <td className="p-4 sm:p-5">Custom catalog + unlimited products</td>
+                <td className="p-4 sm:p-5">1 to 4 static pages</td>
+                <td className="p-4 sm:p-5">5 to 8 pages</td>
+                <td className="p-4 sm:p-5">10 to 15 pages</td>
+                <td className="p-4 sm:p-5">Product catalogue and store pages</td>
               </tr>
               <tr>
                 <td className="p-4 sm:p-5 font-semibold text-white-soft">Ideal For</td>
-                <td className="p-4 sm:p-5">Local clinics, single contractors, early startups</td>
+                <td className="p-4 sm:p-5">New and local businesses</td>
+                <td className="p-4 sm:p-5">Clinics, shops and service firms</td>
                 <td className="p-4 sm:p-5">B2B firms, hospitals, multi-service companies</td>
                 <td className="p-4 sm:p-5">D2C retail brands, product manufacturers</td>
               </tr>
               <tr>
                 <td className="p-4 sm:p-5 font-semibold text-white-soft">Turnaround Time</td>
                 <td className="p-4 sm:p-5">10 to 14 business days</td>
+                <td className="p-4 sm:p-5">2 to 3 weeks</td>
                 <td className="p-4 sm:p-5">3 to 4 weeks</td>
                 <td className="p-4 sm:p-5">4 to 8 weeks</td>
               </tr>
               <tr>
                 <td className="p-4 sm:p-5 font-semibold text-white-soft">E-Commerce & Payments</td>
-                <td className="p-4 sm:p-5">Contact/Lead form only</td>
+                <td className="p-4 sm:p-5">Contact form and WhatsApp only</td>
+                <td className="p-4 sm:p-5">Contact form and WhatsApp only</td>
                 <td className="p-4 sm:p-5">Lead forms + booking integration</td>
                 <td className="p-4 sm:p-5">Razorpay, Stripe, UPI, inventory tracking</td>
               </tr>
               <tr>
                 <td className="p-4 sm:p-5 font-semibold text-white-soft">SEO Setup</td>
                 <td className="p-4 sm:p-5">Basic metadata & sitemap</td>
+                <td className="p-4 sm:p-5">On-page setup & Google Business Profile</td>
                 <td className="p-4 sm:p-5">Full JSON-LD schema + keyword structuring</td>
                 <td className="p-4 sm:p-5">Product schema, breadcrumbs, faceted indexing</td>
               </tr>
             </tbody>
           </table>
         </div>
+        <p className="text-muted text-base leading-relaxed mt-6 max-w-4xl">
+          Need more than a website? We also build web apps from ₹1,00,000 and mobile apps from ₹1,50,000, like{' '}
+          <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Quick Bite</Link>.
+        </p>
       </section>
 
       {/* SECTION 12: How long a website takes */}
@@ -692,7 +703,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
           {[
             {
               q: 'How much does a website cost?',
-              a: 'A 5-page starter site runs ₹25,000–₹40,000. A larger business site with a content management system runs ₹50,000–₹85,000. E-commerce starts around ₹85,000. The variables are page count, whether you need to edit it yourself, and whether content is ready.',
+              a: 'A starter site of one page, or up to 4 static pages, costs ₹7,000–₹10,000. A 5–8 page small business site costs ₹15,000–₹25,000. A 10–15 page site you can edit yourself costs ₹35,000–₹55,000. Online stores start at ₹50,000, web apps at ₹1,00,000 and mobile apps at ₹1,50,000. The variables are page count, whether you need to edit it yourself, and whether content is ready.',
               links: [
                 { text: 'See our full breakdown on our pricing page.', to: '/pricing' },
                 { text: 'Read our comprehensive website design cost guide.', to: '/website-design-cost' }
