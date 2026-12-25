@@ -17,9 +17,12 @@ Digistellar works with growing businesses of most kinds: local service businesse
 ## Key pages
 
 - [Home](https://digistellar.in/): Overview of Digistellar, services and process.
-- [Services](https://digistellar.in/services): All six service lines explained.
+- [Services](https://digistellar.in/services): All services explained.
 - [Portfolio](https://digistellar.in/portfolio): Client work and case studies.
 - [Blog](https://digistellar.in/blog): Guides on app costs, Google Maps and healthcare advertising rules.
+- [Mobile app development cost in India](https://digistellar.in/blog/mobile-app-development-cost-in-india): Prices, app store fees and how to spend less.
+- [How to add your business on Google Maps](https://digistellar.in/blog/how-to-add-business-on-google-maps): Steps, verification and mistakes to avoid.
+- [Digital marketing for doctors and hospitals](https://digistellar.in/blog/digital-marketing-for-doctors-and-hospitals): What the October 2026 NMC advertising rules allow.
 - [Contact](https://digistellar.in/contact): Enquiry form, phone, WhatsApp and email.
 
 ## How Digistellar works
