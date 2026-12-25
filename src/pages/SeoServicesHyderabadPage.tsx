@@ -33,7 +33,7 @@ const faqs = [
 ];
 
 const otherServices = [
-  { title: 'Digital Marketing Services in Hyderabad', path: '/digital-marketing-services-in-hyderabad', desc: 'Holistic full-funnel digital marketing combining SEO, paid ads, and brand growth.' },
+  { title: 'Digital Marketing Agency in Hyderabad', path: '/digital-marketing-services-in-hyderabad', desc: 'Holistic full-funnel digital marketing combining SEO, paid ads, and brand growth.' },
   { title: 'Website Design Company in Hyderabad', path: '/website-design-company-in-hyderabad', desc: 'Modern, ultra-fast web development pre-engineered for Google ranking and conversions.' },
   { title: 'Social Media Marketing Hyderabad', path: '/social-media-marketing-hyderabad', desc: 'Creative social media management and brand positioning across Meta and LinkedIn.' },
   { title: 'Google Ads Management Hyderabad', path: '/google-ads-management-hyderabad', desc: 'Precision Google Search and Performance Max campaigns with low cost per lead.' },
@@ -109,8 +109,8 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
   return (
     <div className="pg pg-sky">
       <SEO 
-        title="SEO Services in Hyderabad | Digistellar"
-        description="SEO services in Hyderabad that bring qualified traffic and enquiries. Technical SEO, local SEO, content and link building for businesses across Hyderabad. Get a free SEO audit."
+        title="SEO Services in Hyderabad | SEO Company | Digistellar"
+        description="SEO company in Hyderabad for technical SEO, Google Maps, content and links. Monthly plans from ₹15,000. Ask for a free SEO audit."
         canonical="https://digistellar.in/seo-services-in-hyderabad"
         schema={pageSchema}
       />
@@ -130,7 +130,7 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
           SEO Services in Hyderabad
         </h1>
         <p className="text-muted text-lg md:text-xl leading-[1.7] max-w-3xl mb-8">
-          Technical search engine optimization, local Google Map Pack rankings, high-intent content architecture, and authoritative link acquisition engineered to turn organic search into your most profitable enquiry channel.
+          Digistellar is an SEO company in Hyderabad. We fix what stops Google reading your site, improve how you show up on Google Maps, and write the pages your customers search for.
         </p>
 
         <div className="flex flex-wrap items-center gap-4">

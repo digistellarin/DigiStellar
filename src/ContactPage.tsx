@@ -36,8 +36,8 @@ export default function ContactPage({ selectedService, setSelectedService }: {
   return (
     <main id="contact-main" className="hp">
       <SEO
-        title="Contact Us | Digistellar Digital Marketing Hyderabad"
-        description="Get in touch with Digistellar for digital marketing, SEO, Google Ads, website design and branding in Hyderabad. Call +91 99511 12341 or email digistellar.in@gmail.com."
+        title="Contact Digistellar | Websites & Marketing, Hyderabad"
+        description="Talk to Digistellar in Hyderabad about a website, app, SEO, Google Ads or branding. Call +91 99511 12341, message us on WhatsApp or send the form."
         canonical="https://digistellar.in/contact"
         schema={{
           "@context": "https://schema.org",

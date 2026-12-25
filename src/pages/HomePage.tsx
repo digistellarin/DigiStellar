@@ -119,8 +119,8 @@ export default function HomePage() {
   return (
     <main id="main-content" className="hp">
       <SEO
-        title="Digital Marketing Agency | Websites, SEO & Ads | Digistellar"
-        description="Digistellar builds websites and runs the marketing that fills them — SEO, Google Ads, social media and branding. One team for your website, your traffic and your leads. Working with clients across India and worldwide."
+        title="Digistellar | Websites, Apps & Digital Marketing, Hyderabad"
+        description="Digistellar is a Hyderabad team that builds websites and mobile apps, then runs the SEO, Google Ads and social media that bring customers to them."
         schema={faqSchema}
       />
 
@@ -159,6 +159,7 @@ export default function HomePage() {
               </div>
               <div className="hp-qb-foot">
                 <p>Real app screens, shown with sample restaurants and orders.</p>
+                <Link className="hp-link" to="/mobile-app-development-company-in-hyderabad">Mobile app development</Link>
                 <Link className="hp-link" to="/portfolio/cravio-food-delivery-platform">How we built Quick Bite</Link>
               </div>
             </article>
@@ -185,6 +186,7 @@ export default function HomePage() {
       <section id="services" className="hp-services">
         <div className="hp-wrap">
           <h2>One team, so nobody can blame the other agency</h2>
+          <p className="hp-intro"><Link className="hp-link" to="/digital-marketing-services-in-hyderabad">Looking for a digital marketing agency in Hyderabad?</Link></p>
           <ul className="hp-gap">
             {services.map(service => (
               <li key={service.path}>

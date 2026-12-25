@@ -140,7 +140,7 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
     <main className="pg pg-sky">
       <SEO
         title="SEO Services | Technical, On-Page & Local SEO | Digistellar"
-        description="SEO services that bring qualified traffic and enquiries. Technical SEO, on-page optimisation, local SEO and content strategy for businesses across India and worldwide. Get a free SEO audit."
+        description="SEO services that bring visitors and enquiries: technical SEO, on-page work, local SEO and content, for businesses across India. Ask for a free SEO audit."
         canonical="https://digistellar.in/seo-services"
         schema={schema}
       />

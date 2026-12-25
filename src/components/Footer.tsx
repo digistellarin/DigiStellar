@@ -122,6 +122,7 @@ export default function Footer({ handleMouseEnter, handleMouseLeave }: FooterPro
               <li><Link to="/digital-marketing-services-in-hyderabad" className="text-muted hover:text-white-soft transition-colors">Digital Marketing Hyderabad</Link></li>
               <li><Link to="/seo-services-in-hyderabad" className="text-muted hover:text-white-soft transition-colors">SEO Services Hyderabad</Link></li>
               <li><Link to="/website-design-company-in-hyderabad" className="text-muted hover:text-white-soft transition-colors">Website Design Hyderabad</Link></li>
+              <li><Link to="/mobile-app-development-company-in-hyderabad" className="text-muted hover:text-white-soft transition-colors">Mobile Apps Hyderabad</Link></li>
               <li><Link to="/social-media-marketing-hyderabad" className="text-muted hover:text-white-soft transition-colors">Social Media Hyderabad</Link></li>
               <li><Link to="/google-ads-management-hyderabad" className="text-muted hover:text-white-soft transition-colors">Google Ads Hyderabad</Link></li>
               <li><Link to="/logo-design-and-branding-hyderabad" className="text-muted hover:text-white-soft transition-colors">Logo & Branding Hyderabad</Link></li>

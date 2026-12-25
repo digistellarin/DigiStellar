@@ -140,7 +140,7 @@ export default function DigitalMarketingHubPage({ handleMouseEnter, handleMouseL
     <main className="pg pg-blue">
       <SEO
         title="Digital Marketing Services | SEO, Ads & Social | Digistellar"
-        description="Full-service digital marketing — SEO, Google Ads, social media, websites and branding. One team handling your website, traffic and leads. Serving clients across India and worldwide."
+        description="Digital marketing services from one team: SEO, Google Ads, social media, websites and branding. For businesses across India and worldwide."
         canonical="https://digistellar.in/digital-marketing-services"
         schema={schema}
       />

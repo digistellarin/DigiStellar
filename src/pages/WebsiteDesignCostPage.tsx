@@ -18,8 +18,8 @@ export default function WebsiteDesignCostPage({
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    'name': 'Website Design Cost in India: 2025–2026 Price Guide | Digistellar',
-    'headline': 'Website Design Cost in India: Complete Transparent Price Breakdown',
+    'name': 'Website Design and Development Cost in India | Digistellar',
+    'headline': 'Website Design and Development Cost in India',
     'description': 'Real website design costs in India. Starter sites from ₹7,000, business sites from ₹35,000, online stores from ₹50,000 and mobile apps from ₹1,50,000. Understand what drives the price.',
     'url': 'https://digistellar.in/website-design-cost',
     'author': {
@@ -35,8 +35,8 @@ export default function WebsiteDesignCostPage({
   return (
     <main id="website-design-cost-main" className="pg pg-sun">
       <SEO
-        title="Website Design Cost in India (2025–2026 Price Guide) | Digistellar"
-        description="Detailed breakdown of website design costs in India. Starter sites from ₹7,000, business sites from ₹35,000, online stores from ₹50,000. Honest pricing by Digistellar."
+        title="Website Design & Development Cost in India | Digistellar"
+        description="What a website costs in India: starter sites from ₹7,000, small business sites from ₹15,000, online stores from ₹50,000. See what changes the price."
         canonical="https://digistellar.in/website-design-cost"
         schema={schema}
       />
@@ -48,18 +48,18 @@ export default function WebsiteDesignCostPage({
           <span>/</span>
           <Link to="/pricing" className="hover:text-white-soft transition-colors">Pricing</Link>
           <span>/</span>
-          <span className="text-accent font-medium">Website Design Cost</span>
+          <span className="text-accent font-medium">Website Cost in India</span>
         </nav>
 
         {/* HERO */}
         <header className="pg-hero">
 
           <h1 className="pg-title">
-            Website Design Cost in India
+            Website Design and Development Cost in India
           </h1>
 
           <p className="text-muted text-base sm:text-xl leading-relaxed mb-6">
-            A practical, no-nonsense breakdown of what professional website design costs in India, what changes the quote, and what you should get at each price.
+            A website in India costs from ₹7,000 with us for a starter site, up to ₹90,000 for an online store. Here is what changes website design and development cost, and what you should get at each price.
           </p>
 
           <div className="pg-lead">

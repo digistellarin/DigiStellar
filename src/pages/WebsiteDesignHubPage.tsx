@@ -140,7 +140,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
     <main className="pg pg-sun">
       <SEO
         title="Website Design & Development Services | Digistellar"
-        description="Fast, mobile-friendly, SEO-ready websites built to convert visitors into customers. Business sites, e-commerce and redesigns. Packages from ₹7,000. Clients across India and worldwide."
+        description="Fast, mobile-friendly websites, online stores and redesigns, ready for Google. Packages from ₹7,000. For businesses across India and worldwide."
         canonical="https://digistellar.in/website-design-and-development"
         schema={schema}
       />

@@ -140,7 +140,7 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
     <main className="pg pg-ink">
       <SEO
         title="Branding & Logo Design Services | Digistellar"
-        description="Brand identity and logo design that gives your business an unfair advantage. Complete brand guidelines, visual systems and design assets. Logos from ₹8,000. Clients across India and worldwide."
+        description="Logo design and brand identity with full guidelines, visual systems and design files. Logos from ₹8,000. For businesses across India and worldwide."
         canonical="https://digistellar.in/branding-and-logo-design"
         schema={schema}
       />

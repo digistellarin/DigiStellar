@@ -34,8 +34,8 @@ export default function SeoPackagesPricingPage({
   return (
     <main id="seo-packages-pricing-main" className="pg pg-sky">
       <SEO
-        title="SEO Packages & Pricing in India | Digistellar"
-        description="Transparent SEO packages and monthly retainer pricing in India. Local SEO from ₹15,000/mo, national growth from ₹35,000/mo. No lock-ins. Digistellar."
+        title="SEO Cost in India: Monthly Packages & Prices | Digistellar"
+        description="What SEO costs in India each month: local SEO from ₹15,000, national growth from ₹35,000. See what each package includes and what changes the price."
         canonical="https://digistellar.in/seo-packages-and-pricing"
         schema={schema}
       />
@@ -47,18 +47,18 @@ export default function SeoPackagesPricingPage({
           <span>/</span>
           <Link to="/pricing" className="hover:text-white-soft transition-colors">Pricing</Link>
           <span>/</span>
-          <span className="text-accent font-medium">SEO Packages and Pricing</span>
+          <span className="text-accent font-medium">SEO Cost and Packages in India</span>
         </nav>
 
         {/* HERO */}
         <header className="pg-hero">
 
           <h1 className="pg-title">
-            SEO Packages and Pricing in India
+            SEO Cost and Packages in India
           </h1>
 
           <p className="text-muted text-base sm:text-xl leading-relaxed mb-6">
-            Everything you need to know about professional SEO retainer costs in India: what reputable agencies charge, what deliverables matter, and how to evaluate return on investment.
+            Our SEO costs from ₹15,000 a month for a local business and from ₹35,000 a month for a company competing across India. Here is what each package includes and how to judge if it is working.
           </p>
 
           <div className="pg-lead">

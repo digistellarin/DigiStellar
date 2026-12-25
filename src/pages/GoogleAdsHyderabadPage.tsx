@@ -33,7 +33,7 @@ const faqs = [
 ];
 
 const otherServices = [
-  { title: 'Digital Marketing Services in Hyderabad', path: '/digital-marketing-services-in-hyderabad', desc: 'Holistic full-funnel digital marketing combining SEO, paid ads, and brand growth.' },
+  { title: 'Digital Marketing Agency in Hyderabad', path: '/digital-marketing-services-in-hyderabad', desc: 'Holistic full-funnel digital marketing combining SEO, paid ads, and brand growth.' },
   { title: 'SEO Services in Hyderabad', path: '/seo-services-in-hyderabad', desc: 'Technical SEO, keyword authority, local search, and link building.' },
   { title: 'Website Design Company in Hyderabad', path: '/website-design-company-in-hyderabad', desc: 'Modern, ultra-fast web development pre-engineered for Google ranking and conversions.' },
   { title: 'Social Media Marketing Hyderabad', path: '/social-media-marketing-hyderabad', desc: 'Community management, creative graphics, and targeted social growth.' },
@@ -87,7 +87,7 @@ export default function GoogleAdsHyderabadPage({ handleMouseEnter, handleMouseLe
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Google Ads Management Services in Hyderabad",
+          "name": "Google Ads Agency in Hyderabad",
           "item": "https://digistellar.in/google-ads-management-hyderabad"
         }
       ]
@@ -109,8 +109,8 @@ export default function GoogleAdsHyderabadPage({ handleMouseEnter, handleMouseLe
   return (
     <div className="pg pg-coral">
       <SEO 
-        title="Google Ads Management Services in Hyderabad | Digistellar"
-        description="Google Ads management in Hyderabad. Search, display and remarketing campaigns built to lower cost per lead and produce measurable enquiries."
+        title="Google Ads Agency in Hyderabad | Digistellar"
+        description="Google Ads agency in Hyderabad. Search, display and remarketing campaigns built to lower your cost per lead and bring enquiries you can measure."
         canonical="https://digistellar.in/google-ads-management-hyderabad"
         schema={pageSchema}
       />
@@ -121,13 +121,13 @@ export default function GoogleAdsHyderabadPage({ handleMouseEnter, handleMouseLe
         <span>/</span>
         <Link to="/services" className="hover:text-white-soft transition-colors">Services</Link>
         <span>/</span>
-        <span className="text-accent font-medium">Google Ads Management Services in Hyderabad</span>
+        <span className="text-accent font-medium">Google Ads Agency in Hyderabad</span>
       </nav>
 
       {/* Hero Header */}
       <header className="pg-hero">
         <h1 className="pg-title">
-          Google Ads Management Services in Hyderabad
+          Google Ads Agency in Hyderabad
         </h1>
         <p className="text-muted text-lg md:text-xl leading-[1.7] max-w-3xl mb-8">
           Stop burning ad spend on irrelevant clicks. We build high-intent Search, Display, Remarketing, and Performance Max campaigns engineered to lower your cost-per-lead and generate measurable commercial revenue across Hyderabad.

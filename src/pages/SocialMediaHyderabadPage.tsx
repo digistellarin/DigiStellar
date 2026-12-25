@@ -33,7 +33,7 @@ const faqs = [
 ];
 
 const otherServices = [
-  { title: 'Digital Marketing Services in Hyderabad', path: '/digital-marketing-services-in-hyderabad', desc: 'Holistic full-funnel digital marketing combining SEO, paid ads, and brand growth.' },
+  { title: 'Digital Marketing Agency in Hyderabad', path: '/digital-marketing-services-in-hyderabad', desc: 'Holistic full-funnel digital marketing combining SEO, paid ads, and brand growth.' },
   { title: 'SEO Services in Hyderabad', path: '/seo-services-in-hyderabad', desc: 'Technical SEO, keyword authority, local search, and link building.' },
   { title: 'Website Design Company in Hyderabad', path: '/website-design-company-in-hyderabad', desc: 'Modern, ultra-fast web development pre-engineered for Google ranking and conversions.' },
   { title: 'Google Ads Management Hyderabad', path: '/google-ads-management-hyderabad', desc: 'High-intent search, display remarketing, and lead generation campaigns.' },
@@ -87,7 +87,7 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Social Media Marketing Services in Hyderabad",
+          "name": "Social Media Marketing Agency in Hyderabad",
           "item": "https://digistellar.in/social-media-marketing-hyderabad"
         }
       ]
@@ -109,8 +109,8 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
   return (
     <div className="pg pg-lilac">
       <SEO 
-        title="Social Media Marketing Services in Hyderabad | Digistellar"
-        description="Social media marketing in Hyderabad — content, community management and paid social on Instagram, Facebook and LinkedIn. Turn followers into customers."
+        title="Social Media Marketing Agency in Hyderabad | Digistellar"
+        description="Social media marketing agency in Hyderabad. Content, community replies and paid ads on Instagram, Facebook and LinkedIn, from ₹15,000 a month."
         canonical="https://digistellar.in/social-media-marketing-hyderabad"
         schema={pageSchema}
       />
@@ -121,13 +121,13 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         <span>/</span>
         <Link to="/services" className="hover:text-white-soft transition-colors">Services</Link>
         <span>/</span>
-        <span className="text-accent font-medium">Social Media Marketing Services in Hyderabad</span>
+        <span className="text-accent font-medium">Social Media Marketing Agency in Hyderabad</span>
       </nav>
 
       {/* Hero Header */}
       <header className="pg-hero">
         <h1 className="pg-title">
-          Social Media Marketing Services in Hyderabad
+          Social Media Marketing Agency in Hyderabad
         </h1>
         <p className="text-muted text-lg md:text-xl leading-[1.7] max-w-3xl mb-8">
           Transform your social channels into commercial acquisition engines. We combine bespoke graphic design, short-form Reels production, executive LinkedIn positioning, and paid social funnels to turn social followers into paying clients.

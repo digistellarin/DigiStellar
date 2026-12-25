@@ -49,7 +49,7 @@ export const projectsData: ProjectData[] = [
     client: 'Quick Bite',
     title: 'Quick Bite — Food Delivery Platform Case Study | Digistellar',
     metaTitle: 'Quick Bite — Food Delivery Platform Case Study | Digistellar',
-    metaDescription: 'How we built Quick Bite: a multi-city food delivery platform with a full operations console — live order tracking, per-city reporting, payments and settlements.',
+    metaDescription: 'How we built Quick Bite: food delivery apps for customers, restaurants and riders, with a web console for live orders, payments and city reports.',
     h1: 'Quick Bite',
     tag: 'Web Development · Operations Console · SaaS',
     category: 'Admin Dashboards',
@@ -105,6 +105,7 @@ export const projectsData: ProjectData[] = [
     outcome: 'Quick Bite\'s team runs a multi-city operation from one interface — tracking live orders, catching failed payments the day they happen, settling restaurant payouts, and comparing city performance without exporting anything to a spreadsheet.',
     whatThisDemonstrates: 'Most agency portfolios contain brochure websites. This is an operational platform with real financial flows, live data, multi-tenant access control and reporting a business makes decisions on. If you need something closer to software than to a website, this is the relevant reference.',
     relatedServices: [
+      { name: 'Mobile App Development in Hyderabad', path: '/mobile-app-development-company-in-hyderabad' },
       { name: 'Website Design & Custom Web Development', path: '/website-design-and-development' },
       { name: 'Transparent Web Development & Application Pricing', path: '/pricing' }
     ],
@@ -118,6 +119,8 @@ export const projectsData: ProjectData[] = [
   {
     slug: 'reymedic',
     client: 'Reymedic Healthcare',
+    metaTitle: 'Reymedic Healthcare Website Case Study | Digistellar',
+    metaDescription: 'How we built the Reymedic Healthcare website: a pharmaceutical catalogue that Google can read and buyers can search.',
     title: 'Reymedic — Corporate Pharmaceutical Platform & Medical Supplies Catalog',
     tag: 'Web Development · Pharma & Healthcare',
     category: 'Pharma & Healthcare',
@@ -164,7 +167,7 @@ export const projectsData: ProjectData[] = [
     whatThisDemonstrates: 'A high-credibility, server-rendered pharmaceutical catalog that combines instantaneous mobile loading speed with structured schema markup for search engines and direct RFQ procurement conversion.',
     relatedServices: [
       { name: 'Website Design & Custom Web Development', path: '/website-design-and-development' },
-      { name: 'Website Design Cost in India Guide', path: '/website-design-cost' },
+      { name: 'Website Cost in India', path: '/website-design-cost' },
       { name: 'Transparent Web Design Pricing', path: '/pricing' }
     ],
     relatedProjects: [
@@ -177,6 +180,8 @@ export const projectsData: ProjectData[] = [
   {
     slug: 'websynix',
     client: 'Webscynix Technologies',
+    metaTitle: 'Webscynix Technologies Website Case Study | Digistellar',
+    metaDescription: 'How we built the Webscynix Technologies website: a fast site for a technology consultancy.',
     title: 'Websynix — Digital Marketing & Technology Agency Web Platform',
     tag: 'Web Development · Agency',
     category: 'Agency',
@@ -226,6 +231,8 @@ export const projectsData: ProjectData[] = [
   {
     slug: 'satyanarayan-group-of-institutions',
     client: 'Satyanarayan Group of Institutions',
+    metaTitle: 'Satyanarayan Group College Website Case Study | Digistellar',
+    metaDescription: 'How we built the Satyanarayan Group website: a multi-campus college site where staff publish notices themselves.',
     title: 'Satyanarayan Group — Multi-Campus Higher Education Portal & CMS',
     tag: 'Web Development · Education',
     category: 'Education',
@@ -275,6 +282,8 @@ export const projectsData: ProjectData[] = [
   {
     slug: 'rapid-care-pharma',
     client: 'Rapid Care Pharma',
+    metaTitle: 'Rapid Care Pharma Website Case Study | Digistellar',
+    metaDescription: 'How we built the Rapid Care Pharma website: a company site made for finding products and sending enquiries.',
     title: 'Rapid Care Pharma — Corporate Pharmaceutical Website & Product Discovery',
     tag: 'Web Development · Pharma & Healthcare',
     category: 'Pharma & Healthcare',
@@ -320,7 +329,7 @@ export const projectsData: ProjectData[] = [
     whatThisDemonstrates: 'A focused, mobile-first corporate showcase that establishes immediate pharmaceutical credibility, clean dosage composition browsing, and friction-free commercial trade inquiries.',
     relatedServices: [
       { name: 'Website Design & Development Services', path: '/website-design-and-development' },
-      { name: 'Website Design Cost in India', path: '/website-design-cost' },
+      { name: 'Website Cost in India', path: '/website-design-cost' },
       { name: 'Pricing Overview', path: '/pricing' }
     ],
     relatedProjects: [

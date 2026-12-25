@@ -99,7 +99,7 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Digital Marketing Services in Hyderabad",
+          "name": "Digital Marketing Agency in Hyderabad",
           "item": "https://digistellar.in/digital-marketing-services-in-hyderabad"
         }
       ]
@@ -121,8 +121,8 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
   return (
     <div className="pg pg-blue">
       <SEO 
-        title="Digital Marketing Services in Hyderabad | Digistellar"
-        description="Digital marketing services in Hyderabad — SEO, Google Ads, social media, and website development. One team handling your website, traffic and leads. Talk to Digistellar today."
+        title="Digital Marketing Agency in Hyderabad | Digistellar"
+        description="Digital marketing agency in Hyderabad for SEO, Google Ads, social media and websites. One team for your website, traffic and leads, with prices listed openly."
         canonical="https://digistellar.in/digital-marketing-services-in-hyderabad"
         schema={pageSchema}
       />
@@ -133,16 +133,16 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         <span>/</span>
         <Link to="/services" className="hover:text-white-soft transition-colors">Services</Link>
         <span>/</span>
-        <span className="text-accent font-medium">Digital Marketing Services in Hyderabad</span>
+        <span className="text-accent font-medium">Digital Marketing Agency in Hyderabad</span>
       </nav>
 
       {/* Hero Section */}
       <header className="pg-hero">
         <h1 className="pg-title">
-          Digital Marketing Services in Hyderabad
+          Digital Marketing Agency in Hyderabad
         </h1>
         <p className="text-muted text-lg md:text-xl leading-[1.7] max-w-3xl mb-8">
-          One coordinated team engineered to build your website, run your search and paid acquisition, and turn digital attention into qualified sales enquiries across Hyderabad’s fast-moving business ecosystem.
+          Digistellar is a digital marketing agency in Hyderabad. One team builds your website, runs your SEO, ads and social media, and tracks the enquiries they bring in.
         </p>
 
         <div className="flex flex-wrap items-center gap-4">

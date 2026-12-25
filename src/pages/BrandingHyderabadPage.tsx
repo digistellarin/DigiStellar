@@ -33,7 +33,7 @@ const faqs = [
 ];
 
 const otherServices = [
-  { title: 'Digital Marketing Services in Hyderabad', path: '/digital-marketing-services-in-hyderabad', desc: 'Holistic full-funnel digital marketing combining SEO, paid ads, and brand growth.' },
+  { title: 'Digital Marketing Agency in Hyderabad', path: '/digital-marketing-services-in-hyderabad', desc: 'Holistic full-funnel digital marketing combining SEO, paid ads, and brand growth.' },
   { title: 'SEO Services in Hyderabad', path: '/seo-services-in-hyderabad', desc: 'Technical SEO, keyword authority, local search, and link building.' },
   { title: 'Website Design Company in Hyderabad', path: '/website-design-company-in-hyderabad', desc: 'Modern, ultra-fast web development pre-engineered for Google ranking and conversions.' },
   { title: 'Social Media Marketing Hyderabad', path: '/social-media-marketing-hyderabad', desc: 'Community management, creative graphics, and targeted social growth.' },
@@ -87,7 +87,7 @@ export default function BrandingHyderabadPage({ handleMouseEnter, handleMouseLea
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Logo Design & Branding Services in Hyderabad",
+          "name": "Logo Design and Branding Agency in Hyderabad",
           "item": "https://digistellar.in/logo-design-and-branding-hyderabad"
         }
       ]
@@ -109,8 +109,8 @@ export default function BrandingHyderabadPage({ handleMouseEnter, handleMouseLea
   return (
     <div className="pg pg-ink">
       <SEO 
-        title="Logo Design & Branding Services in Hyderabad | Digistellar"
-        description="Logo design and brand identity in Hyderabad. Logos, brand guidelines, and visual systems that make your business look established and trustworthy."
+        title="Logo Design & Branding Agency in Hyderabad | Digistellar"
+        description="Logo designers and branding agency in Hyderabad. Logos from ₹8,000, plus brand guidelines and visual systems that make your business look established."
         canonical="https://digistellar.in/logo-design-and-branding-hyderabad"
         schema={pageSchema}
       />
@@ -121,13 +121,13 @@ export default function BrandingHyderabadPage({ handleMouseEnter, handleMouseLea
         <span>/</span>
         <Link to="/services" className="hover:text-white-soft transition-colors">Services</Link>
         <span>/</span>
-        <span className="text-accent font-medium">Logo Design and Branding Services in Hyderabad</span>
+        <span className="text-accent font-medium">Logo Design and Branding Agency in Hyderabad</span>
       </nav>
 
       {/* Hero Header */}
       <header className="pg-hero">
         <h1 className="pg-title">
-          Logo Design and Branding Services in Hyderabad
+          Logo Design and Branding Agency in Hyderabad
         </h1>
         <p className="text-muted text-lg md:text-xl leading-[1.7] max-w-3xl mb-8">
           Memorable logos, cohesive visual systems, and corporate brand guidelines crafted to make your business look established, trustworthy, and positioned for long-term commercial dominance across Hyderabad.

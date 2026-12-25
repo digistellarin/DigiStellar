@@ -140,7 +140,7 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
     <main className="pg pg-coral">
       <SEO
         title="Google Ads Management Services | Digistellar"
-        description="Google Ads management that stops wasted spend and delivers qualified leads. Search, Display, Remarketing and Performance Max campaigns for businesses across India and worldwide."
+        description="Google Ads management that cuts wasted spend and brings better leads. Search, Display, Remarketing and Performance Max campaigns across India."
         canonical="https://digistellar.in/google-ads-management"
         schema={schema}
       />

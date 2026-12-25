@@ -34,7 +34,8 @@ const faqs = [
 ];
 
 const otherServices = [
-  { title: 'Digital Marketing Services in Hyderabad', path: '/digital-marketing-services-in-hyderabad', desc: 'Holistic full-funnel digital marketing combining SEO, paid ads, and brand growth.' },
+  { title: 'Mobile App Development in Hyderabad', path: '/mobile-app-development-company-in-hyderabad', desc: 'Apps for your customers, staff or riders, with a web dashboard to run them.' },
+  { title: 'Digital Marketing Agency in Hyderabad', path: '/digital-marketing-services-in-hyderabad', desc: 'Holistic full-funnel digital marketing combining SEO, paid ads, and brand growth.' },
   { title: 'SEO Services in Hyderabad', path: '/seo-services-in-hyderabad', desc: 'Technical SEO, keyword authority, local search, and link building.' },
   { title: 'Social Media Marketing Hyderabad', path: '/social-media-marketing-hyderabad', desc: 'Community management, creative graphics, and targeted social growth.' },
   { title: 'Google Ads Management Hyderabad', path: '/google-ads-management-hyderabad', desc: 'High-intent search, display remarketing, and lead generation campaigns.' },
@@ -100,7 +101,7 @@ export default function WebsiteDesignHyderabadPage({ handleMouseEnter, handleMou
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Website Design Company in Hyderabad",
+          "name": "Website Design and Development Company in Hyderabad",
           "item": "https://digistellar.in/website-design-company-in-hyderabad"
         }
       ]
@@ -122,8 +123,8 @@ export default function WebsiteDesignHyderabadPage({ handleMouseEnter, handleMou
   return (
     <div className="pg pg-sun">
       <SEO 
-        title="Website Design Company in Hyderabad | Digistellar"
-        description="Website design and development in Hyderabad. Fast, mobile-friendly, SEO-ready websites built to convert visitors into customers. Packages starting from ₹7,000."
+        title="Website Design & Development Company in Hyderabad"
+        description="Digistellar designs and develops fast websites in Hyderabad. Starter sites from ₹7,000, business sites from ₹35,000, online stores from ₹50,000."
         canonical="https://digistellar.in/website-design-company-in-hyderabad"
         schema={pageSchema}
       />
@@ -134,16 +135,16 @@ export default function WebsiteDesignHyderabadPage({ handleMouseEnter, handleMou
         <span>/</span>
         <Link to="/services" className="hover:text-white-soft transition-colors">Services</Link>
         <span>/</span>
-        <span className="text-accent font-medium">Website Design Company in Hyderabad</span>
+        <span className="text-accent font-medium">Website Design and Development Company in Hyderabad</span>
       </nav>
 
       {/* Hero Header */}
       <header className="pg-hero">
         <h1 className="pg-title">
-          Website Design Company in Hyderabad
+          Website Design and Development Company in Hyderabad
         </h1>
         <p className="text-muted text-lg md:text-xl leading-[1.7] max-w-3xl mb-8">
-          Fast, mobile-responsive, and conversion-engineered websites built to turn casual visitors into paying customers. From high-growth tech startups in Madhapur to corporate enterprises in Jubilee Hills, we build digital storefronts that command authority.
+          Our website designers and developers in Hyderabad build fast sites that work properly on phones and make it easy for customers to contact you. Starter sites cost from ₹7,000.
         </p>
 
         <div className="flex flex-wrap items-center gap-4">

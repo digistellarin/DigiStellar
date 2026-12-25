@@ -140,7 +140,7 @@ export default function SocialMediaHubPage({ handleMouseEnter, handleMouseLeave,
     <main className="pg pg-lilac">
       <SEO
         title="Social Media Marketing Services | Digistellar"
-        description="Social media marketing that produces customers, not just likes. Content, community management and paid social on Instagram, Facebook and LinkedIn. Serving clients across India and worldwide."
+        description="Social media marketing that brings customers, not just likes. Content, community replies and paid ads on Instagram, Facebook and LinkedIn."
         canonical="https://digistellar.in/social-media-marketing"
         schema={schema}
       />

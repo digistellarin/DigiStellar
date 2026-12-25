@@ -10,6 +10,7 @@ import { sendLead } from './utils/sendLead';
 import DigitalMarketingHyderabadPage from './pages/DigitalMarketingHyderabadPage.tsx';
 import SeoServicesHyderabadPage from './pages/SeoServicesHyderabadPage.tsx';
 import WebsiteDesignHyderabadPage from './pages/WebsiteDesignHyderabadPage.tsx';
+import MobileAppHyderabadPage from './pages/MobileAppHyderabadPage.tsx';
 import SocialMediaHyderabadPage from './pages/SocialMediaHyderabadPage.tsx';
 import GoogleAdsHyderabadPage from './pages/GoogleAdsHyderabadPage.tsx';
 import BrandingHyderabadPage from './pages/BrandingHyderabadPage.tsx';
@@ -351,8 +352,8 @@ export default function App() {
                 <p className="text-[0.7rem] uppercase font-bold text-accent tracking-widest mb-3">Pricing Guides</p>
                 <div className="flex flex-col gap-2 text-sm text-muted mb-4">
                   <Link to="/pricing" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft font-semibold text-accent">All Services Pricing</Link>
-                  <Link to="/website-design-cost" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Website Design Cost Guide</Link>
-                  <Link to="/seo-packages-and-pricing" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">SEO Packages & Retainers</Link>
+                  <Link to="/website-design-cost" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Website Cost Guide</Link>
+                  <Link to="/seo-packages-and-pricing" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">SEO Cost & Packages</Link>
                 </div>
 
                 <p className="text-[0.7rem] uppercase font-bold text-accent tracking-widest mb-3">Core Services</p>
@@ -370,6 +371,7 @@ export default function App() {
                   <Link to="/digital-marketing-services-in-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Digital Marketing Hyderabad</Link>
                   <Link to="/seo-services-in-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">SEO Services Hyderabad</Link>
                   <Link to="/website-design-company-in-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Website Design Hyderabad</Link>
+                  <Link to="/mobile-app-development-company-in-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Mobile Apps Hyderabad</Link>
                   <Link to="/social-media-marketing-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Social Media Hyderabad</Link>
                   <Link to="/google-ads-management-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Google Ads Hyderabad</Link>
                   <Link to="/logo-design-and-branding-hyderabad" onClick={() => setIsMobileMenuOpen(false)} className="hover:text-white-soft">Logo & Branding Hyderabad</Link>
@@ -499,6 +501,9 @@ export default function App() {
             handleMouseLeave={handleMouseLeave} 
             openContactModal={openContactModal} 
           />
+        } />
+        <Route path="/mobile-app-development-company-in-hyderabad" element={
+          <MobileAppHyderabadPage openContactModal={openContactModal} />
         } />
         <Route path="/social-media-marketing-hyderabad" element={
           <SocialMediaHyderabadPage 

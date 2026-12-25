@@ -14,6 +14,7 @@ const hyderabadPages = [
   { name: 'Digital marketing', path: '/digital-marketing-services-in-hyderabad' },
   { name: 'SEO services', path: '/seo-services-in-hyderabad' },
   { name: 'Website design', path: '/website-design-company-in-hyderabad' },
+  { name: 'Mobile apps', path: '/mobile-app-development-company-in-hyderabad' },
   { name: 'Social media', path: '/social-media-marketing-hyderabad' },
   { name: 'Google Ads', path: '/google-ads-management-hyderabad' },
   { name: 'Logo design and branding', path: '/logo-design-and-branding-hyderabad' },
@@ -23,8 +24,8 @@ export default function ServicesPage({ openContactModal }: { openContactModal: (
   return (
     <main id="services-main" className="hp">
       <SEO 
-        title="Digital Marketing Services | Digistellar Agency"
-        description="Comprehensive digital marketing services — SEO, Google Ads, social media marketing, website design, brand identity, and customer acquisition. Serving clients across India and worldwide."
+        title="Our Services: Websites, Apps, SEO & Ads | Digistellar"
+        description="Everything Digistellar does: websites, mobile apps, SEO, Google Ads, social media and branding. Pick one service, or have one team run it all."
         canonical="https://digistellar.in/services"
         schema={{
           "@context": "https://schema.org",

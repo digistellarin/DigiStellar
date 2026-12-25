@@ -27,8 +27,8 @@ export default function PortfolioGridPage({ openContactModal }: { openContactMod
   return (
     <main id="portfolio-main" className="hp">
       <SEO
-        title="Our Work — Web Development Projects & Case Studies | Digistellar"
-        description="Explore verifiable web platforms, server-rendered corporate portals, and custom operational dashboards built in-house by Digistellar."
+        title="Our Work: Website and App Case Studies | Digistellar"
+        description="See the websites, apps and dashboards Digistellar has built, including the Quick Bite food delivery platform. Open the live sites and try them."
         canonical="https://digistellar.in/portfolio"
         schema={itemListSchema}
       />
