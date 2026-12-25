@@ -1,79 +1,27 @@
-import React, { useEffect } from 'react';
-import { motion } from 'motion/react';
-import { 
-  Search, 
-  Megaphone, 
-  Smartphone, 
-  Layout, 
-  Palette, 
-  PenTool, 
-  ArrowLeft, 
-  CheckCircle2, 
-  ArrowRight 
-} from 'lucide-react';
 import { Link } from 'react-router-dom';
-import SEO from './components/SEO.tsx';
+import SEO from './components/SEO';
 
 const services = [
-  { 
-    icon: <Search className="text-accent" />, 
-    title: 'SEO & Organic Growth', 
-    path: '/seo-services',
-    desc: 'Rank higher, get found faster. We build sustainable search authority through technical SEO, content strategy, and authority signals.',
-    features: ['Technical SEO Audits', 'Keyword Research & Strategy', 'Content Optimization', 'Backlink Building', 'Local SEO Optimization']
-  },
-  { 
-    icon: <Megaphone className="text-accent" />, 
-    title: 'Paid Advertising', 
-    path: '/google-ads-management',
-    desc: 'Google, Meta, LinkedIn — precision campaigns that maximize every rupee of ad spend with relentless optimization and data-driven targeting.',
-    features: ['Google Ads (SEM)', 'Meta Ads (FB & IG)', 'LinkedIn Ads', 'Retargeting Campaigns', 'A/B Testing & Optimization']
-  },
-  { 
-    icon: <Smartphone className="text-accent" />, 
-    title: 'Social Media Management', 
-    path: '/social-media-marketing',
-    desc: 'Content calendars, community building, and platform-native creative that converts followers into fans and fans into loyal customers.',
-    features: ['Content Strategy', 'Community Management', 'Influencer Marketing', 'Social Listening', 'Platform-Specific Creative']
-  },
-  { 
-    icon: <Layout className="text-accent" />, 
-    title: 'Website Building', 
-    path: '/website-design-and-development',
-    desc: 'High-performance, conversion-focused websites built with modern technologies to turn visitors into loyal customers.',
-    features: ['Custom Web Design', 'Responsive Development', 'E-commerce Solutions', 'Performance Optimization', 'CMS Integration']
-  },
-  { 
-    icon: <Palette className="text-accent" />, 
-    title: 'Brand Identity & Design', 
-    path: '/branding-and-logo-design',
-    desc: 'Logos, visual systems, and brand guidelines that make your company impossible to forget — across every digital and physical touchpoint.',
-    features: ['Logo Design', 'Visual Identity Systems', 'Brand Guidelines', 'Marketing Collateral', 'UI/UX Design']
-  },
-  { 
-    icon: <PenTool className="text-accent" />, 
-    title: 'Full-Funnel Digital Marketing', 
-    path: '/digital-marketing-services',
-    desc: 'Holistic growth systems aligning SEO, PPC, social storytelling, and high-converting landing pages for compounding ROI.',
-    features: ['Search Engine Optimization', 'PPC & Meta Ads', 'High-Converting Web Design', 'Content & Copywriting', 'Conversion Rate Optimization']
-  }
+  { name: 'SEO', path: '/seo-services', text: 'Rank higher and get found faster, with technical fixes, content and local search.', items: ['Technical SEO audits', 'Keyword research and strategy', 'Content optimisation', 'Backlink building', 'Local SEO'] },
+  { name: 'Paid ads', path: '/google-ads-management', text: 'Google, Meta and LinkedIn campaigns that make every rupee of ad spend work harder.', items: ['Google Ads', 'Facebook and Instagram ads', 'LinkedIn ads', 'Retargeting campaigns', 'A/B testing'] },
+  { name: 'Social media', path: '/social-media-marketing', text: 'Content calendars, community building and posts made for each platform.', items: ['Content strategy', 'Community management', 'Influencer marketing', 'Social listening', 'Platform-specific creative'] },
+  { name: 'Website design', path: '/website-design-and-development', text: 'Fast websites that turn visitors into customers.', items: ['Custom web design', 'Responsive development', 'Online stores', 'Performance', 'Edit it yourself (CMS)'] },
+  { name: 'Brand and logo', path: '/branding-and-logo-design', text: 'Logos, visual systems and guidelines that make your company hard to forget.', items: ['Logo design', 'Visual identity systems', 'Brand guidelines', 'Marketing collateral', 'UI/UX design'] },
+  { name: 'Full-funnel marketing', path: '/digital-marketing-services', text: 'SEO, ads, social and landing pages, planned together by one team.', items: ['Search engine optimisation', 'Google and Meta ads', 'Landing pages', 'Content and copywriting', 'Conversion rate optimisation'] },
 ];
 
-export default function ServicesPage({ 
-  handleMouseEnter, 
-  handleMouseLeave, 
-  openContactModal 
-}: { 
-  handleMouseEnter: () => void, 
-  handleMouseLeave: () => void,
-  openContactModal: (serviceTitle?: string) => void
-}) {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, []);
+const hyderabadPages = [
+  { name: 'Digital marketing', path: '/digital-marketing-services-in-hyderabad' },
+  { name: 'SEO services', path: '/seo-services-in-hyderabad' },
+  { name: 'Website design', path: '/website-design-company-in-hyderabad' },
+  { name: 'Social media', path: '/social-media-marketing-hyderabad' },
+  { name: 'Google Ads', path: '/google-ads-management-hyderabad' },
+  { name: 'Logo design and branding', path: '/logo-design-and-branding-hyderabad' },
+];
 
+export default function ServicesPage({ openContactModal }: { openContactModal: (serviceTitle?: string) => void }) {
   return (
-    <div className="min-h-screen bg-bg text-white-soft pt-20">
+    <main id="services-main" className="hp">
       <SEO 
         title="Digital Marketing Services | Digistellar Agency"
         description="Comprehensive digital marketing services — SEO, Google Ads, social media marketing, website design, brand identity, and customer acquisition. Serving clients across India and worldwide."
@@ -91,139 +39,57 @@ export default function ServicesPage({
           "areaServed": ["India", "Worldwide (remote)"]
         }}
       />
-      {/* Hero */}
-      <section className="px-[5vw] py-24 text-center max-w-[900px] mx-auto">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-        >
-          <p className="text-accent text-sm font-semibold uppercase tracking-widest mb-4">Our Expertise</p>
-          <h1 className="font-display text-[clamp(min(2.5rem,8.2vw),6vw,4.5rem)] font-extrabold tracking-tight leading-[1.05] mb-8">
-            Services Built For <span className="text-accent">Exponential Growth.</span>
-          </h1>
-          <p className="text-muted text-lg leading-[1.7] max-w-[600px] mx-auto">
-            From visibility to conversion, every service we offer is engineered to compound your brand's momentum in the digital universe.
-          </p>
-        </motion.div>
-      </section>
 
-      {/* Services Grid */}
-      <section className="px-[5vw] pb-32">
-        <h2 className="sr-only">Our Core Marketing & Development Services</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {services.map((service, i) => (
-            <motion.div
-              key={i}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="bg-bg-secondary p-10 rounded-[2rem] border border-border-soft hover:border-accent transition-all group cursor-pointer"
-              onClick={() => openContactModal(service.title)}
-              onMouseEnter={handleMouseEnter}
-              onMouseLeave={handleMouseLeave}
-            >
-              <div className="w-14 h-14 bg-[rgba(249,69,45,0.12)] rounded-2xl flex items-center justify-center mb-8 text-2xl">
-                {service.icon}
-              </div>
-              <h3 className="font-display text-2xl font-bold mb-4">{service.title}</h3>
-              <p className="text-muted text-[0.95rem] leading-[1.7] mb-8">{service.desc}</p>
-              
-              <ul className="space-y-3 mb-8">
-                {service.features.map((feature, j) => (
-                  <li key={j} className="flex items-center gap-3 text-[0.88rem] text-muted">
-                    <CheckCircle2 size={16} className="text-accent" />
-                    {feature}
-                  </li>
-                ))}
-              </ul>
-
-              <div className="pt-4 border-t border-border-soft flex items-center justify-between">
-                <Link
-                  to={service.path}
-                  onClick={(e) => e.stopPropagation()}
-                  className="inline-flex items-center gap-1.5 text-accent text-xs font-bold uppercase tracking-wider hover:underline"
-                >
-                  View Details <ArrowRight size={14} />
-                </Link>
-                <button
-                  type="button"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    openContactModal(service.title);
-                  }}
-                  className="text-xs text-muted hover:text-white-soft underline"
-                >
-                  Quick Quote
-                </button>
-              </div>
-            </motion.div>
-          ))}
-        </div>
-      </section>
-
-      {/* Regional Specialized Hubs */}
-      <section className="px-[5vw] pb-24">
-        <div className="max-w-5xl mx-auto p-8 rounded-3xl bg-bg-secondary border border-border-soft">
-          <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
-            <div>
-              <p className="text-xs uppercase font-bold text-accent tracking-widest mb-1">Local & Regional Presence</p>
-              <h2 className="font-display text-2xl font-bold text-white-soft">Hyderabad Headquarters & Spoke Pages</h2>
-            </div>
-            <p className="text-xs text-muted max-w-md">
-              While we serve high-growth businesses nationwide and internationally via remote delivery, we also operate dedicated local client services across Hyderabad, Telangana.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
-            {[
-              { name: 'Digital Marketing Hyderabad', path: '/digital-marketing-services-in-hyderabad' },
-              { name: 'SEO Services Hyderabad', path: '/seo-services-in-hyderabad' },
-              { name: 'Website Design Hyderabad', path: '/website-design-company-in-hyderabad' },
-              { name: 'Social Media Hyderabad', path: '/social-media-marketing-hyderabad' },
-              { name: 'Google Ads Hyderabad', path: '/google-ads-management-hyderabad' },
-              { name: 'Logo Design & Branding Hyderabad', path: '/logo-design-and-branding-hyderabad' }
-            ].map((spoke, idx) => (
-              <Link
-                key={idx}
-                to={spoke.path}
-                className="p-3.5 rounded-xl bg-bg border border-border-soft hover:border-accent hover:text-accent transition-all text-xs font-semibold text-white-soft/80 flex items-center justify-between group"
-              >
-                <span>{spoke.name}</span>
-                <ArrowRight size={13} className="text-muted group-hover:text-accent group-hover:translate-x-1 transition-transform" />
-              </Link>
+      <section className="hp-services hp-top">
+        <div className="hp-wrap">
+          <h1>Services built for growth</h1>
+          <p className="hp-intro">Pick one service or have us run all of them together. Every one is done by the same Hyderabad team.</p>
+          <ul className="hp-gap">
+            {services.map(service => (
+              <li key={service.path} className="hp-service">
+                <div className="hp-service-name">
+                  <h2><Link to={service.path}>{service.name}</Link></h2>
+                </div>
+                <div className="hp-service-info">
+                  <p>{service.text}</p>
+                  <ul className="hp-ticks">
+                    {service.items.map(item => <li key={item}>{item}</li>)}
+                  </ul>
+                  <div className="hp-card-links">
+                    <Link className="hp-link" to={service.path} aria-label={`About ${service.name}`}>See what’s included</Link>
+                    <button type="button" className="hp-link" onClick={() => openContactModal(service.name)} aria-label={`Get a quote for ${service.name}`}>Get a quote</button>
+                  </div>
+                </div>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="px-[5vw] py-24 bg-bg-tertiary">
-        <div className="max-w-[1000px] mx-auto bg-accent rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-white/10 rounded-full blur-[80px] -translate-y-1/2 translate-x-1/2"></div>
-          <div className="relative z-10">
-            <h2 className="font-display text-3xl md:text-5xl font-extrabold text-white-soft mb-8">Ready to Scale Your Brand?</h2>
-            <p className="text-white-soft/80 text-lg mb-10 max-w-[600px] mx-auto">
-              Let's build a strategy that takes your business from earth to orbit.
-            </p>
-            <button 
-              onClick={() => openContactModal()}
-              className="inline-flex items-center gap-3 bg-white-soft text-accent px-10 py-4 rounded-full font-bold hover:bg-white-soft/90 transition-all group cursor-pointer"
-              onMouseEnter={handleMouseEnter}
-              onMouseLeave={handleMouseLeave}
-            >
-              Get Started Now
-              <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
-            </button>
-          </div>
+      <section>
+        <div className="hp-wrap">
+          <h2>Based in Hyderabad, working everywhere</h2>
+          <p className="hp-intro">We work remotely with businesses across India and abroad, and in person with clients in Hyderabad.</p>
+          <ul className="hp-chips hp-gap">
+            {hyderabadPages.map(page => (
+              <li key={page.path}><Link className="pg-chip" to={page.path}>{page.name} in Hyderabad</Link></li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="px-[5vw] py-12 border-t border-border-soft text-center text-muted text-sm">
-        <p>© 2026 DigiStellar Agency. All rights reserved.</p>
-      </footer>
-    </div>
+      <section className="hp-audit">
+        <div className="hp-wrap">
+          <div className="hp-audit-copy">
+            <h2>Not sure which one you need?</h2>
+            <p>Tell us about your business and we’ll suggest where to start.</p>
+            <div className="hp-actions">
+              <button type="button" className="hp-btn hp-btn-solid" onClick={() => openContactModal()}>Talk to us</button>
+              <Link className="hp-btn hp-btn-line" to="/pricing">See prices</Link>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
   );
 }

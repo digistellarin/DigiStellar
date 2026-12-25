@@ -1,26 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
-import { 
-  Check, 
-  ArrowRight, 
-  Sparkles, 
-  HelpCircle, 
-  ShieldCheck, 
-  Clock, 
-  FileCode, 
-  TrendingUp, 
-  Search, 
-  Megaphone, 
-  Palette, 
-  Video, 
-  Layers, 
-  AlertCircle,
-  ExternalLink,
-  MessageCircle,
-  CheckCircle2,
-  XCircle
-} from 'lucide-react';
+import { ArrowRight, ShieldCheck, Video, MessageCircle, CheckCircle2, XCircle } from 'lucide-react';
 import SEO from '../components/SEO';
 
 interface PricingPageProps {
@@ -177,7 +158,7 @@ export default function PricingPage({
   };
 
   return (
-    <main id="pricing-main" className="min-h-screen bg-bg text-white-soft pt-32 sm:pt-40 pb-24 px-[5vw]">
+    <main id="pricing-main" className="pg pg-sun">
       <SEO
         title="Digital Marketing & Website Pricing in India | Digistellar"
         description="Clear pricing for websites, SEO, ads and branding. Websites from ₹25,000, monthly retainers from ₹20,000. No hidden costs, no lock-in contracts."
@@ -185,25 +166,22 @@ export default function PricingPage({
         schema={pricingSchema}
       />
 
-      <div className="max-w-6xl mx-auto">
+      <div className="pg-body">
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="mb-8 flex items-center gap-2 text-xs text-muted">
+        <nav aria-label="Breadcrumb" className="pg-crumb">
           <Link to="/" className="hover:text-white-soft transition-colors">Home</Link>
           <span>/</span>
           <span className="text-accent font-medium">Pricing</span>
         </nav>
 
         {/* HERO SECTION */}
-        <header className="mb-16 sm:mb-20">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-accent bg-accent/10 border border-accent/20 uppercase tracking-widest mb-6">
-            <span>Transparent Pricing · No Sales Traps</span>
-          </div>
+        <header className="pg-hero">
 
-          <h1 className="font-display uppercase text-[clamp(min(2.5rem,8.2vw),6vw,4.5rem)] leading-[0.98] font-black tracking-tight text-white-soft mb-6">
+          <h1 className="pg-title">
             Pricing
           </h1>
 
-          <h2 className="text-xl sm:text-2xl font-bold text-white-soft/90 mb-4">
+          <h2 className="pg-sub">
             What this costs, before you have to ask
           </h2>
 
@@ -217,17 +195,17 @@ export default function PricingPage({
           </div>
 
           {/* Quick cluster links */}
-          <div className="flex flex-wrap items-center gap-3 mt-8 pt-6 border-t border-border-soft text-xs">
-            <span className="text-muted uppercase tracking-wider font-semibold">Deep-Dive Guides:</span>
+          <div className="flex flex-wrap items-center gap-3 mt-8 pt-6 border-t border-border-soft text-base">
+            <span className="text-muted font-semibold">Deep-Dive Guides:</span>
             <Link 
               to="/website-design-cost" 
-              className="px-3 py-1.5 rounded-lg bg-bg-secondary border border-border-soft hover:border-accent text-white-soft hover:text-accent transition-colors"
+              className="pg-chip"
             >
               Website Design Cost Guide →
             </Link>
             <Link 
               to="/seo-packages-and-pricing" 
-              className="px-3 py-1.5 rounded-lg bg-bg-secondary border border-border-soft hover:border-accent text-white-soft hover:text-accent transition-colors"
+              className="pg-chip"
             >
               SEO Packages & Pricing Guide →
             </Link>
@@ -235,17 +213,16 @@ export default function PricingPage({
         </header>
 
         {/* SECTION 1: WEBSITE PROJECTS */}
-        <section className="mb-20 sm:mb-24">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 pb-4 border-b border-border-soft">
+        <section className="pg-section">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-x-4 mb-6">
             <div>
-              <div className="text-xs uppercase tracking-widest text-accent font-bold mb-1">One-Time Investments</div>
-              <h2 className="font-display uppercase text-2xl sm:text-3xl font-bold text-white-soft">
+              <h2 className="pg-h2">
                 Website Projects
               </h2>
             </div>
             <Link 
               to="/website-design-and-development" 
-              className="text-xs text-accent hover:underline inline-flex items-center gap-1 font-semibold"
+              className="text-base text-accent hover:underline inline-flex items-center gap-1 font-semibold"
             >
               <span>Explore Website Services Hub</span>
               <ArrowRight size={13} />
@@ -256,29 +233,29 @@ export default function PricingPage({
             {websitePackages.map((pkg, idx) => (
               <div 
                 key={idx} 
-                className={`flex flex-col justify-between p-6 rounded-2xl bg-bg-secondary border ${pkg.popular ? 'border-accent shadow-[0_0_24px_rgba(249,69,45,0.15)] relative' : 'border-border-soft'} transition-all hover:border-accent/60`}
+                className={`pg-card flex flex-col justify-between ${pkg.popular ? 'pg-card-pick' : ''}`}
               >
                 {pkg.popular && (
-                  <div className="absolute -top-3 left-6 px-3 py-0.5 rounded-full bg-accent text-[0.65rem] font-extrabold uppercase tracking-wider text-white">
+                  <div className="pg-flag">
                     Most Popular
                   </div>
                 )}
                 <div>
-                  <h3 className="font-display uppercase font-bold text-lg text-white-soft mb-2">
+                  <h3 className="pg-h3">
                     {pkg.name}
                   </h3>
                   <div className="mb-3">
                     <span className="text-xl sm:text-2xl font-extrabold text-white-soft">{pkg.price}</span>
-                    <span className="text-xs text-muted block mt-0.5">{pkg.period}</span>
+                    <span className="text-base text-muted block mt-0.5">{pkg.period}</span>
                   </div>
-                  <p className="text-xs text-muted leading-relaxed mb-6">
+                  <p className="text-base text-muted leading-relaxed mb-6">
                     {pkg.desc}
                   </p>
 
-                  <div className="text-xs uppercase font-semibold text-white-soft/80 tracking-wider mb-3">
+                  <div className="text-base font-semibold text-white-soft mb-3">
                     What's included:
                   </div>
-                  <ul className="space-y-2.5 mb-6 text-xs text-muted">
+                  <ul className="space-y-2.5 mb-6 text-base text-muted">
                     {pkg.features.map((feat, fIdx) => (
                       <li key={fIdx} className="flex items-start gap-2">
                         <CheckCircle2 size={14} className="text-accent shrink-0 mt-0.5" />
@@ -293,11 +270,7 @@ export default function PricingPage({
                   onClick={() => openContactModal && openContactModal(`Website Project: ${pkg.name}`)}
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}
-                  className={`w-full py-2.5 px-4 rounded-xl font-semibold text-xs transition-all ${
-                    pkg.popular 
-                      ? 'bg-accent text-white hover:bg-accent-hover shadow-[0_0_16px_rgba(249,69,45,0.3)]' 
-                      : 'bg-bg border border-border-soft text-white-soft hover:border-accent'
-                  }`}
+                  className={`pg-btn w-full ${pkg.popular ? 'pg-btn-solid' : 'pg-btn-line'}`}
                 >
                   {pkg.ctaText}
                 </button>
@@ -305,7 +278,7 @@ export default function PricingPage({
             ))}
           </div>
 
-          <div className="p-5 rounded-xl bg-bg-secondary/60 border border-border-soft text-xs sm:text-sm text-muted leading-relaxed flex items-start gap-3">
+          <div className="pg-card flex items-start gap-3">
             <ShieldCheck size={20} className="text-accent shrink-0 mt-0.5" />
             <div>
               <strong className="text-white-soft font-semibold">Our foundational standard: </strong>
@@ -315,17 +288,16 @@ export default function PricingPage({
         </section>
 
         {/* SECTION 2: MONTHLY RETAINERS */}
-        <section className="mb-20 sm:mb-24">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 pb-4 border-b border-border-soft">
+        <section className="pg-section">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-x-4 mb-6">
             <div>
-              <div className="text-xs uppercase tracking-widest text-accent font-bold mb-1">Ongoing Growth & Partnership</div>
-              <h2 className="font-display uppercase text-2xl sm:text-3xl font-bold text-white-soft">
+              <h2 className="pg-h2">
                 Monthly Retainers
               </h2>
             </div>
             <Link 
               to="/seo-services" 
-              className="text-xs text-accent hover:underline inline-flex items-center gap-1 font-semibold"
+              className="text-base text-accent hover:underline inline-flex items-center gap-1 font-semibold"
             >
               <span>Explore SEO Services Hub</span>
               <ArrowRight size={13} />
@@ -336,29 +308,29 @@ export default function PricingPage({
             {monthlyRetainers.map((ret, idx) => (
               <div 
                 key={idx} 
-                className={`flex flex-col justify-between p-7 rounded-2xl bg-bg-secondary border ${ret.popular ? 'border-accent shadow-[0_0_24px_rgba(249,69,45,0.15)] relative' : 'border-border-soft'} transition-all hover:border-accent/60`}
+                className={`pg-card flex flex-col justify-between ${ret.popular ? 'pg-card-pick' : ''}`}
               >
                 {ret.popular && (
-                  <div className="absolute -top-3 left-6 px-3 py-0.5 rounded-full bg-accent text-[0.65rem] font-extrabold uppercase tracking-wider text-white">
+                  <div className="pg-flag">
                     Recommended Retainer
                   </div>
                 )}
                 <div>
-                  <h3 className="font-display uppercase font-bold text-lg text-white-soft mb-2">
+                  <h3 className="pg-h3">
                     {ret.name}
                   </h3>
                   <div className="mb-3">
                     <span className="text-2xl sm:text-3xl font-extrabold text-white-soft">{ret.price}</span>
-                    <span className="text-xs text-muted block mt-0.5">{ret.period}</span>
+                    <span className="text-base text-muted block mt-0.5">{ret.period}</span>
                   </div>
-                  <p className="text-xs text-muted leading-relaxed mb-6">
+                  <p className="text-base text-muted leading-relaxed mb-6">
                     {ret.desc}
                   </p>
 
-                  <div className="text-xs uppercase font-semibold text-white-soft/80 tracking-wider mb-3">
+                  <div className="text-base font-semibold text-white-soft mb-3">
                     What's included:
                   </div>
-                  <ul className="space-y-3 mb-6 text-xs text-muted">
+                  <ul className="space-y-3 mb-6 text-base text-muted">
                     {ret.features.map((feat, fIdx) => (
                       <li key={fIdx} className="flex items-start gap-2">
                         <CheckCircle2 size={14} className="text-accent shrink-0 mt-0.5" />
@@ -373,11 +345,7 @@ export default function PricingPage({
                   onClick={() => openContactModal && openContactModal(`Monthly Retainer: ${ret.name}`)}
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}
-                  className={`w-full py-3 px-4 rounded-xl font-semibold text-xs transition-all ${
-                    ret.popular 
-                      ? 'bg-accent text-white hover:bg-accent-hover shadow-[0_0_16px_rgba(249,69,45,0.3)]' 
-                      : 'bg-bg border border-border-soft text-white-soft hover:border-accent'
-                  }`}
+                  className={`pg-btn w-full ${ret.popular ? 'pg-btn-solid' : 'pg-btn-line'}`}
                 >
                   {ret.ctaText}
                 </button>
@@ -389,43 +357,43 @@ export default function PricingPage({
         {/* SECTION 3: BRANDING & DESIGN + AD MANAGEMENT */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-20 sm:mb-24">
           {/* Branding and Design */}
-          <section className="p-7 sm:p-8 rounded-2xl bg-bg-secondary border border-border-soft flex flex-col justify-between">
+          <section className="pg-card flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between mb-4">
-                <div className="text-xs uppercase tracking-widest text-accent font-bold">Visual Identity</div>
-                <Link to="/branding-and-logo-design" className="text-xs text-accent hover:underline inline-flex items-center gap-1">
+                <div className="text-base text-accent font-bold">Visual Identity</div>
+                <Link to="/branding-and-logo-design" className="text-base text-accent hover:underline inline-flex items-center gap-1">
                   <span>Branding Hub</span>
                   <ArrowRight size={12} />
                 </Link>
               </div>
-              <h2 className="font-display uppercase text-xl sm:text-2xl font-bold text-white-soft mb-4">
+              <h2 className="pg-h2">
                 Branding and Design
               </h2>
-              <p className="text-xs text-muted mb-6 leading-relaxed">
+              <p className="text-base text-muted mb-6 leading-relaxed">
                 Distinctive graphic identities engineered for longevity, scalable typography systems, and commercial trademark ownership.
               </p>
 
               <div className="divide-y divide-border-soft border-t border-b border-border-soft mb-6">
-                <div className="py-3.5 flex items-center justify-between">
+                <div className="py-3.5 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
                   <div>
-                    <span className="font-semibold text-sm text-white-soft block">Logo design</span>
-                    <span className="text-[0.72rem] text-muted">3 initial concepts, vector source files, complete commercial rights</span>
+                    <span className="font-semibold text-base text-white-soft block">Logo design</span>
+                    <span className="text-base text-muted">3 initial concepts, vector source files, complete commercial rights</span>
                   </div>
-                  <span className="text-base font-bold text-accent">₹8,000 – ₹20,000</span>
+                  <span className="text-base font-bold text-accent whitespace-nowrap">₹8,000 – ₹20,000</span>
                 </div>
-                <div className="py-3.5 flex items-center justify-between">
+                <div className="py-3.5 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
                   <div>
-                    <span className="font-semibold text-sm text-white-soft block">Brand identity system</span>
-                    <span className="text-[0.72rem] text-muted">Logo, color palette, typography hierarchy, social asset kit</span>
+                    <span className="font-semibold text-base text-white-soft block">Brand identity system</span>
+                    <span className="text-base text-muted">Logo, color palette, typography hierarchy, social asset kit</span>
                   </div>
-                  <span className="text-base font-bold text-accent">₹20,000 – ₹50,000</span>
+                  <span className="text-base font-bold text-accent whitespace-nowrap">₹20,000 – ₹50,000</span>
                 </div>
-                <div className="py-3.5 flex items-center justify-between">
+                <div className="py-3.5 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
                   <div>
-                    <span className="font-semibold text-sm text-white-soft block">Brand guidelines document</span>
-                    <span className="text-[0.72rem] text-muted">Comprehensive usage rules, minimum clear space, digital & print specs</span>
+                    <span className="font-semibold text-base text-white-soft block">Brand guidelines document</span>
+                    <span className="text-base text-muted">Comprehensive usage rules, minimum clear space, digital & print specs</span>
                   </div>
-                  <span className="text-base font-bold text-accent">₹15,000 – ₹30,000</span>
+                  <span className="text-base font-bold text-accent whitespace-nowrap">₹15,000 – ₹30,000</span>
                 </div>
               </div>
             </div>
@@ -433,37 +401,37 @@ export default function PricingPage({
             <button
               type="button"
               onClick={() => openContactModal && openContactModal('Branding & Design Pricing')}
-              className="w-full py-2.5 px-4 rounded-xl font-semibold text-xs bg-bg border border-border-soft text-white-soft hover:border-accent transition-all"
+              className="pg-btn pg-btn-line w-full"
             >
               Discuss Branding Requirements
             </button>
           </section>
 
           {/* Ad Management */}
-          <section className="p-7 sm:p-8 rounded-2xl bg-bg-secondary border border-border-soft flex flex-col justify-between">
+          <section className="pg-card flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between mb-4">
-                <div className="text-xs uppercase tracking-widest text-accent font-bold">Paid Performance</div>
-                <Link to="/google-ads-management" className="text-xs text-accent hover:underline inline-flex items-center gap-1">
+                <div className="text-base text-accent font-bold">Paid Performance</div>
+                <Link to="/google-ads-management" className="text-base text-accent hover:underline inline-flex items-center gap-1">
                   <span>Google Ads Hub</span>
                   <ArrowRight size={12} />
                 </Link>
               </div>
-              <h2 className="font-display uppercase text-xl sm:text-2xl font-bold text-white-soft mb-4">
+              <h2 className="pg-h2">
                 Ad Management
               </h2>
 
-              <div className="p-4 rounded-xl bg-bg border border-border-soft mb-6">
-                <div className="text-xs uppercase tracking-wider text-muted mb-1">Standard Fee Structure</div>
+              <div className="pg-card-in mb-6">
+                <div className="text-base text-muted mb-1">Standard Fee Structure</div>
                 <div className="text-xl sm:text-2xl font-extrabold text-accent mb-2">
-                  15–20% <span className="text-sm font-normal text-muted">of monthly ad spend</span>
+                  15–20% <span className="text-base font-normal text-muted">of monthly ad spend</span>
                 </div>
-                <div className="text-xs text-muted">
+                <div className="text-base text-muted">
                   Minimum management fee: <strong className="text-white-soft">₹15,000 / month</strong>
                 </div>
               </div>
 
-              <div className="space-y-3 text-xs sm:text-sm text-muted leading-relaxed mb-6">
+              <div className="space-y-3 text-base text-muted leading-relaxed mb-6">
                 <p>
                   Your ad budget is separate and goes directly to Google or Meta. We never take a margin on your ad spend, and you keep ownership of the ad account.
                 </p>
@@ -476,7 +444,7 @@ export default function PricingPage({
             <button
               type="button"
               onClick={() => openContactModal && openContactModal('Paid Ads Management Inquiry')}
-              className="w-full py-2.5 px-4 rounded-xl font-semibold text-xs bg-bg border border-border-soft text-white-soft hover:border-accent transition-all"
+              className="pg-btn pg-btn-line w-full"
             >
               Inquire About Paid Advertising
             </button>
@@ -486,12 +454,11 @@ export default function PricingPage({
         {/* SECTION 4: WHAT CHANGES THE PRICE & WHAT WE DON'T DO */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20 sm:mb-24">
           {/* What changes the price */}
-          <section className="p-7 sm:p-8 rounded-2xl bg-bg-secondary border border-border-soft">
-            <h2 className="font-display uppercase text-xl sm:text-2xl font-bold text-white-soft mb-6 flex items-center gap-2.5">
-              <span className="w-2.5 h-2.5 rounded-full bg-accent" />
+          <section className="pg-card">
+            <h2 className="pg-h2">
               <span>What changes the price</span>
             </h2>
-            <ul className="space-y-4 text-xs sm:text-sm text-muted leading-relaxed">
+            <ul className="space-y-4 text-base text-muted leading-relaxed">
               <li className="flex items-start gap-3">
                 <div className="w-1.5 h-1.5 rounded-full bg-accent mt-2 shrink-0" />
                 <div>
@@ -520,12 +487,11 @@ export default function PricingPage({
           </section>
 
           {/* What we don't do */}
-          <section className="p-7 sm:p-8 rounded-2xl bg-bg-secondary border border-border-soft">
-            <h2 className="font-display uppercase text-xl sm:text-2xl font-bold text-white-soft mb-6 flex items-center gap-2.5">
-              <span className="w-2.5 h-2.5 rounded-full bg-accent" />
+          <section className="pg-card">
+            <h2 className="pg-h2">
               <span>What we don't do</span>
             </h2>
-            <ul className="space-y-4 text-xs sm:text-sm text-muted leading-relaxed">
+            <ul className="space-y-4 text-base text-muted leading-relaxed">
               <li className="flex items-start gap-3">
                 <XCircle size={16} className="text-accent shrink-0 mt-0.5" />
                 <div>
@@ -555,17 +521,13 @@ export default function PricingPage({
         </div>
 
         {/* SECTION 5: WHERE TO START IF YOU'RE NOT SURE (Free Video Audit CTA) */}
-        <section className="mb-20 sm:mb-24 p-8 sm:p-12 rounded-3xl bg-gradient-to-b from-bg-secondary to-bg-tertiary border border-accent/30 text-center relative overflow-hidden shadow-2xl">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold text-accent bg-accent/10 border border-accent/20 uppercase tracking-widest mb-6">
-            <Video size={13} />
-            <span>Free Diagnostic Review</span>
-          </div>
+        <section className="pg-cta pg-cta-ink text-center">
 
-          <h2 className="font-display uppercase text-[length:min(1.5rem,7vw)] sm:text-4xl font-extrabold text-white-soft tracking-tight mb-4">
+          <h2 className="pg-h2">
             Where to start if you're not sure
           </h2>
 
-          <div className="max-w-2xl mx-auto space-y-4 text-muted text-sm sm:text-base mb-8 leading-relaxed">
+          <div className="max-w-2xl mx-auto space-y-4 text-muted text-base sm:text-base mb-8 leading-relaxed">
             <p>
               Send us your website. We'll record a short video showing exactly what's costing you customers — what's broken, what's missing, what to fix first. It's free, it takes us about twenty minutes, and there's no obligation attached.
             </p>
@@ -580,7 +542,7 @@ export default function PricingPage({
               onClick={() => openContactModal && openContactModal('Free 20-Minute Video Audit Request')}
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
-              className="px-8 py-3.5 rounded-full font-bold text-sm text-white-soft bg-accent hover:bg-accent-hover shadow-[0_0_24px_rgba(249,69,45,0.35)] transition-all"
+              className="pg-btn pg-btn-solid"
             >
               Get Free Video Audit
             </button>
@@ -590,7 +552,7 @@ export default function PricingPage({
               rel="noopener noreferrer"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm text-white-soft bg-bg border border-border-soft hover:border-accent transition-all"
+              className="pg-btn pg-btn-line"
             >
               <MessageCircle size={16} className="text-accent" />
               <span>Request on WhatsApp</span>
@@ -599,9 +561,8 @@ export default function PricingPage({
         </section>
 
         {/* SECTION 6: CORE HUBS & PROVEN WORK INTERNAL LINKS */}
-        <section className="pt-12 border-t border-border-soft">
-          <div className="text-xs uppercase tracking-widest text-accent font-bold mb-2">Explore Related Services & Proof</div>
-          <h2 className="font-display uppercase text-xl sm:text-2xl font-bold text-white-soft mb-8">
+        <section className="pg-section">
+          <h2 className="pg-h2">
             Detailed Service Hubs & Client Case Studies
           </h2>
 
@@ -617,26 +578,26 @@ export default function PricingPage({
               <Link
                 key={idx}
                 to={hub.path}
-                className="p-5 rounded-xl bg-bg-secondary border border-border-soft hover:border-accent transition-all group"
+                className="pg-card pg-card-link"
               >
-                <div className="font-display uppercase text-sm font-bold text-white-soft group-hover:text-accent transition-colors mb-1">
+                <div className="font-display text-base font-bold text-white-soft group-hover:text-accent transition-colors mb-1">
                   {hub.title}
                 </div>
-                <p className="text-xs text-muted leading-relaxed">{hub.desc}</p>
+                <p className="text-base text-muted leading-relaxed">{hub.desc}</p>
               </Link>
             ))}
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="pg-card flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
-              <div className="text-sm font-bold text-white-soft mb-1">Want to review verified software & site builds first?</div>
-              <div className="text-xs text-muted">
+              <div className="text-base font-bold text-white-soft mb-1">Want to review verified software & site builds first?</div>
+              <div className="text-base text-muted">
                 Inspect our multi-city food delivery platform (<Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Quick Bite</Link>) or pharmaceutical catalog (<Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic</Link>).
               </div>
             </div>
             <Link
               to="/portfolio"
-              className="px-5 py-2.5 rounded-full text-xs font-semibold bg-bg border border-border-soft text-white-soft hover:border-accent transition-all shrink-0"
+              className="pg-btn pg-btn-line shrink-0"
             >
               View Full Portfolio →
             </Link>

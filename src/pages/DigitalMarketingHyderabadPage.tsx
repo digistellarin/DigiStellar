@@ -1,25 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
-import { 
-  CheckCircle2, 
-  ArrowRight, 
-  Phone, 
-  MessageCircle, 
-  ChevronDown, 
-  ChevronUp, 
-  Search, 
-  Megaphone, 
-  Smartphone, 
-  Layout, 
-  Palette, 
-  PenTool, 
-  Layers, 
-  TrendingUp, 
-  ShieldCheck, 
-  MapPin, 
-  Building2 
-} from 'lucide-react';
+import { CheckCircle2, ArrowRight, Phone, MessageCircle, ChevronDown, ChevronUp, Search, Megaphone, Smartphone, Layout, Palette, PenTool, Building2 } from 'lucide-react';
 import SEO from '../components/SEO.tsx';
 
 interface PageProps {
@@ -137,7 +119,7 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
   ];
 
   return (
-    <div className="min-h-screen bg-bg text-white-soft pt-24 pb-20">
+    <div className="pg pg-blue">
       <SEO 
         title="Digital Marketing Services in Hyderabad | Digistellar"
         description="Digital marketing services in Hyderabad — SEO, Google Ads, social media, and website development. One team handling your website, traffic and leads. Talk to Digistellar today."
@@ -146,7 +128,7 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
       />
 
       {/* Breadcrumb Navigation */}
-      <nav aria-label="Breadcrumb" className="px-[5vw] max-w-7xl mx-auto py-4 text-xs text-muted flex items-center gap-2">
+      <nav aria-label="Breadcrumb" className="pg-crumb">
         <Link to="/" className="hover:text-white-soft transition-colors">Home</Link>
         <span>/</span>
         <Link to="/services" className="hover:text-white-soft transition-colors">Services</Link>
@@ -155,23 +137,20 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
       </nav>
 
       {/* Hero Section */}
-      <header className="px-[5vw] max-w-6xl mx-auto pt-10 pb-16 text-center md:text-left">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-semibold uppercase tracking-widest mb-6">
-          <MapPin size={14} /> Hyderabad, Telangana
-        </div>
-        <h1 className="font-display text-[clamp(min(2.5rem,8.2vw),5.5vw,4.2rem)] font-extrabold tracking-tight leading-[1.08] mb-6">
+      <header className="pg-hero">
+        <h1 className="pg-title">
           Digital Marketing Services in Hyderabad
         </h1>
         <p className="text-muted text-lg md:text-xl leading-[1.7] max-w-3xl mb-8">
           One coordinated team engineered to build your website, run your search and paid acquisition, and turn digital attention into qualified sales enquiries across Hyderabad’s fast-moving business ecosystem.
         </p>
 
-        <div className="flex flex-wrap items-center gap-4 justify-center md:justify-start">
+        <div className="flex flex-wrap items-center gap-4">
           <a
             href="https://wa.me/917684865330"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-accent text-white-soft font-semibold text-sm hover:bg-[#e33420] transition-all shadow-[0_0_24px_rgba(249,69,45,0.3)]"
+            className="pg-btn pg-btn-solid"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
@@ -179,7 +158,7 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
           </a>
           <a
             href="tel:+919951112341"
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-bg-secondary border border-border-soft text-white-soft font-medium text-sm hover:border-accent transition-colors"
+            className="pg-btn pg-btn-line"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
@@ -189,11 +168,11 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
       </header>
 
       {/* Main Narrative Article */}
-      <main className="px-[5vw] max-w-5xl mx-auto space-y-20 text-[1.02rem] leading-[1.8] text-white-soft/90">
+      <main className="pg-body">
 
         {/* Section 1 */}
-        <section className="bg-bg-secondary/40 border border-border-soft p-8 md:p-12 rounded-3xl">
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             What Digital Marketing Actually Does for a Hyderabad Business
           </h2>
           <p className="mb-4">
@@ -222,8 +201,8 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         </section>
 
         {/* Section 2 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Our Six Services Explained
           </h2>
           <p className="mb-6 text-muted">
@@ -238,20 +217,17 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
               { icon: <Palette className="text-accent" />, title: 'Brand Identity & Design', desc: 'Distinctive visual identities, logo marks, corporate design guidelines, packaging, and digital collateral built to command professional trust.' },
               { icon: <PenTool className="text-accent" />, title: 'Content Marketing', desc: 'In-depth articles, case studies, educational guides, and email sequences that establish your firm as the definitive authority in your sector.' }
             ].map((item, idx) => (
-              <div key={idx} className="p-6 rounded-2xl bg-bg-secondary border border-border-soft hover:border-accent/30 transition-colors">
-                <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-4">
-                  {item.icon}
-                </div>
-                <h3 className="font-display text-xl font-bold mb-2 text-white-soft">{item.title}</h3>
-                <p className="text-muted text-sm leading-relaxed">{item.desc}</p>
+              <div key={idx} className="pg-card">
+                <h3 className="pg-h3">{item.title}</h3>
+                <p className="text-muted text-base leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
         </section>
 
         {/* Section 3 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             SEO & Organic Growth for Sustainable Authority
           </h2>
           <p className="mb-4">
@@ -266,8 +242,8 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         </section>
 
         {/* Section 4 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Paid Advertising Across Google, Meta, and LinkedIn
           </h2>
           <p className="mb-4">
@@ -287,24 +263,24 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         </section>
 
         {/* Mid-Page CTA */}
-        <div className="bg-gradient-to-r from-bg-secondary via-bg-tertiary to-bg-secondary border border-border-soft p-8 md:p-10 rounded-3xl text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="pg-cta pg-cta-ink pg-cta-row text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <p className="text-accent text-xs font-bold uppercase tracking-wider mb-2">Speak Directly With Our Strategy Team</p>
-            <h3 className="font-display text-2xl md:text-3xl font-bold text-white-soft">Need a clearer marketing plan for your business?</h3>
-            <p className="text-muted text-sm mt-1 max-w-xl">We analyze your current digital presence, organic visibility, and competition across Hyderabad at zero cost.</p>
+            <p className="text-accent text-base font-bold mb-2">Speak Directly With Our Strategy Team</p>
+            <h3 className="pg-h3">Need a clearer marketing plan for your business?</h3>
+            <p className="text-muted text-base mt-1 max-w-xl">We analyze your current digital presence, organic visibility, and competition across Hyderabad at zero cost.</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3 shrink-0">
             <a
               href="https://wa.me/917684865330"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-accent text-white-soft font-semibold text-sm hover:bg-[#e33420] transition-all"
+              className="pg-btn pg-btn-solid"
             >
               <MessageCircle size={16} /> WhatsApp Now
             </a>
             <a
               href="tel:+919951112341"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-bg border border-border-soft text-white-soft font-medium text-sm hover:border-accent transition-colors"
+              className="pg-btn pg-btn-line"
             >
               <Phone size={16} /> +91 99511 12341
             </a>
@@ -312,8 +288,8 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         </div>
 
         {/* Section 5 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Social Media Management Built for Commercial Engagement
           </h2>
           <p className="mb-4">
@@ -325,8 +301,8 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         </section>
 
         {/* Section 6 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Website Design & Development Engineered for Conversions
           </h2>
           <p className="mb-4">
@@ -338,8 +314,8 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         </section>
 
         {/* Section 7 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Brand Identity & Visual Design That Commands Respect
           </h2>
           <p className="mb-4">
@@ -351,8 +327,8 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         </section>
 
         {/* Section 8 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Content Marketing and Editorial Strategy
           </h2>
           <p className="mb-4">
@@ -364,39 +340,39 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         </section>
 
         {/* Section 9 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             How We Work: Discovery, Strategy, Execution, and Optimization
           </h2>
           <p className="mb-6">
             We follow a structured four-stage methodology that guarantees predictable delivery and complete operational transparency:
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <span className="text-accent font-mono text-sm font-bold block mb-2">01 / DISCOVERY</span>
-              <h3 className="font-display text-lg font-bold mb-2 text-white-soft">Audit & Market Mapping</h3>
-              <p className="text-muted text-sm leading-relaxed">
+            <div className="pg-card">
+              <span className="text-accent text-base font-bold block mb-2">01 / DISCOVERY</span>
+              <h3 className="pg-h3">Audit & Market Mapping</h3>
+              <p className="text-muted text-base leading-relaxed">
                 We review your current analytics, past ad performance, technical website health, and key competitors operating across Hyderabad to establish an objective baseline.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <span className="text-accent font-mono text-sm font-bold block mb-2">02 / STRATEGY</span>
-              <h3 className="font-display text-lg font-bold mb-2 text-white-soft">Funnel Architecture</h3>
-              <p className="text-muted text-sm leading-relaxed">
+            <div className="pg-card">
+              <span className="text-accent text-base font-bold block mb-2">02 / STRATEGY</span>
+              <h3 className="pg-h3">Funnel Architecture</h3>
+              <p className="text-muted text-base leading-relaxed">
                 We define exact target audience segments, high-intent keyword targets, primary acquisition channels, and custom conversion tracking requirements before spending capital.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <span className="text-accent font-mono text-sm font-bold block mb-2">03 / EXECUTION</span>
-              <h3 className="font-display text-lg font-bold mb-2 text-white-soft">Design & Campaign Deployment</h3>
-              <p className="text-muted text-sm leading-relaxed">
+            <div className="pg-card">
+              <span className="text-accent text-base font-bold block mb-2">03 / EXECUTION</span>
+              <h3 className="pg-h3">Design & Campaign Deployment</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Our team builds required landing pages, writes ad copy, develops creative assets, and configures analytics pipelines to launch campaigns without friction.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <span className="text-accent font-mono text-sm font-bold block mb-2">04 / OPTIMIZATION</span>
-              <h3 className="font-display text-lg font-bold mb-2 text-white-soft">Measurement & Iteration</h3>
-              <p className="text-muted text-sm leading-relaxed">
+            <div className="pg-card">
+              <span className="text-accent text-base font-bold block mb-2">04 / OPTIMIZATION</span>
+              <h3 className="pg-h3">Measurement & Iteration</h3>
+              <p className="text-muted text-base leading-relaxed">
                 We conduct weekly data reviews, eliminate underperforming keywords, refine landing page copy, and scale the specific campaign elements generating legitimate enquiries.
               </p>
             </div>
@@ -404,8 +380,8 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         </section>
 
         {/* Section 10 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section">
+          <h2 className="pg-h2">
             Who We Work With Across Hyderabad and Telangana
           </h2>
           <p className="mb-4">
@@ -423,7 +399,7 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
               'Retail Showrooms & Luxury Boutiques',
               'High-Growth Tech Startups'
             ].map((sector, i) => (
-              <div key={i} className="p-4 rounded-xl bg-bg-secondary border border-border-soft text-sm font-medium flex items-center gap-2">
+              <div key={i} className="pg-card flex items-center gap-2">
                 <Building2 size={16} className="text-accent shrink-0" />
                 <span>{sector}</span>
               </div>
@@ -435,42 +411,42 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         </section>
 
         {/* Section 11 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section">
+          <h2 className="pg-h2">
             What Digital Marketing Costs in Hyderabad
           </h2>
           <p className="mb-4">
             Transparency in pricing prevents mismatched expectations. In the Hyderabad market, digital marketing pricing typically falls into three clear tiers based on organizational needs:
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-display text-lg font-bold text-white-soft mb-2">Foundation Tier</h3>
-              <p className="text-2xl font-bold text-accent mb-4">₹20,000 – ₹35,000 <span className="text-xs text-muted font-normal">/ month</span></p>
-              <p className="text-sm text-muted mb-4">Ideal for local service providers, single-location practices, and emerging businesses seeking steady local visibility.</p>
-              <ul className="text-xs space-y-2 text-white-soft/80">
+            <div className="pg-card">
+              <h3 className="pg-h3">Foundation Tier</h3>
+              <p className="text-2xl font-bold text-accent mb-4">₹20,000 – ₹35,000 <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-base text-muted mb-4">Ideal for local service providers, single-location practices, and emerging businesses seeking steady local visibility.</p>
+              <ul className="text-base space-y-2 text-white-soft">
                 <li>• Local SEO & Google Business Profile</li>
                 <li>• Essential social media presence</li>
                 <li>• Basic search campaign management</li>
                 <li>• Monthly reporting</li>
               </ul>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-accent/40 relative">
-              <span className="absolute -top-3 right-6 bg-accent text-white-soft text-[0.65rem] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Most Common</span>
-              <h3 className="font-display text-lg font-bold text-white-soft mb-2">Growth Tier</h3>
-              <p className="text-2xl font-bold text-accent mb-4">₹40,000 – ₹75,000 <span className="text-xs text-muted font-normal">/ month</span></p>
-              <p className="text-sm text-muted mb-4">Built for competitive businesses requiring aggressive lead generation, full SEO development, and multi-channel paid ads.</p>
-              <ul className="text-xs space-y-2 text-white-soft/80">
+            <div className="pg-card pg-card-pick relative">
+              <span className="pg-flag">Most Common</span>
+              <h3 className="pg-h3">Growth Tier</h3>
+              <p className="text-2xl font-bold text-accent mb-4">₹40,000 – ₹75,000 <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-base text-muted mb-4">Built for competitive businesses requiring aggressive lead generation, full SEO development, and multi-channel paid ads.</p>
+              <ul className="text-base space-y-2 text-white-soft">
                 <li>• Full technical & on-page SEO</li>
                 <li>• Multi-channel Google & Meta campaigns</li>
                 <li>• High-quality custom social creatives</li>
                 <li>• Conversion rate optimization</li>
               </ul>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-display text-lg font-bold text-white-soft mb-2">Enterprise Scale</h3>
-              <p className="text-2xl font-bold text-accent mb-4">₹80,000 – ₹1,20,000+ <span className="text-xs text-muted font-normal">/ month</span></p>
-              <p className="text-sm text-muted mb-4">Designed for multi-location firms, regional institutions, and high-volume e-commerce ventures scaling market share.</p>
-              <ul className="text-xs space-y-2 text-white-soft/80">
+            <div className="pg-card">
+              <h3 className="pg-h3">Enterprise Scale</h3>
+              <p className="text-2xl font-bold text-accent mb-4">₹80,000 – ₹1,20,000+ <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-base text-muted mb-4">Designed for multi-location firms, regional institutions, and high-volume e-commerce ventures scaling market share.</p>
+              <ul className="text-base space-y-2 text-white-soft">
                 <li>• National & regional SEO domination</li>
                 <li>• Advanced funnel tracking & analytics</li>
                 <li>• Extensive creative video & design suite</li>
@@ -478,14 +454,14 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
               </ul>
             </div>
           </div>
-          <p className="text-sm text-muted">
+          <p className="text-base text-muted">
             *Please note: Client ad spend budgets (paid directly to Google or Meta) are separate from our agency management retainers.
           </p>
         </section>
 
         {/* Section 12 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Why One Integrated Team Beats Managing Three Disconnected Vendors
           </h2>
           <p className="mb-4">
@@ -500,19 +476,19 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         </section>
 
         {/* Section 13: FAQs */}
-        <section id="faqs" className="pt-4">
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-8 text-white-soft">
+        <section id="faqs" className="pg-section">
+          <h2 className="pg-h2">
             Frequently Asked Questions
           </h2>
           <div className="space-y-4">
             {faqs.map((faq, index) => (
               <div 
                 key={index} 
-                className="border border-border-soft rounded-2xl bg-bg-secondary overflow-hidden transition-colors"
+                className="pg-faq"
               >
                 <button
                   onClick={() => toggleFaq(index)}
-                  className="w-full text-left p-6 flex items-center justify-between gap-4 font-display font-semibold text-lg text-white-soft hover:text-accent transition-colors"
+                  className="pg-faq-q"
                 >
                   <span>{faq.q}</span>
                   {openFaq === index ? (
@@ -522,7 +498,7 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
                   )}
                 </button>
                 {openFaq === index && (
-                  <div className="px-6 pb-6 text-muted text-sm leading-relaxed border-t border-border-soft/50 pt-4">
+                  <div className="pg-faq-a">
                     {faq.a}
                   </div>
                 )}
@@ -532,8 +508,8 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
         </section>
 
         {/* Section 14: Internal Linking Hub */}
-        <section className="pt-8 border-t border-border-soft">
-          <h2 className="font-display text-xl md:text-2xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section">
+          <h2 className="pg-h2">
             Explore Our Specialized Digital Solutions
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -541,17 +517,17 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
               <Link
                 key={idx}
                 to={service.path}
-                className="p-5 rounded-xl bg-bg-secondary border border-border-soft hover:border-accent/40 transition-all group flex flex-col justify-between"
+                className="pg-card pg-card-link flex flex-col justify-between"
                 onMouseEnter={handleMouseEnter}
                 onMouseLeave={handleMouseLeave}
               >
                 <div>
-                  <h3 className="font-display font-bold text-white-soft text-base mb-2 group-hover:text-accent transition-colors">
+                  <h3 className="pg-h3">
                     {service.title}
                   </h3>
-                  <p className="text-muted text-xs leading-relaxed mb-4">{service.desc}</p>
+                  <p className="text-muted text-base leading-relaxed mb-4">{service.desc}</p>
                 </div>
-                <span className="text-accent text-xs font-semibold inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                <span className="text-accent text-base font-semibold inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
                   Learn more <ArrowRight size={14} />
                 </span>
               </Link>
@@ -561,10 +537,9 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
       </main>
 
       {/* Final Bottom CTA */}
-      <section className="px-[5vw] max-w-5xl mx-auto mt-20">
-        <div className="bg-bg-secondary border border-border-soft p-10 md:p-14 rounded-[2.5rem] text-center relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
-          <h2 className="font-display text-[length:min(1.875rem,5.6vw)] md:text-4xl font-extrabold text-white-soft mb-4">
+      <section className="pg-end">
+        <div className="pg-cta pg-cta-end text-center">
+          <h2 className="pg-h2">
             Ready to Accelerate Your Brand’s Orbit?
           </h2>
           <p className="text-muted text-base max-w-2xl mx-auto mb-8 leading-relaxed">
@@ -575,7 +550,7 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
               href="https://wa.me/917684865330"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-accent text-white-soft font-semibold text-sm hover:bg-[#e33420] transition-all shadow-[0_0_30px_rgba(249,69,45,0.3)]"
+              className="pg-btn pg-btn-solid"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -583,7 +558,7 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
             </a>
             <a
               href="tel:+919951112341"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-bg-tertiary border border-border-soft text-white-soft font-medium text-sm hover:border-accent transition-colors"
+              className="pg-btn pg-btn-line"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -591,7 +566,7 @@ export default function DigitalMarketingHyderabadPage({ handleMouseEnter, handle
             </a>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-transparent border border-border-soft text-muted hover:text-white-soft hover:border-white-soft/40 transition-colors text-sm"
+              className="pg-btn pg-btn-line"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >

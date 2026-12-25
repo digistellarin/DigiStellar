@@ -1,27 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO.tsx';
-import { 
-  CheckCircle2, 
-  ChevronDown, 
-  ChevronUp, 
-  ArrowRight, 
-  Phone, 
-  MessageCircle, 
-  Sparkles, 
-  Search, 
-  BarChart3, 
-  Clock, 
-  MapPin, 
-  Globe2, 
-  ShieldAlert, 
-  FileText, 
-  Link as LinkIcon, 
-  Sliders, 
-  Cpu, 
-  TrendingUp, 
-  HelpCircle 
-} from 'lucide-react';
+import { CheckCircle2, ChevronDown, ChevronUp, ArrowRight, Phone, MessageCircle, Search, Clock, MapPin } from 'lucide-react';
 
 interface PageProps {
   handleMouseEnter?: () => void;
@@ -144,7 +124,7 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
   ];
 
   const cityLinks = [
-    { name: 'Hyderabad (Spoke Page)', path: '/seo-services-in-hyderabad' },
+    { name: 'Hyderabad', path: '/seo-services-in-hyderabad' },
     { name: 'Bangalore', path: '/contact' },
     { name: 'Mumbai', path: '/contact' },
     { name: 'Delhi NCR', path: '/contact' },
@@ -157,7 +137,7 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
   ];
 
   return (
-    <main className="min-h-screen bg-bg text-white-soft pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto selection:bg-accent selection:text-white">
+    <main className="pg pg-sky">
       <SEO
         title="SEO Services | Technical, On-Page & Local SEO | Digistellar"
         description="SEO services that bring qualified traffic and enquiries. Technical SEO, on-page optimisation, local SEO and content strategy for businesses across India and worldwide. Get a free SEO audit."
@@ -166,32 +146,29 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       />
 
       {/* Header & Meta Info */}
-      <header className="mb-12 border-b border-border-soft pb-8">
+      <header className="pg-hero">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/25 text-accent text-xs font-semibold tracking-wide uppercase">
-            <Search size={13} /> Organic Search Authority
-          </div>
-          <div className="flex items-center gap-2 text-xs text-muted">
+          <div className="flex items-center gap-2 text-base text-muted">
             <Clock size={14} />
             <span>Last updated: September 2026</span>
           </div>
         </div>
 
-        <h1 className="font-display text-[length:min(1.875rem,8.2vw)] sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] mb-6 text-white-soft">
+        <h1 className="pg-title">
           SEO Services
         </h1>
 
         {/* 40-60 Word Direct Answer Block */}
-        <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft/80 shadow-inner max-w-4xl">
-          <p className="text-base sm:text-lg text-white-soft/95 leading-relaxed font-normal">
+        <div className="pg-lead">
+          <p className="text-base sm:text-lg text-white-soft leading-relaxed font-normal">
             SEO services encompass technical website auditing, on-page optimization, local Google Business Profile management, strategic content architecture, and authoritative link building. Digistellar builds sustainable, zero-marginal-cost organic search visibility that captures active buyers without paying for every click, serving businesses across India and internationally.
           </p>
         </div>
       </header>
 
       {/* SECTION 1: Why your business is not showing up on Google */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Why Your Business Is Not Showing Up on Google
         </h2>
         <div className="space-y-4 text-muted text-base sm:text-[1.05rem] leading-relaxed max-w-4xl">
@@ -208,8 +185,8 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* SECTION 2: What our SEO service includes */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           What Our SEO Service Includes
         </h2>
         <p className="text-muted text-base leading-relaxed mb-8 max-w-4xl">
@@ -217,50 +194,44 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <Cpu size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Technical SEO</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Technical SEO</h3>
+            <p className="text-base text-muted leading-relaxed">
               Crawl budget audits, indexing verification, schema markup, Core Web Vitals acceleration, and site architecture restructuring.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <FileText size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">On-Page Optimization</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">On-Page Optimization</h3>
+            <p className="text-base text-muted leading-relaxed">
               Targeted title tags, semantic H1-H3 structuring, commercial search intent clustering, image optimization, and internal anchor text mapping.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <MapPin size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Local SEO & Google Maps</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Local SEO & Google Maps</h3>
+            <p className="text-base text-muted leading-relaxed">
               Google Business Profile claiming, NAP citation audits, local review generation protocols, and regional map pack ranking.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <Sliders size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Content Strategy</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Content Strategy</h3>
+            <p className="text-base text-muted leading-relaxed">
               Deep, authoritative service landing pages, commercial comparison articles, and comprehensive buyer answer guides that establish topical authority.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <LinkIcon size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Authority Link Building</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Authority Link Building</h3>
+            <p className="text-base text-muted leading-relaxed">
               100% white-hat editorial outreach, industry publication contributions, digital PR, and contextually relevant backlink acquisitions.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <BarChart3 size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Analytics & Attribution</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Analytics & Attribution</h3>
+            <p className="text-base text-muted leading-relaxed">
               Google Search Console monitoring, GA4 event tracking, conversion attribution, and monthly keyword ranking intelligence.
             </p>
           </div>
@@ -268,8 +239,8 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* SECTION 3: Technical SEO Deep Dive */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Technical SEO: Building a Foundation Search Engines Can Crawl
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -284,7 +255,7 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
               'Structured JSON-LD schema integration (Organization, Service, FAQPage, BreadcrumbList, LocalBusiness)',
               'Mobile rendering verification across varying viewports and browser engines'
             ].map((item, i) => (
-              <li key={i} className="flex items-start gap-2.5 text-sm text-white-soft/90">
+              <li key={i} className="flex items-start gap-2.5 text-base text-white-soft">
                 <CheckCircle2 size={16} className="text-accent shrink-0 mt-0.5" />
                 <span>{item}</span>
               </li>
@@ -294,8 +265,8 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* SECTION 4: On-Page SEO */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           On-Page SEO and Search Intent Mapping
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -309,8 +280,8 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* SECTION 5: Local SEO and Google Business Profile */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Local SEO and Google Business Profile (Google Map 3-Pack)
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -324,8 +295,8 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* SECTION 6: Content Strategy */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Content Strategy: Establishing Topical Authority
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -339,8 +310,8 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* SECTION 7: Link Building */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Ethical Link Building and Digital PR
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -354,9 +325,9 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* MID-PAGE CTA */}
-      <section className="my-16 p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-bg-secondary to-bg-tertiary border border-border-soft relative overflow-hidden">
+      <section className="pg-cta pg-cta-ink">
         <div className="relative z-10 max-w-3xl">
-          <h3 className="font-display text-2xl sm:text-3xl font-bold mb-4 text-white-soft">
+          <h3 className="pg-h3">
             Get Your Complimentary SEO & Technical Site Audit
           </h3>
           <p className="text-muted text-base sm:text-lg mb-8 leading-relaxed">
@@ -367,7 +338,7 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
               href="https://wa.me/917684865330"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-accent text-white font-semibold text-sm hover:bg-accent-hover transition-all shadow-lg shadow-accent/20"
+              className="pg-btn pg-btn-solid"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -375,7 +346,7 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
             </a>
             <a
               href="tel:+919951112341"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-bg border border-border-soft hover:border-accent text-white-soft font-semibold text-sm transition-all"
+              className="pg-btn pg-btn-line"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -386,24 +357,24 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* SECTION 8: SEO vs Google Ads Comparison Table */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           SEO vs Google Ads: Strategic Comparison Table
         </h2>
         <p className="text-muted text-base leading-relaxed mb-8 max-w-4xl">
           Both search channels deliver high-intent prospects, but they function on completely different economic principles:
         </p>
 
-        <div className="overflow-x-auto rounded-2xl border border-border-soft bg-bg-secondary">
+        <div className="pg-table">
           <table className="w-full text-left border-collapse min-w-[640px]">
             <thead>
-              <tr className="border-b border-border-soft bg-bg-tertiary/70 text-xs font-bold uppercase tracking-wider text-muted">
+              <tr className="border-b border-white-soft text-base font-bold text-muted">
                 <th className="p-4 sm:p-5">Feature</th>
                 <th className="p-4 sm:p-5 text-accent">Organic SEO</th>
                 <th className="p-4 sm:p-5">Google Ads (PPC)</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-border-soft/60 text-sm text-muted">
+            <tbody className="divide-y divide-border-soft/60 text-base text-muted">
               <tr>
                 <td className="p-4 sm:p-5 font-semibold text-white-soft">Time to Results</td>
                 <td className="p-4 sm:p-5 text-white-soft">3 to 6 months of compounding momentum</td>
@@ -435,31 +406,31 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* SECTION 9: Month-by-Month Process */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           Our SEO Process Month by Month
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <span className="text-xs uppercase tracking-widest font-bold text-accent mb-2 block">Month 1</span>
-            <h3 className="font-display text-lg font-bold text-white-soft mb-2">Audit & Technical Foundation</h3>
-            <p className="text-xs text-muted leading-relaxed">
+          <div className="pg-card">
+            <span className="text-base font-bold text-accent mb-2 block">Month 1</span>
+            <h3 className="pg-h3">Audit & Technical Foundation</h3>
+            <p className="text-base text-muted leading-relaxed">
               Complete technical overhaul, canonical tags, sitemaps, robots.txt, schema markup, Google Search Console cleanup, and baseline keyword ranking indexing.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <span className="text-xs uppercase tracking-widest font-bold text-accent mb-2 block">Months 2 – 3</span>
-            <h3 className="font-display text-lg font-bold text-white-soft mb-2">On-Page & Content Clusters</h3>
-            <p className="text-xs text-muted leading-relaxed">
+          <div className="pg-card">
+            <span className="text-base font-bold text-accent mb-2 block">Months 2 – 3</span>
+            <h3 className="pg-h3">On-Page & Content Clusters</h3>
+            <p className="text-base text-muted leading-relaxed">
               Targeted rewriting of core service pages, creation of localized hub pages, internal link restructuring, and initial authority link acquisition.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <span className="text-xs uppercase tracking-widest font-bold text-accent mb-2 block">Months 4 – 6+</span>
-            <h3 className="font-display text-lg font-bold text-white-soft mb-2">Authority Scale & Conversion</h3>
-            <p className="text-xs text-muted leading-relaxed">
+          <div className="pg-card">
+            <span className="text-base font-bold text-accent mb-2 block">Months 4 – 6+</span>
+            <h3 className="pg-h3">Authority Scale & Conversion</h3>
+            <p className="text-base text-muted leading-relaxed">
               Aggressive digital PR, editorial backlinks, conversion rate optimization on ranking pages, and expansion into secondary high-intent commercial keywords.
             </p>
           </div>
@@ -467,8 +438,8 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* SECTION 10: How we measure and report */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           How We Measure and Report SEO Success
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -482,9 +453,9 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
               { title: 'Search Console Impressions', desc: 'Total market visibility for relevant queries across your category.' },
               { title: 'Attributed Inbound Enquiries', desc: 'Phone calls, WhatsApp clicks, and form submissions originating from organic search.' }
             ].map((stat, i) => (
-              <div key={i} className="p-4 rounded-xl bg-bg-secondary border border-border-soft/80">
-                <p className="font-bold text-white-soft text-sm mb-1">{stat.title}</p>
-                <p className="text-xs text-muted leading-relaxed">{stat.desc}</p>
+              <div key={i} className="pg-card">
+                <p className="font-bold text-white-soft text-base mb-1">{stat.title}</p>
+                <p className="text-base text-muted leading-relaxed">{stat.desc}</p>
               </div>
             ))}
           </div>
@@ -492,8 +463,8 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* SECTION 11: Where we work */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Where We Work: National Execution and International Reach
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -508,7 +479,7 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
               <Link
                 key={idx}
                 to={city.path}
-                className="px-3.5 py-1.5 rounded-lg bg-bg-secondary border border-border-soft hover:border-accent hover:text-accent transition-all text-xs font-medium text-white-soft/80 inline-flex items-center gap-1.5"
+                className="pg-chip"
               >
                 <MapPin size={12} className="text-accent" />
                 {city.name}
@@ -519,34 +490,34 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* SECTION 12: SEO pricing */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           Transparent SEO Pricing Retainers
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <h3 className="font-display text-lg font-bold text-white-soft mb-1">Local & Regional SEO</h3>
-            <p className="text-2xl font-extrabold text-accent mb-3">₹15,000 – ₹25,000<span className="text-xs text-muted font-normal"> /mo</span></p>
-            <p className="text-xs text-muted leading-relaxed mb-4">
+          <div className="pg-card">
+            <h3 className="pg-h3">Local & Regional SEO</h3>
+            <p className="text-2xl font-extrabold text-accent mb-3">₹15,000 – ₹25,000<span className="text-base text-muted font-normal"> /mo</span></p>
+            <p className="text-base text-muted leading-relaxed mb-4">
               Best for clinics, local service companies, and single-location businesses targeting regional Google Map 3-Pack and city search queries.
             </p>
-            <ul className="text-xs text-muted space-y-2">
+            <ul className="text-base text-muted space-y-2">
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Google Business Profile Setup</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Up to 15 Core Local Keywords</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Technical Site Health Monitoring</li>
             </ul>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-accent/40 relative">
-            <div className="absolute -top-3 right-4 px-2.5 py-0.5 rounded-full bg-accent text-[0.65rem] font-bold uppercase tracking-wider text-white">
+          <div className="pg-card pg-card-pick relative">
+            <div className="pg-flag">
               Most Popular
             </div>
-            <h3 className="font-display text-lg font-bold text-white-soft mb-1">National Growth SEO</h3>
-            <p className="text-2xl font-extrabold text-accent mb-3">₹35,000 – ₹55,000<span className="text-xs text-muted font-normal"> /mo</span></p>
-            <p className="text-xs text-muted leading-relaxed mb-4">
+            <h3 className="pg-h3">National Growth SEO</h3>
+            <p className="text-2xl font-extrabold text-accent mb-3">₹35,000 – ₹55,000<span className="text-base text-muted font-normal"> /mo</span></p>
+            <p className="text-base text-muted leading-relaxed mb-4">
               Designed for expanding businesses, manufacturing firms, and B2B enterprises competing for nationwide commercial search terms.
             </p>
-            <ul className="text-xs text-muted space-y-2">
+            <ul className="text-base text-muted space-y-2">
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Comprehensive Technical Overhaul</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Up to 40 Strategic Keywords</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Monthly Content Cluster Creation</li>
@@ -554,13 +525,13 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
             </ul>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <h3 className="font-display text-lg font-bold text-white-soft mb-1">Enterprise & International</h3>
-            <p className="text-2xl font-extrabold text-accent mb-3">₹75,000+<span className="text-xs text-muted font-normal"> /mo</span></p>
-            <p className="text-xs text-muted leading-relaxed mb-4">
+          <div className="pg-card">
+            <h3 className="pg-h3">Enterprise & International</h3>
+            <p className="text-2xl font-extrabold text-accent mb-3">₹75,000+<span className="text-base text-muted font-normal"> /mo</span></p>
+            <p className="text-base text-muted leading-relaxed mb-4">
               For high-competition sectors, e-commerce platforms, and global SaaS companies requiring multi-market and multi-language organic dominance.
             </p>
-            <ul className="text-xs text-muted space-y-2">
+            <ul className="text-base text-muted space-y-2">
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> International hreflang Architecture</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> High-Authority Digital PR Mentions</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Dedicated Senior SEO Strategist</li>
@@ -570,11 +541,11 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* SECTION 13: Free SEO Audit */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Claim Your Free, No-Obligation SEO Audit
         </h2>
-        <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl bg-bg-secondary/70 p-6 sm:p-8 rounded-2xl border border-border-soft">
+        <div className="pg-card max-w-4xl space-y-4">
           <p>
             Most automated SEO audit tools generate 50-page reports filled with meaningless code warnings that don't impact your business.
           </p>
@@ -584,7 +555,7 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
           <div className="pt-2">
             <button
               onClick={() => openContactModal?.('Free SEO Audit')}
-              className="px-6 py-3 rounded-xl bg-accent text-white font-semibold text-sm hover:bg-accent-hover transition-all inline-flex items-center gap-2"
+              className="pg-btn pg-btn-solid"
             >
               Request Manual SEO Audit <ArrowRight size={16} />
             </button>
@@ -593,8 +564,8 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* SECTION 14: Frequently Asked Questions */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           Frequently Asked Questions About SEO Services
         </h2>
         <div className="space-y-4 max-w-4xl">
@@ -627,22 +598,22 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
           ].map((faq, i) => (
             <div
               key={i}
-              className="rounded-2xl bg-bg-secondary border border-border-soft overflow-hidden transition-colors"
+              className="pg-faq"
             >
               <button
                 type="button"
                 onClick={() => toggleFaq(i)}
-                className="w-full text-left p-5 sm:p-6 flex items-center justify-between gap-4 font-semibold text-white-soft hover:text-accent transition-colors"
+                className="pg-faq-q"
               >
                 <span className="text-base sm:text-lg">{faq.q}</span>
                 {openFaq === i ? <ChevronUp size={18} className="text-accent shrink-0" /> : <ChevronDown size={18} className="text-muted shrink-0" />}
               </button>
               {openFaq === i && (
-                <div className="px-5 sm:px-6 pb-6 text-sm sm:text-base text-muted leading-relaxed border-t border-border-soft/60 pt-4">
+                <div className="pg-faq-a">
                   <p>{faq.a}</p>
                   {faq.link && (
                     <div className="mt-3">
-                      <Link to={faq.link.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-sm">
+                      <Link to={faq.link.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-base">
                         <span>{faq.link.text}</span>
                         <ArrowRight size={13} />
                       </Link>
@@ -655,16 +626,15 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
         </div>
 
         {/* SEO Case Studies Linkage */}
-        <div className="mt-8 p-6 rounded-2xl bg-bg-secondary border border-border-soft max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="pg-card mt-8 max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
-            <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Proven Search Architecture</div>
-            <div className="text-sm font-semibold text-white-soft">
+            <div className="text-base font-semibold text-white-soft">
               Inspect how we engineered search-ready platforms for <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Healthcare</Link> and <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Quick Bite Multi-City Platform</Link>.
             </div>
           </div>
           <Link
             to="/portfolio"
-            className="px-4 py-2 rounded-xl text-xs font-semibold bg-bg border border-border-soft text-white-soft hover:border-accent transition-all shrink-0"
+            className="pg-btn pg-btn-line shrink-0"
           >
             Explore Case Studies →
           </Link>
@@ -672,8 +642,8 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
       </section>
 
       {/* Cross-Service Hub Navigation */}
-      <section className="mb-16 pt-8 border-t border-border-soft">
-        <h3 className="font-display text-xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h3 className="pg-h3">
           Explore Other Core Disciplines
         </h3>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -681,21 +651,21 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
             <Link
               key={idx}
               to={srv.path}
-              className="p-5 rounded-xl bg-bg-secondary/70 border border-border-soft hover:border-accent hover:bg-bg-secondary transition-all group"
+              className="pg-card pg-card-link"
             >
-              <h4 className="font-display font-bold text-white-soft group-hover:text-accent flex items-center justify-between text-base mb-1.5 transition-colors">
+              <h4 className="pg-h3 flex items-center justify-between">
                 <span>{srv.name}</span>
                 <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </h4>
-              <p className="text-xs text-muted leading-relaxed">{srv.desc}</p>
+              <p className="text-base text-muted leading-relaxed">{srv.desc}</p>
             </Link>
           ))}
         </div>
       </section>
 
       {/* FINAL END-OF-PAGE CTA */}
-      <footer className="p-8 sm:p-12 rounded-3xl bg-bg-secondary border border-border-soft text-center max-w-4xl mx-auto">
-        <h2 className="font-display text-[length:min(1.5rem,7vw)] sm:text-4xl font-extrabold mb-4 text-white-soft">
+      <footer className="pg-cta pg-cta-end text-center">
+        <h2 className="pg-h2">
           Start Ranking for High-Intent Commercial Searches
         </h2>
         <p className="text-muted text-base sm:text-lg mb-8 max-w-2xl mx-auto leading-relaxed">
@@ -706,7 +676,7 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
             href="https://wa.me/917684865330"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-accent text-white font-bold text-sm hover:bg-accent-hover transition-all shadow-xl shadow-accent/25"
+            className="pg-btn pg-btn-solid"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
@@ -714,14 +684,14 @@ export default function SeoHubPage({ handleMouseEnter, handleMouseLeave, openCon
           </a>
           <a
             href="tel:+919951112341"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-bg border border-border-soft hover:border-accent text-white font-semibold text-sm transition-all"
+            className="pg-btn pg-btn-line"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
             <Phone size={18} /> Call +91 99511 12341
           </a>
         </div>
-        <p className="text-xs text-muted mt-6">
+        <p className="text-base text-muted mt-6">
           Office in Hyderabad, Telangana • Delivering High-Ranking SEO Sprints Across India & Worldwide
         </p>
       </footer>

@@ -1,11 +1,12 @@
-import React, { useState, useEffect, useLayoutEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence, useScroll, useSpring, useTransform } from 'motion/react';
 import { Routes, Route, Link, useLocation, useNavigate } from 'react-router-dom';
 import WorksPage from './WorksPage.tsx';
 import ServicesPage from './ServicesPage.tsx';
 import ContactPage from './ContactPage.tsx';
 import ThankYouPage from './pages/ThankYouPage.tsx';
-import { trackContactConversion } from './utils/analytics.ts';
+import { SendError, ServiceOptions } from './components/LeadFormParts';
+import { sendLead } from './utils/sendLead';
 import DigitalMarketingHyderabadPage from './pages/DigitalMarketingHyderabadPage.tsx';
 import SeoServicesHyderabadPage from './pages/SeoServicesHyderabadPage.tsx';
 import WebsiteDesignHyderabadPage from './pages/WebsiteDesignHyderabadPage.tsx';
@@ -69,6 +70,7 @@ export default function App() {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
   const [selectedService, setSelectedService] = useState('');
   const [isModalSubmitting, setIsModalSubmitting] = useState(false);
+  const [hasModalFailed, setHasModalFailed] = useState(false);
 
   const ringX = useSpring(0, { stiffness: 150, damping: 20 });
   const ringY = useSpring(0, { stiffness: 150, damping: 20 });
@@ -79,40 +81,25 @@ export default function App() {
     } else {
       setSelectedService('');
     }
+    setHasModalFailed(false);
     setIsContactModalOpen(true);
   };
 
   const handleModalSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsModalSubmitting(true);
-    const form = e.currentTarget;
-    const formData = new FormData(form);
-
-    // Track conversion with Google Ads
-    trackContactConversion();
-
+    setHasModalFailed(false);
     try {
-      await fetch('https://formspree.io/f/xlgpkden', {
-        method: 'POST',
-        body: formData,
-        headers: {
-          'Accept': 'application/json'
-        }
-      });
-    } catch (err) {
-      console.error('Modal form submission error:', err);
-    } finally {
-      setIsModalSubmitting(false);
+      await sendLead(e.currentTarget);
       setIsContactModalOpen(false);
       navigate('/thank-you');
+    } catch (err) {
+      console.error('Modal form submission error:', err);
+      setHasModalFailed(true);
+    } finally {
+      setIsModalSubmitting(false);
     }
   };
-
-  // The homepage uses the light theme in home.css; every other page keeps the dark one.
-  const isHome = location.pathname === '/';
-  useLayoutEffect(() => {
-    document.documentElement.classList.toggle('theme-paper', isHome);
-  }, [isHome]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -199,7 +186,7 @@ export default function App() {
       </div>
 
       {/* Global Navigation */}
-      <nav className={`fixed top-0 left-0 right-0 z-[100] flex items-center justify-between px-[5vw] py-5 transition-all duration-300 ${isMobileMenuOpen ? 'bg-bg' : isScrolled ? 'bg-bg/90 backdrop-blur-lg border-b border-border-soft' : 'bg-transparent'}`}>
+      <nav className={`fixed top-0 left-0 right-0 z-[100] flex items-center justify-between px-[5vw] py-5 transition-all duration-300 bg-bg border-b ${isScrolled ? 'border-border-soft' : 'border-transparent'}`}>
         <Link to="/" className="site-logo font-extrabold text-2xl tracking-tighter text-white-soft" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>
           Digi<span className="text-accent">Stellar</span>
         </Link>
@@ -307,8 +294,8 @@ export default function App() {
               to="/contact" 
               className={`px-[1.4rem] py-[0.55rem] rounded-full font-medium transition-all ${
                 location.pathname === '/contact' 
-                ? 'bg-white-soft text-accent' 
-                : 'bg-accent text-white-soft hover:bg-[#e33420] hover:shadow-[0_0_22px_rgba(249,69,45,0.35)]'
+                ? 'bg-white-soft text-bg' 
+                : 'bg-accent text-white-soft hover:bg-accent-hover'
               }`}
               onMouseEnter={handleMouseEnter} 
               onMouseLeave={handleMouseLeave}
@@ -398,18 +385,10 @@ export default function App() {
           <HomePage />
         } />
         <Route path="/works" element={
-          <PortfolioGridPage 
-            handleMouseEnter={handleMouseEnter} 
-            handleMouseLeave={handleMouseLeave} 
-            openContactModal={openContactModal} 
-          />
+          <PortfolioGridPage openContactModal={openContactModal} />
         } />
         <Route path="/portfolio" element={
-          <PortfolioGridPage 
-            handleMouseEnter={handleMouseEnter} 
-            handleMouseLeave={handleMouseLeave} 
-            openContactModal={openContactModal} 
-          />
+          <PortfolioGridPage openContactModal={openContactModal} />
         } />
         <Route path="/portfolio/:slug" element={
           <CaseStudyDetailPage 
@@ -419,19 +398,10 @@ export default function App() {
           />
         } />
         <Route path="/services" element={
-          <ServicesPage 
-            handleMouseEnter={handleMouseEnter} 
-            handleMouseLeave={handleMouseLeave} 
-            openContactModal={openContactModal} 
-          />
+          <ServicesPage openContactModal={openContactModal} />
         } />
         <Route path="/contact" element={
-          <ContactPage 
-            handleMouseEnter={handleMouseEnter} 
-            handleMouseLeave={handleMouseLeave} 
-            selectedService={selectedService}
-            setSelectedService={setSelectedService}
-          />
+          <ContactPage selectedService={selectedService} setSelectedService={setSelectedService} />
         } />
         
         {/* Location-Free Core Service Hub Pages */}
@@ -554,24 +524,17 @@ export default function App() {
 
         {/* Dedicated Conversion / Thank You Page */}
         <Route path="/thank-you" element={
-          <ThankYouPage 
-            handleMouseEnter={handleMouseEnter} 
-            handleMouseLeave={handleMouseLeave} 
-          />
+          <ThankYouPage />
         } />
 
         {/* Catch-all 404 Route for Unmatched URLs */}
         <Route path="*" element={
-          <NotFoundPage 
-            handleMouseEnter={handleMouseEnter} 
-            handleMouseLeave={handleMouseLeave} 
-          />
+          <NotFoundPage />
         } />
       </Routes>
 
       {/* Shared Footer */}
       <Footer 
-        showWordmark={isHome}
         handleMouseEnter={handleMouseEnter} 
         handleMouseLeave={handleMouseLeave} 
       />
@@ -597,139 +560,63 @@ export default function App() {
               onClick={() => setIsContactModalOpen(false)}
               className="absolute inset-0 bg-bg/80 backdrop-blur-md"
             />
-            <motion.div 
+            <motion.div
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="contact-modal-title"
               initial={{ opacity: 0, scale: 0.95, y: 30 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 30 }}
-              className="relative bg-bg-secondary border border-border-soft rounded-[2rem] max-w-2xl w-full overflow-hidden shadow-2xl z-20"
+              className="lead-modal"
             >
-              <button 
+              <button
+                type="button"
+                aria-label="Close"
                 onClick={() => setIsContactModalOpen(false)}
-                className="absolute top-6 right-6 text-muted hover:text-white-soft transition-colors z-10"
+                className="lead-modal-close"
                 onMouseEnter={handleMouseEnter}
                 onMouseLeave={handleMouseLeave}
               >
                 <X size={24} />
               </button>
-              
-              <div className="grid grid-cols-1 md:grid-cols-5 h-full">
-                <div className="md:col-span-2 bg-accent p-8 text-white-soft hidden md:flex flex-col justify-between">
-                  <div>
-                    <h3 className="font-display text-2xl font-bold mb-4">Let's build something great.</h3>
-                    <p className="text-white/80 text-sm leading-relaxed">
-                      Tell us about your project and we'll help you scale to the next level.
-                    </p>
-                  </div>
-                  <div className="space-y-6">
-                    <div className="space-y-4">
-                      <a 
-                        href="mailto:hello@digistellar.in" 
-                        className="flex items-center gap-3 text-sm hover:text-white transition-colors"
-                        onMouseEnter={handleMouseEnter}
-                        onMouseLeave={handleMouseLeave}
-                      >
-                        <Mail size={16} /> hello@digistellar.in
-                      </a>
-                      <a 
-                        href="tel:+919951112341" 
-                        className="flex items-center gap-3 text-sm hover:text-white transition-colors"
-                        onMouseEnter={handleMouseEnter}
-                        onMouseLeave={handleMouseLeave}
-                      >
-                        <Phone size={16} /> +91 99511 12341
-                      </a>
-                      <a 
-                        href="https://wa.me/917684865330" 
-                        className="flex items-center gap-3 text-sm hover:text-white transition-colors"
-                        onMouseEnter={handleMouseEnter}
-                        onMouseLeave={handleMouseLeave}
-                      >
-                        <MessageCircle size={16} /> +91 76848 65330
-                      </a>
-                    </div>
 
-                    <div className="pt-6 border-t border-white/20">
-                      <p className="text-[0.7rem] uppercase tracking-widest font-bold mb-4 opacity-70">Follow Us</p>
-                      <div className="flex gap-3">
-                        {[
-                          { icon: <Instagram size={16} />, link: 'https://www.instagram.com/digistellar_in/', label: 'Instagram' },
-                          { icon: <Linkedin size={16} />, link: 'https://www.linkedin.com/in/digistellar-in-528a57382/', label: 'LinkedIn' },
-                          { icon: <Facebook size={16} />, link: 'https://www.facebook.com/people/DigiStellar/61580498993824/', label: 'Facebook' }
-                        ].map((social, i) => (
-                          <a 
-                            key={i} 
-                            href={social.link} 
-                            target="_blank" 
-                            rel="noopener noreferrer"
-                            aria-label={social.label}
-                            className="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center hover:bg-white/20 transition-all"
-                            onMouseEnter={handleMouseEnter}
-                            onMouseLeave={handleMouseLeave}
-                          >
-                            {social.icon}
-                          </a>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                
-                <div className="md:col-span-3 p-8">
-                  <p className="font-display text-xl font-bold mb-6 text-white-soft">Get Started</p>
-                  <form onSubmit={handleModalSubmit} className="space-y-4">
-                    <input type="hidden" name="_next" value="https://digistellar.in/thank-you" />
-                    <input type="hidden" name="_source" value="contact_modal" />
-                    <div className="space-y-1.5">
-                      <label className="text-[0.75rem] text-muted uppercase tracking-wider font-semibold">Full Name</label>
-                      <input name="name" type="text" placeholder="Arjun Sharma" className="w-full bg-bg-tertiary border border-border-soft rounded-xl px-4 py-3 text-white-soft text-[0.85rem] outline-none focus:border-accent transition-colors" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave} required />
-                    </div>
-                    
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                      <div className="space-y-1.5">
-                        <label className="text-[0.75rem] text-muted uppercase tracking-wider font-semibold">Email</label>
-                        <input name="email" type="email" placeholder="arjun@company.com" className="w-full bg-bg-tertiary border border-border-soft rounded-xl px-4 py-3 text-white-soft text-[0.85rem] outline-none focus:border-accent transition-colors" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave} required />
-                      </div>
-                      <div className="space-y-1.5">
-                        <label className="text-[0.75rem] text-muted uppercase tracking-wider font-semibold">Mobile</label>
-                        <input name="mobile" type="tel" placeholder="+91 99511 12341" className="w-full bg-bg-tertiary border border-border-soft rounded-xl px-4 py-3 text-white-soft text-[0.85rem] outline-none focus:border-accent transition-colors" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave} required />
-                      </div>
-                    </div>
-
-                    <div className="space-y-1.5">
-                      <label className="text-[0.75rem] text-muted uppercase tracking-wider font-semibold">Service</label>
-                      <select name="service" value={selectedService} onChange={(e) => setSelectedService(e.target.value)} className="w-full bg-bg-tertiary border border-border-soft rounded-xl px-4 py-3 text-white-soft text-[0.85rem] outline-none focus:border-accent transition-colors appearance-none" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>
-                        <option value="">Select a service…</option>
-                        <option>SEO & Organic Growth</option>
-                        <option>Paid Advertising</option>
-                        <option>Social Media Management</option>
-                        <option>Website Building</option>
-                        <option>Brand Identity & Design</option>
-                        <option>Content Marketing</option>
-                        <option>Full-Service Partnership</option>
-                      </select>
-                    </div>
-                    
-                    <div className="space-y-1.5">
-                      <label className="text-[0.75rem] text-muted uppercase tracking-wider font-semibold">Message</label>
-                      <textarea name="message" placeholder="Tell us about your goals…" className="w-full bg-bg-tertiary border border-border-soft rounded-xl px-4 py-3 text-white-soft text-[0.85rem] outline-none focus:border-accent transition-colors min-h-[80px] resize-none" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave} required></textarea>
-                    </div>
-                    
-                    <button 
-                      type="submit" 
-                      disabled={isModalSubmitting}
-                      className="w-full py-3 bg-accent text-white-soft rounded-full text-[0.9rem] font-bold hover:shadow-[0_0_20px_rgba(249,69,45,0.3)] transition-all flex items-center justify-center gap-2 disabled:opacity-60"
-                      onMouseEnter={handleMouseEnter}
-                      onMouseLeave={handleMouseLeave}
-                    >
-                      {isModalSubmitting ? 'Sending Message…' : (
-                        <>
-                          Send Message <ArrowRight size={16} />
-                        </>
-                      )}
-                    </button>
-                  </form>
-                </div>
+              <div className="lead-modal-side">
+                <h2 id="contact-modal-title">Tell us about your project</h2>
+                <ul>
+                  <li><a href="mailto:hello@digistellar.in">hello@digistellar.in</a></li>
+                  <li><a href="tel:+919951112341">+91 99511 12341</a></li>
+                  <li><a href="https://wa.me/917684865330">WhatsApp +91 76848 65330</a></li>
+                </ul>
               </div>
+
+              <form className="hp-form" onSubmit={handleModalSubmit}>
+                <input type="hidden" name="_next" value="https://digistellar.in/thank-you" />
+                <input type="hidden" name="_source" value="contact_modal" />
+                <div>
+                  <label htmlFor="modal-name">Your name</label>
+                  <input id="modal-name" name="name" type="text" autoComplete="name" required />
+                </div>
+                <div>
+                  <label htmlFor="modal-email">Email</label>
+                  <input id="modal-email" name="email" type="email" autoComplete="email" placeholder="you@yourbusiness.in" required />
+                </div>
+                <div>
+                  <label htmlFor="modal-mobile">Mobile number</label>
+                  <input id="modal-mobile" name="mobile" type="tel" autoComplete="tel" placeholder="+91" required />
+                </div>
+                <div>
+                  <label htmlFor="modal-service">What do you need?</label>
+                  <select id="modal-service" name="service" value={selectedService} onChange={(e) => setSelectedService(e.target.value)}>
+                    <ServiceOptions selected={selectedService} />
+                  </select>
+                </div>
+                <div>
+                  <label htmlFor="modal-message">Your message</label>
+                  <textarea id="modal-message" name="message" rows={3} required />
+                </div>
+                {hasModalFailed && <SendError />}
+                <button type="submit" disabled={isModalSubmitting}>{isModalSubmitting ? 'Sending…' : 'Send message'}</button>
+              </form>
             </motion.div>
           </div>
         )}

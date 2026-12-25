@@ -10,10 +10,10 @@ export default function StickyWhatsApp() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with Digistellar on WhatsApp"
-        className="fixed bottom-6 right-6 z-[95] inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#25D366] hover:bg-[#20ba5a] text-white font-semibold text-xs sm:text-sm shadow-[0_4px_20px_rgba(37,211,102,0.38)] hover:shadow-[0_6px_28px_rgba(37,211,102,0.55)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 group"
+        className="fixed bottom-6 right-6 z-[95] inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#25D366] hover:bg-[#20ba5a] text-[#141414] font-bold text-sm hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 group"
       >
-        <MessageCircle size={18} className="fill-white/20 stroke-white" />
-        <span className="tracking-wide">WhatsApp Us</span>
+        <MessageCircle size={18} />
+        <span>WhatsApp Us</span>
       </a>
     </aside>
   );

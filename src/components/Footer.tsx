@@ -5,10 +5,9 @@ import { Instagram, Linkedin, Facebook, MessageCircle, Mail, Phone, MapPin } fro
 interface FooterProps {
   handleMouseEnter?: () => void;
   handleMouseLeave?: () => void;
-  showWordmark?: boolean;
 }
 
-export default function Footer({ handleMouseEnter, handleMouseLeave, showWordmark = false }: FooterProps) {
+export default function Footer({ handleMouseEnter, handleMouseLeave }: FooterProps) {
   return (
     <footer 
       id="main-footer" 
@@ -130,7 +129,7 @@ export default function Footer({ handleMouseEnter, handleMouseLeave, showWordmar
           </div>
         </div>
 
-        {showWordmark && <p className="footer-wordmark" aria-hidden="true">DigiStellar</p>}
+        <p className="footer-wordmark" aria-hidden="true">DigiStellar</p>
 
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">

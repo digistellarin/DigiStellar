@@ -1,28 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO.tsx';
-import { 
-  CheckCircle2, 
-  ChevronDown, 
-  ChevronUp, 
-  ArrowRight, 
-  Phone, 
-  MessageCircle, 
-  Sparkles, 
-  Palette, 
-  Clock, 
-  MapPin, 
-  PenTool, 
-  ShieldCheck, 
-  FileText, 
-  Sliders, 
-  Layers, 
-  Award, 
-  TrendingUp, 
-  HelpCircle, 
-  PackageCheck, 
-  BookOpen 
-} from 'lucide-react';
+import { CheckCircle2, ChevronDown, ChevronUp, ArrowRight, Phone, MessageCircle, Palette, Clock, MapPin } from 'lucide-react';
 
 interface PageProps {
   handleMouseEnter?: () => void;
@@ -145,7 +124,7 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
   ];
 
   const cityLinks = [
-    { name: 'Hyderabad (Spoke Page)', path: '/branding-and-logo-design-hyderabad' },
+    { name: 'Hyderabad', path: '/logo-design-and-branding-hyderabad' },
     { name: 'Bangalore', path: '/contact' },
     { name: 'Mumbai', path: '/contact' },
     { name: 'Delhi NCR', path: '/contact' },
@@ -158,7 +137,7 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
   ];
 
   return (
-    <main className="min-h-screen bg-bg text-white-soft pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto selection:bg-accent selection:text-white">
+    <main className="pg pg-ink">
       <SEO
         title="Branding & Logo Design Services | Digistellar"
         description="Brand identity and logo design that gives your business an unfair advantage. Complete brand guidelines, visual systems and design assets. Packages from ₹15,000. Clients across India and worldwide."
@@ -167,32 +146,29 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       />
 
       {/* Header & Meta Info */}
-      <header className="mb-12 border-b border-border-soft pb-8">
+      <header className="pg-hero">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/25 text-accent text-xs font-semibold tracking-wide uppercase">
-            <Palette size={13} /> Visual Identity & Systems
-          </div>
-          <div className="flex items-center gap-2 text-xs text-muted">
+          <div className="flex items-center gap-2 text-base text-muted">
             <Clock size={14} />
             <span>Last updated: September 2026</span>
           </div>
         </div>
 
-        <h1 className="font-display text-[length:min(1.875rem,8.2vw)] sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] mb-6 text-white-soft">
+        <h1 className="pg-title">
           Branding and Logo Design Services
         </h1>
 
         {/* 40-60 Word Direct Answer Block */}
-        <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft/80 shadow-inner max-w-4xl">
-          <p className="text-base sm:text-lg text-white-soft/95 leading-relaxed font-normal">
+        <div className="pg-lead">
+          <p className="text-base sm:text-lg text-white-soft leading-relaxed font-normal">
             Branding and logo design services create the foundational visual identity of a business, including vector logo systems, color palettes, typographic hierarchies, comprehensive brand guidelines, and marketing collateral. At Digistellar, we build memorable visual assets that instill instant credibility and command premium pricing, serving businesses across India and worldwide.
           </p>
         </div>
       </header>
 
       {/* SECTION 1: Why branding is an investment, not a cost */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Why Branding Is an Investment, Not a Cost
         </h2>
         <div className="space-y-4 text-muted text-base sm:text-[1.05rem] leading-relaxed max-w-4xl">
@@ -206,8 +182,8 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       </section>
 
       {/* SECTION 2: What a complete brand identity includes */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           What a Complete Brand Identity Includes
         </h2>
         <p className="text-muted text-base leading-relaxed mb-8 max-w-4xl">
@@ -215,50 +191,44 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <Award size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Primary & Secondary Logos</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Primary & Secondary Logos</h3>
+            <p className="text-base text-muted leading-relaxed">
               Horizontal wordmarks, compact vertical lockups, standalone icon symbols, and monochrome variations adapted for any background.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <Palette size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Color Palette Architecture</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Color Palette Architecture</h3>
+            <p className="text-base text-muted leading-relaxed">
               Primary, secondary, and neutral color values specified in HEX, RGB, CMYK, and Pantone formulas for flawless print and digital reproduction.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <FileText size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Typography System</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Typography System</h3>
+            <p className="text-base text-muted leading-relaxed">
               Curated display headings and body typeface pairings, font licensing guidance, mathematical hierarchy scales, and line-height specifications.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <BookOpen size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Brand Guidelines Manual</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Brand Guidelines Manual</h3>
+            <p className="text-base text-muted leading-relaxed">
               A comprehensive PDF guide governing logo clear-space rules, minimum sizing, unacceptable distortions, and photography art direction.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <PackageCheck size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Stationery & Print Collateral</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Stationery & Print Collateral</h3>
+            <p className="text-base text-muted leading-relaxed">
               Print-ready business cards, corporate letterheads, presentation decks, envelopes, invoice templates, and email signatures.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <Layers size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Digital Social Kits</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Digital Social Kits</h3>
+            <p className="text-base text-muted leading-relaxed">
               High-resolution profile avatars, banner headers, post templates, and favicon packages optimized for all social platforms.
             </p>
           </div>
@@ -266,8 +236,8 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       </section>
 
       {/* SECTION 3: Logo design and variations */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Logo Design and Responsive Variations
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -278,17 +248,17 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
             We engineer a responsive hierarchy of logo variations:
           </p>
           <ul className="space-y-2 pt-2">
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> <strong>Primary Lockup:</strong> The full combination mark (symbol + wordmark) used on website headers and primary collateral.</li>
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> <strong>Stacked / Vertical Mark:</strong> Ideal for centered layouts, packaging boxes, and square profile pictures.</li>
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> <strong>Icon / Monogram Symbol:</strong> Simplified, iconic mark engineered for app icons, favicons, and social avatars.</li>
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> <strong>Monochrome Black & White:</strong> Pure 1-color versions for single-color screen printing, stamps, and embroidery.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> <strong>Primary Lockup:</strong> The full combination mark (symbol + wordmark) used on website headers and primary collateral.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> <strong>Stacked / Vertical Mark:</strong> Ideal for centered layouts, packaging boxes, and square profile pictures.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> <strong>Icon / Monogram Symbol:</strong> Simplified, iconic mark engineered for app icons, favicons, and social avatars.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> <strong>Monochrome Black & White:</strong> Pure 1-color versions for single-color screen printing, stamps, and embroidery.</li>
           </ul>
         </div>
       </section>
 
       {/* SECTION 4: Color palette and typography */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Color Psychology and Typographic Systems
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -302,8 +272,8 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       </section>
 
       {/* SECTION 5: Brand guidelines document */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           The Brand Guidelines Document: Protecting Your Identity
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -317,8 +287,8 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       </section>
 
       {/* SECTION 6: Marketing collateral and assets */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Marketing Collateral and Physical Brand Touchpoints
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -332,9 +302,9 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
               { title: 'Signage & Environmental', desc: 'Office lobby reception signs, trade show booth banners, and window graphics.' },
               { title: 'Packaging & Labels', desc: 'Product packaging boxes, pouch labels, shipping boxes, and branded unboxing tape.' }
             ].map((col, i) => (
-              <div key={i} className="p-4 rounded-xl bg-bg-secondary border border-border-soft">
-                <p className="font-bold text-white-soft text-sm mb-1">{col.title}</p>
-                <p className="text-xs text-muted">{col.desc}</p>
+              <div key={i} className="pg-card">
+                <p className="font-bold text-white-soft text-base mb-1">{col.title}</p>
+                <p className="text-base text-muted">{col.desc}</p>
               </div>
             ))}
           </div>
@@ -342,9 +312,9 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       </section>
 
       {/* MID-PAGE CTA */}
-      <section className="my-16 p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-bg-secondary to-bg-tertiary border border-border-soft relative overflow-hidden">
+      <section className="pg-cta pg-cta-ink">
         <div className="relative z-10 max-w-3xl">
-          <h3 className="font-display text-2xl sm:text-3xl font-bold mb-4 text-white-soft">
+          <h3 className="pg-h3">
             Ready to Build an Unforgettable Brand?
           </h3>
           <p className="text-muted text-base sm:text-lg mb-8 leading-relaxed">
@@ -355,7 +325,7 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
               href="https://wa.me/917684865330"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-accent text-white font-semibold text-sm hover:bg-accent-hover transition-all shadow-lg shadow-accent/20"
+              className="pg-btn pg-btn-solid"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -363,7 +333,7 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
             </a>
             <a
               href="tel:+919951112341"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-bg border border-border-soft hover:border-accent text-white-soft font-semibold text-sm transition-all"
+              className="pg-btn pg-btn-line"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -374,8 +344,8 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       </section>
 
       {/* SECTION 7: Rebranding an existing business */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Rebranding an Existing Business: Preserving Market Equity
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -389,39 +359,39 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       </section>
 
       {/* SECTION 8: Our branding process step by step */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Our Branding Process Step by Step
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <span className="text-xs uppercase tracking-widest font-bold text-accent mb-2 block">Phase 1</span>
-            <h3 className="font-display text-lg font-bold text-white-soft mb-2">Discovery & Strategic Positioning</h3>
-            <p className="text-xs text-muted leading-relaxed">
+          <div className="pg-card">
+            <span className="text-base font-bold text-accent mb-2 block">Phase 1</span>
+            <h3 className="pg-h3">Discovery & Strategic Positioning</h3>
+            <p className="text-base text-muted leading-relaxed">
               We analyze your competitors, ideal customer personas, brand values, and market positioning to establish a clear visual direction.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <span className="text-xs uppercase tracking-widest font-bold text-accent mb-2 block">Phase 2</span>
-            <h3 className="font-display text-lg font-bold text-white-soft mb-2">Concept Exploration & Sketching</h3>
-            <p className="text-xs text-muted leading-relaxed">
+          <div className="pg-card">
+            <span className="text-base font-bold text-accent mb-2 block">Phase 2</span>
+            <h3 className="pg-h3">Concept Exploration & Sketching</h3>
+            <p className="text-base text-muted leading-relaxed">
               Our designers explore dozens of pencil concepts, distilling the strongest ideas into 3–4 distinct vector presentations.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <span className="text-xs uppercase tracking-widest font-bold text-accent mb-2 block">Phase 3</span>
-            <h3 className="font-display text-lg font-bold text-white-soft mb-2">Presentation & Refinement</h3>
-            <p className="text-xs text-muted leading-relaxed">
+          <div className="pg-card">
+            <span className="text-base font-bold text-accent mb-2 block">Phase 3</span>
+            <h3 className="pg-h3">Presentation & Refinement</h3>
+            <p className="text-base text-muted leading-relaxed">
               We present the concepts in realistic context mockups (signage, stationery, digital screens). We refine your chosen direction based on feedback.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <span className="text-xs uppercase tracking-widest font-bold text-accent mb-2 block">Phase 4</span>
-            <h3 className="font-display text-lg font-bold text-white-soft mb-2">Master Production & Asset Handover</h3>
-            <p className="text-xs text-muted leading-relaxed">
+          <div className="pg-card">
+            <span className="text-base font-bold text-accent mb-2 block">Phase 4</span>
+            <h3 className="pg-h3">Master Production & Asset Handover</h3>
+            <p className="text-base text-muted leading-relaxed">
               We compile all vector files, color guidelines, typography specifications, and collateral into a structured, organized brand package.
             </p>
           </div>
@@ -429,8 +399,8 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       </section>
 
       {/* SECTION 9: Deliverables list */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Complete Deliverables List: What You Receive
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -448,7 +418,7 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
               'Comprehensive Brand Guidelines PDF manual (20+ pages)',
               '100% Intellectual Property ownership transfer certificate'
             ].map((deliv, i) => (
-              <li key={i} className="flex items-start gap-2 text-xs text-white-soft/90 bg-bg-secondary/70 p-3 rounded-xl border border-border-soft">
+              <li key={i} className="pg-card flex items-start gap-2">
                 <CheckCircle2 size={15} className="text-accent shrink-0 mt-0.5" />
                 <span>{deliv}</span>
               </li>
@@ -458,25 +428,25 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       </section>
 
       {/* SECTION 10: Comparison Table - Logo-only vs Full Identity vs Brand Transformation */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           Package Comparison: Logo-Only vs Full Identity vs Brand Transformation
         </h2>
         <p className="text-muted text-base leading-relaxed mb-8 max-w-4xl">
           Choose the level of branding depth appropriate for your company's stage and commercial ambitions:
         </p>
 
-        <div className="overflow-x-auto rounded-2xl border border-border-soft bg-bg-secondary">
+        <div className="pg-table">
           <table className="w-full text-left border-collapse min-w-[640px]">
             <thead>
-              <tr className="border-b border-border-soft bg-bg-tertiary/70 text-xs font-bold uppercase tracking-wider text-muted">
+              <tr className="border-b border-white-soft text-base font-bold text-muted">
                 <th className="p-4 sm:p-5">Feature</th>
                 <th className="p-4 sm:p-5">Core Logo Package</th>
                 <th className="p-4 sm:p-5 text-accent">Full Brand Identity</th>
                 <th className="p-4 sm:p-5">Brand Transformation</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-border-soft/60 text-sm text-muted">
+            <tbody className="divide-y divide-border-soft/60 text-base text-muted">
               <tr>
                 <td className="p-4 sm:p-5 font-semibold text-white-soft">Starting Price</td>
                 <td className="p-4 sm:p-5 text-white-soft">₹15,000</td>
@@ -513,8 +483,8 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       </section>
 
       {/* SECTION 11: Why cheap logos cost more in the long run */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Why Cheap Logos Cost More in the Long Run
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -528,8 +498,8 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       </section>
 
       {/* SECTION 12: Where we work */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Where We Work: Serving Clients Across India and Worldwide
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -541,48 +511,48 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
               <Link
                 key={idx}
                 to={city.path}
-                className="px-3.5 py-1.5 rounded-lg bg-bg-secondary border border-border-soft hover:border-accent hover:text-accent transition-all text-xs font-medium text-white-soft/80 inline-flex items-center gap-1.5"
+                className="pg-chip"
               >
                 <MapPin size={12} className="text-accent" />
                 {city.name}
               </Link>
             ))}
           </div>
-          <p className="pt-2 text-sm">
+          <p className="pt-2 text-base">
             We also design brand identities for international clients in the US, UK, Canada, Australia, and the Middle East, delivering print-ready files calibrated to ISO and US paper standards.
           </p>
         </div>
       </section>
 
       {/* SECTION 13: Branding packages and pricing */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           Transparent Branding Packages and Investment
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <h3 className="font-display text-lg font-bold text-white-soft mb-1">Foundational Logo</h3>
+          <div className="pg-card">
+            <h3 className="pg-h3">Foundational Logo</h3>
             <p className="text-2xl font-extrabold text-accent mb-3">₹15,000 – ₹25,000</p>
-            <p className="text-xs text-muted leading-relaxed mb-4">
+            <p className="text-base text-muted leading-relaxed mb-4">
               Designed for new ventures needing a distinctive vector logo, primary typography, and color palette.
             </p>
-            <ul className="text-xs text-muted space-y-2">
+            <ul className="text-base text-muted space-y-2">
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> 2 Custom Vector Concepts</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Full Vector Master Files (AI/SVG/EPS)</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Business Card Print Layout</li>
             </ul>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-accent/40 relative">
-            <div className="absolute -top-3 right-4 px-2.5 py-0.5 rounded-full bg-accent text-[0.65rem] font-bold uppercase tracking-wider text-white">
+          <div className="pg-card pg-card-pick relative">
+            <div className="pg-flag">
               Most Popular
             </div>
-            <h3 className="font-display text-lg font-bold text-white-soft mb-1">Full Brand Identity</h3>
+            <h3 className="pg-h3">Full Brand Identity</h3>
             <p className="text-2xl font-extrabold text-accent mb-3">₹35,000 – ₹55,000</p>
-            <p className="text-xs text-muted leading-relaxed mb-4">
+            <p className="text-base text-muted leading-relaxed mb-4">
               Complete visual identity system for growing companies seeking unified, professional market presentation.
             </p>
-            <ul className="text-xs text-muted space-y-2">
+            <ul className="text-base text-muted space-y-2">
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> 3–4 Distinct Design Directions</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Full Brand Guidelines Manual (PDF)</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Stationery Suite & Email Signatures</li>
@@ -590,13 +560,13 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
             </ul>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <h3 className="font-display text-lg font-bold text-white-soft mb-1">Brand Transformation</h3>
+          <div className="pg-card">
+            <h3 className="pg-h3">Brand Transformation</h3>
             <p className="text-2xl font-extrabold text-accent mb-3">₹75,000+</p>
-            <p className="text-xs text-muted leading-relaxed mb-4">
+            <p className="text-base text-muted leading-relaxed mb-4">
               Comprehensive corporate rebranding or packaging identity for established businesses commanding market leadership.
             </p>
-            <ul className="text-xs text-muted space-y-2">
+            <ul className="text-base text-muted space-y-2">
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Extensive Market & Competitor Audit</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Pitch Deck & Presentation Templates</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Product Packaging / Environmental Signage</li>
@@ -606,8 +576,8 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       </section>
 
       {/* SECTION 14: Frequently Asked Questions */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           Frequently Asked Questions About Branding & Logo Design
         </h2>
         <div className="space-y-4 max-w-4xl">
@@ -640,22 +610,22 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
           ].map((faq, i) => (
             <div
               key={i}
-              className="rounded-2xl bg-bg-secondary border border-border-soft overflow-hidden transition-colors"
+              className="pg-faq"
             >
               <button
                 type="button"
                 onClick={() => toggleFaq(i)}
-                className="w-full text-left p-5 sm:p-6 flex items-center justify-between gap-4 font-semibold text-white-soft hover:text-accent transition-colors"
+                className="pg-faq-q"
               >
                 <span className="text-base sm:text-lg">{faq.q}</span>
                 {openFaq === i ? <ChevronUp size={18} className="text-accent shrink-0" /> : <ChevronDown size={18} className="text-muted shrink-0" />}
               </button>
               {openFaq === i && (
-                <div className="px-5 sm:px-6 pb-6 text-sm sm:text-base text-muted leading-relaxed border-t border-border-soft/60 pt-4">
+                <div className="pg-faq-a">
                   <p>{faq.a}</p>
                   {faq.link && (
                     <div className="mt-3">
-                      <Link to={faq.link.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-sm">
+                      <Link to={faq.link.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-base">
                         <span>{faq.link.text}</span>
                         <ArrowRight size={13} />
                       </Link>
@@ -668,16 +638,15 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
         </div>
 
         {/* Branding Case Studies Linkage */}
-        <div className="mt-8 p-6 rounded-2xl bg-bg-secondary border border-border-soft max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="pg-card mt-8 max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
-            <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Visual Proof & Identity Systems</div>
-            <div className="text-sm font-semibold text-white-soft">
+            <div className="text-base font-semibold text-white-soft">
               See identity implementations for <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Healthcare</Link> and consumer application styling for <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Quick Bite</Link>.
             </div>
           </div>
           <Link
             to="/portfolio"
-            className="px-4 py-2 rounded-xl text-xs font-semibold bg-bg border border-border-soft text-white-soft hover:border-accent transition-all shrink-0"
+            className="pg-btn pg-btn-line shrink-0"
           >
             Explore Case Studies →
           </Link>
@@ -685,8 +654,8 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
       </section>
 
       {/* Cross-Service Hub Navigation */}
-      <section className="mb-16 pt-8 border-t border-border-soft">
-        <h3 className="font-display text-xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h3 className="pg-h3">
           Explore Other Core Disciplines
         </h3>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -694,21 +663,21 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
             <Link
               key={idx}
               to={srv.path}
-              className="p-5 rounded-xl bg-bg-secondary/70 border border-border-soft hover:border-accent hover:bg-bg-secondary transition-all group"
+              className="pg-card pg-card-link"
             >
-              <h4 className="font-display font-bold text-white-soft group-hover:text-accent flex items-center justify-between text-base mb-1.5 transition-colors">
+              <h4 className="pg-h3 flex items-center justify-between">
                 <span>{srv.name}</span>
                 <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </h4>
-              <p className="text-xs text-muted leading-relaxed">{srv.desc}</p>
+              <p className="text-base text-muted leading-relaxed">{srv.desc}</p>
             </Link>
           ))}
         </div>
       </section>
 
       {/* FINAL END-OF-PAGE CTA */}
-      <footer className="p-8 sm:p-12 rounded-3xl bg-bg-secondary border border-border-soft text-center max-w-4xl mx-auto">
-        <h2 className="font-display text-[length:min(1.5rem,7vw)] sm:text-4xl font-extrabold mb-4 text-white-soft">
+      <footer className="pg-cta pg-cta-end text-center">
+        <h2 className="pg-h2">
           Give Your Business an Unfair Visual Advantage
         </h2>
         <p className="text-muted text-base sm:text-lg mb-8 max-w-2xl mx-auto leading-relaxed">
@@ -719,7 +688,7 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
             href="https://wa.me/917684865330"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-accent text-white font-bold text-sm hover:bg-accent-hover transition-all shadow-xl shadow-accent/25"
+            className="pg-btn pg-btn-solid"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
@@ -727,14 +696,14 @@ export default function BrandingHubPage({ handleMouseEnter, handleMouseLeave, op
           </a>
           <a
             href="tel:+919951112341"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-bg border border-border-soft hover:border-accent text-white font-semibold text-sm transition-all"
+            className="pg-btn pg-btn-line"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
             <Phone size={18} /> Call +91 99511 12341
           </a>
         </div>
-        <p className="text-xs text-muted mt-6">
+        <p className="text-base text-muted mt-6">
           Office in Hyderabad, Telangana • Crafting Distinctive Brand Identities Across India & Worldwide
         </p>
       </footer>

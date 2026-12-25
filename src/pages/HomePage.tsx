@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import SEO from '../components/SEO';
 import LineRocket from '../components/LineRocket';
-import { trackContactConversion } from '../utils/analytics';
+import { SendError } from '../components/LeadFormParts';
+import { sendLead } from '../utils/sendLead';
 
 const quickBiteScreens = [
   { img: 'quick-bite-menu', app: 'Customer app', text: 'Pick a restaurant and order', alt: 'Quick Bite customer app showing a restaurant menu with dishes, prices and an offer' },
@@ -80,17 +81,10 @@ function AuditForm() {
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const body = new FormData(e.currentTarget);
     setIsSending(true);
     setHasFailed(false);
     try {
-      const response = await fetch('https://formspree.io/f/xlgpkden', {
-        method: 'POST',
-        body,
-        headers: { Accept: 'application/json' },
-      });
-      if (!response.ok) throw new Error(`Form service answered ${response.status}`);
-      trackContactConversion();
+      await sendLead(e.currentTarget);
       navigate('/thank-you');
     } catch (err) {
       console.error('Audit form submission error:', err);
@@ -115,12 +109,7 @@ function AuditForm() {
         <label htmlFor="audit-mobile">WhatsApp number (optional)</label>
         <input id="audit-mobile" name="mobile" type="tel" autoComplete="tel" placeholder="+91" />
       </div>
-      {hasFailed && (
-        <p className="hp-form-error" role="alert">
-          That didn’t send. Please try again, or{' '}
-          <a href="https://wa.me/917684865330" target="_blank" rel="noopener noreferrer">message us on WhatsApp</a>.
-        </p>
-      )}
+      {hasFailed && <SendError />}
       <button type="submit" disabled={isSending}>
         {isSending ? 'Sending…' : 'Send me the video audit'}
       </button>
@@ -134,7 +123,6 @@ export default function HomePage() {
       <SEO
         title="Digital Marketing Agency | Websites, SEO & Ads | Digistellar"
         description="Digistellar builds websites and runs the marketing that fills them — SEO, Google Ads, social media and branding. One team for your website, your traffic and your leads. Working with clients across India and worldwide."
-        themeColor="#f7f3e8"
         schema={faqSchema}
       />
 

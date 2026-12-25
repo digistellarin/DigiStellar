@@ -20,6 +20,8 @@ export interface ProjectData {
   /** Empty when there is no public site to open. */
   liveUrl: string;
   imageUrl: string;
+  /** Colour of the project's card and case study header. */
+  tone: 'sun' | 'sky' | 'lilac' | 'coral' | 'blue';
   industry: string;
   scope: string;
   stack: string[];
@@ -56,6 +58,7 @@ export const projectsData: ProjectData[] = [
     summary: 'How we built Quick Bite: a multi-city food delivery platform with a full operations console — live order tracking, per-city reporting, payments and settlements.',
     liveUrl: '',
     imageUrl: '/images/home/quick-bite-cover.webp',
+    tone: 'sun',
     industry: 'Food Tech, On-Demand Logistics & Marketplace Platforms',
     scope: 'Full-Stack Architecture, Customer Frontend, Multi-City Operations Console, RBAC & Financial Settlements',
     stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Server-Side Rendering (SSR)', 'Role-Based Access Control (RBAC)', 'REST APIs'],
@@ -122,7 +125,8 @@ export const projectsData: ProjectData[] = [
     oneLine: 'A server-rendered corporate pharmaceutical platform featuring structured catalog discovery and full search engine optimization.',
     summary: 'A fully server-rendered corporate website built for a pharmaceutical and medical supplies provider, engineered with complete meta architectures for search engine discovery.',
     liveUrl: 'https://www.reymedic.com/',
-    imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20230047.png',
+    imageUrl: '/images/work/reymedic.webp',
+    tone: 'sky',
     industry: 'Pharmaceuticals & Medical Equipment',
     scope: 'Server-Rendered Corporate Website, Medical Catalog Architecture, SEO Infrastructure',
     stack: ['Next.js', 'React', 'Tailwind CSS', 'Server-Side Rendering (SSR)', 'Semantic Schema Markup'],
@@ -152,7 +156,7 @@ export const projectsData: ProjectData[] = [
       {
         title: 'Reymedic Corporate Experience',
         caption: 'Modern healthcare interface highlighting pharmaceutical distribution capabilities, safety accreditations, and core product lines.',
-        imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20230047.png',
+        imageUrl: '/images/work/reymedic.webp',
         type: 'corporate'
       }
     ],
@@ -180,7 +184,8 @@ export const projectsData: ProjectData[] = [
     oneLine: 'A high-performance server-rendered agency platform built to the demanding standards of a contemporary digital consultancy.',
     summary: 'A high-performance agency website engineered for a digital consultancy, showcasing premium service offerings, case studies, and client success stories.',
     liveUrl: 'https://www.webscynix.com/',
-    imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20230125.png',
+    imageUrl: '/images/work/websynix.webp',
+    tone: 'lilac',
     industry: 'Digital Marketing & Technology Services',
     scope: 'Agency Website Development, Services Showcase, Content & Portfolio Architecture',
     stack: ['Next.js', 'React', 'Tailwind CSS', 'Server-Side Rendering (SSR)', 'Framer Motion'],
@@ -210,7 +215,7 @@ export const projectsData: ProjectData[] = [
       {
         title: 'Webscynix Agency Homepage',
         caption: 'High-contrast agency landing page presenting core technical disciplines, client trust badges, and direct consultation CTA.',
-        imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20230125.png',
+        imageUrl: '/images/work/websynix.webp',
         type: 'corporate'
       }
     ],
@@ -228,7 +233,8 @@ export const projectsData: ProjectData[] = [
     oneLine: 'A multi-campus institutional website featuring a custom admin panel for autonomous publishing of notices, programmes, and admissions.',
     summary: 'A multi-campus higher education web portal built for institutions across Odisha, equipped with a custom admin panel enabling non-technical staff to publish circulars, exam dates, and updates independently.',
     liveUrl: 'https://www.satyanarayancollege.in/',
-    imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225721.png',
+    imageUrl: '/images/work/satyanarayan.webp',
+    tone: 'coral',
     industry: 'Higher Education & Vocational Training',
     scope: 'Multi-Campus Portal, Custom Admin CMS, Notice Board, Admissions Funnel',
     stack: ['React', 'Vite', 'TypeScript', 'Tailwind CSS', 'Custom Staff Admin CMS'],
@@ -258,7 +264,7 @@ export const projectsData: ProjectData[] = [
       {
         title: 'Institutional Campus Portal',
         caption: 'Multi-campus educational landing page featuring campus selector, academic offerings, and the active announcements ticker.',
-        imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225721.png',
+        imageUrl: '/images/work/satyanarayan.webp',
         type: 'portal'
       }
     ],
@@ -276,7 +282,8 @@ export const projectsData: ProjectData[] = [
     oneLine: 'A clean corporate pharmaceutical website built around therapeutic product discovery, formulation details, and direct distribution inquiries.',
     summary: 'A clean corporate website for a pharmaceutical manufacturer, featuring therapeutic product discovery, formulation specifications, and direct B2B buyer inquiry routing.',
     liveUrl: 'https://rapidcarepharma.com/',
-    imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225845.png',
+    imageUrl: '/images/work/rapid-care.webp',
+    tone: 'blue',
     industry: 'Pharmaceutical Manufacturing & Distribution',
     scope: 'Corporate Brand Website, Product Catalog, Commercial Inquiry Routing',
     stack: ['React', 'Vite', 'TypeScript', 'Tailwind CSS', 'Component Architecture'],
@@ -305,7 +312,7 @@ export const projectsData: ProjectData[] = [
       {
         title: 'Rapid Care Pharma Corporate Experience',
         caption: 'Full-bleed homepage presenting the company’s mission, therapeutic scope, and quick inquiry routing.',
-        imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225845.png',
+        imageUrl: '/images/work/rapid-care.webp',
         type: 'corporate'
       }
     ],

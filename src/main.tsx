@@ -6,6 +6,7 @@ import ErrorBoundary from './components/ErrorBoundary.tsx';
 import App from './App.tsx';
 import './index.css';
 import './home.css';
+import './pages.css';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

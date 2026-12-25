@@ -1,23 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  CheckCircle2, 
-  ArrowRight, 
-  Phone, 
-  MessageCircle, 
-  ChevronDown, 
-  ChevronUp, 
-  Search, 
-  FileText, 
-  Globe, 
-  MapPin, 
-  BarChart3, 
-  ShieldAlert, 
-  Calendar, 
-  HelpCircle,
-  Clock,
-  Layers
-} from 'lucide-react';
+import { CheckCircle2, ArrowRight, Phone, MessageCircle, ChevronDown, ChevronUp, Search } from 'lucide-react';
 import SEO from '../components/SEO.tsx';
 
 interface PageProps {
@@ -124,7 +107,7 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
   ];
 
   return (
-    <div className="min-h-screen bg-bg text-white-soft pt-24 pb-20">
+    <div className="pg pg-sky">
       <SEO 
         title="SEO Services in Hyderabad | Digistellar"
         description="SEO services in Hyderabad that bring qualified traffic and enquiries. Technical SEO, local SEO, content and link building for businesses across Hyderabad. Get a free SEO audit."
@@ -133,7 +116,7 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
       />
 
       {/* Breadcrumbs */}
-      <nav aria-label="Breadcrumb" className="px-[5vw] max-w-7xl mx-auto py-4 text-xs text-muted flex items-center gap-2">
+      <nav aria-label="Breadcrumb" className="pg-crumb">
         <Link to="/" className="hover:text-white-soft transition-colors">Home</Link>
         <span>/</span>
         <Link to="/services" className="hover:text-white-soft transition-colors">Services</Link>
@@ -142,23 +125,20 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
       </nav>
 
       {/* Hero Section */}
-      <header className="px-[5vw] max-w-6xl mx-auto pt-10 pb-16 text-center md:text-left">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-semibold uppercase tracking-widest mb-6">
-          <Search size={14} /> Search Engine Optimization
-        </div>
-        <h1 className="font-display text-[clamp(min(2.5rem,8.2vw),5.5vw,4.2rem)] font-extrabold tracking-tight leading-[1.08] mb-6">
+      <header className="pg-hero">
+        <h1 className="pg-title">
           SEO Services in Hyderabad
         </h1>
         <p className="text-muted text-lg md:text-xl leading-[1.7] max-w-3xl mb-8">
           Technical search engine optimization, local Google Map Pack rankings, high-intent content architecture, and authoritative link acquisition engineered to turn organic search into your most profitable enquiry channel.
         </p>
 
-        <div className="flex flex-wrap items-center gap-4 justify-center md:justify-start">
+        <div className="flex flex-wrap items-center gap-4">
           <a
             href="https://wa.me/917684865330"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-accent text-white-soft font-semibold text-sm hover:bg-[#e33420] transition-all shadow-[0_0_24px_rgba(249,69,45,0.3)]"
+            className="pg-btn pg-btn-solid"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
@@ -166,7 +146,7 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
           </a>
           <a
             href="tel:+919951112341"
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-bg-secondary border border-border-soft text-white-soft font-medium text-sm hover:border-accent transition-colors"
+            className="pg-btn pg-btn-line"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
@@ -176,11 +156,11 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
       </header>
 
       {/* Main Narrative Article */}
-      <main className="px-[5vw] max-w-5xl mx-auto space-y-20 text-[1.02rem] leading-[1.8] text-white-soft/90">
+      <main className="pg-body">
 
         {/* Section 1 */}
-        <section className="bg-bg-secondary/40 border border-border-soft p-8 md:p-12 rounded-3xl">
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Why Your Business Is Not Showing Up on Google
           </h2>
           <p className="mb-4">
@@ -190,35 +170,31 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
             Most underperforming websites suffer from one or more of four underlying structural issues:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
-            <div className="p-5 rounded-xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-bold text-white-soft mb-1 text-base flex items-center gap-2">
-                <ShieldAlert size={16} className="text-accent" /> Technical Indexing Traps
+            <div className="pg-card">
+              <h3 className="pg-h3 flex items-center">Technical Indexing Traps
               </h3>
-              <p className="text-muted text-xs leading-relaxed">
+              <p className="text-muted text-base leading-relaxed">
                 Broken redirect chains, missing sitemaps, duplicate canonical URLs, or unindexed single-page application routes preventing search engine bots from crawling content.
               </p>
             </div>
-            <div className="p-5 rounded-xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-bold text-white-soft mb-1 text-base flex items-center gap-2">
-                <FileText size={16} className="text-accent" /> Thin or Cannibalized Content
+            <div className="pg-card">
+              <h3 className="pg-h3 flex items-center">Thin or Cannibalized Content
               </h3>
-              <p className="text-muted text-xs leading-relaxed">
+              <p className="text-muted text-base leading-relaxed">
                 Pages containing 300 words of generic marketing copy that fail to demonstrate depth, direct answers, or semantic relevance compared to leading competitors.
               </p>
             </div>
-            <div className="p-5 rounded-xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-bold text-white-soft mb-1 text-base flex items-center gap-2">
-                <MapPin size={16} className="text-accent" /> Misaligned Local Signals
+            <div className="pg-card">
+              <h3 className="pg-h3 flex items-center">Misaligned Local Signals
               </h3>
-              <p className="text-muted text-xs leading-relaxed">
+              <p className="text-muted text-base leading-relaxed">
                 An unverified or unoptimized Google Business Profile, inconsistent NAP citations, and zero geo-targeted location pages across Hyderabad hubs.
               </p>
             </div>
-            <div className="p-5 rounded-xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-bold text-white-soft mb-1 text-base flex items-center gap-2">
-                <Globe size={16} className="text-accent" /> Low Domain Authority
+            <div className="pg-card">
+              <h3 className="pg-h3 flex items-center">Low Domain Authority
               </h3>
-              <p className="text-muted text-xs leading-relaxed">
+              <p className="text-muted text-base leading-relaxed">
                 A lack of legitimate backlink equity and third-party citations, meaning Google views your domain as an untrusted entity compared to established brands.
               </p>
             </div>
@@ -229,35 +205,35 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 2 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             What Our SEO Service Includes
           </h2>
           <p className="mb-6">
             Search engine algorithms have evolved into sophisticated AI semantic engines. Ranking reliably requires an orchestrated strategy spanning five distinct technical disciplines:
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-display text-xl font-bold mb-2 text-white-soft">1. Technical SEO Audit & Remediation</h3>
-              <p className="text-muted text-sm leading-relaxed">
+            <div className="pg-card">
+              <h3 className="pg-h3">1. Technical SEO Audit & Remediation</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Fixing server response codes, Core Web Vitals performance, crawl budgets, robots.txt directives, XML sitemaps, structured schema data, and mobile responsiveness.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-display text-xl font-bold mb-2 text-white-soft">2. On-Page Optimization</h3>
-              <p className="text-muted text-sm leading-relaxed">
+            <div className="pg-card">
+              <h3 className="pg-h3">2. On-Page Optimization</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Crafting high-click title tags, semantic header tags (H1–H3), meta descriptions, internal link silos, image alt parameters, and natural keyword density.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-display text-xl font-bold mb-2 text-white-soft">3. Local SEO & Google Business Profile</h3>
-              <p className="text-muted text-sm leading-relaxed">
+            <div className="pg-card">
+              <h3 className="pg-h3">3. Local SEO & Google Business Profile</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Optimizing map pack rankings, managing business categories, geo-tagged photo uploads, local citation synchronization, and customer review response workflows.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-display text-xl font-bold mb-2 text-white-soft">4. High-Intent Content Strategy</h3>
-              <p className="text-muted text-sm leading-relaxed">
+            <div className="pg-card">
+              <h3 className="pg-h3">4. High-Intent Content Strategy</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Authoring comprehensive long-form landing pages and informational guides that capture top-of-funnel research queries and bottom-of-funnel buyer searches.
               </p>
             </div>
@@ -265,8 +241,8 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 3 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Technical SEO: The Foundation of Search Visibility
           </h2>
           <p className="mb-4">
@@ -289,8 +265,8 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 4 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             On-Page SEO: Matching Search Intent
           </h2>
           <p className="mb-4">
@@ -307,8 +283,8 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 5 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Local SEO and Google Business Profile Optimization
           </h2>
           <p className="mb-4">
@@ -326,24 +302,24 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Mid-Page CTA */}
-        <div className="bg-gradient-to-r from-bg-secondary via-bg-tertiary to-bg-secondary border border-border-soft p-8 md:p-10 rounded-3xl text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="pg-cta pg-cta-ink pg-cta-row text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <p className="text-accent text-xs font-bold uppercase tracking-wider mb-2">Identify Your Search Blind Spots</p>
-            <h3 className="font-display text-2xl md:text-3xl font-bold text-white-soft">Claim Your Comprehensive Free SEO Audit</h3>
-            <p className="text-muted text-sm mt-1 max-w-xl">We analyze your site speed, crawl errors, backlink profile, and local rank tracking across Hyderabad at zero cost.</p>
+            <p className="text-accent text-base font-bold mb-2">Identify Your Search Blind Spots</p>
+            <h3 className="pg-h3">Claim Your Comprehensive Free SEO Audit</h3>
+            <p className="text-muted text-base mt-1 max-w-xl">We analyze your site speed, crawl errors, backlink profile, and local rank tracking across Hyderabad at zero cost.</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3 shrink-0">
             <a
               href="https://wa.me/917684865330"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-accent text-white-soft font-semibold text-sm hover:bg-[#e33420] transition-all"
+              className="pg-btn pg-btn-solid"
             >
               <MessageCircle size={16} /> WhatsApp Us
             </a>
             <a
               href="tel:+919951112341"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-bg border border-border-soft text-white-soft font-medium text-sm hover:border-accent transition-colors"
+              className="pg-btn pg-btn-line"
             >
               <Phone size={16} /> +91 99511 12341
             </a>
@@ -351,8 +327,8 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </div>
 
         {/* Section 6 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Content Strategy: Building Topical Authority
           </h2>
           <p className="mb-4">
@@ -364,8 +340,8 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 7 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Link Building: Earning Legitimate Trust Signals
           </h2>
           <p className="mb-4">
@@ -377,39 +353,39 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 8 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Our SEO Process Month by Month
           </h2>
           <p className="mb-6">
             Sustainable SEO is an engineering discipline requiring systematic progression. Here is what our partners experience across the first four months of engagement:
           </p>
           <div className="space-y-4">
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <span className="text-accent font-mono text-xs font-bold uppercase tracking-wider block mb-1">Month 1: Foundation & Technical Overhaul</span>
-              <h3 className="font-display text-lg font-bold text-white-soft mb-2">Technical Audit & Core Web Vitals</h3>
-              <p className="text-muted text-sm leading-relaxed">
+            <div className="pg-card">
+              <span className="text-accent text-base font-bold block mb-1">Month 1: Foundation & Technical Overhaul</span>
+              <h3 className="pg-h3">Technical Audit & Core Web Vitals</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Full site crawl, resolving 404 errors, fixing duplicate canonicals, configuring Google Search Console and GA4, establishing baseline rank tracking, and restructuring XML sitemaps and robots.txt.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <span className="text-accent font-mono text-xs font-bold uppercase tracking-wider block mb-1">Month 2: On-Page Architecture & Local Optimization</span>
-              <h3 className="font-display text-lg font-bold text-white-soft mb-2">Content Re-optimization & Local 3-Pack Setup</h3>
-              <p className="text-muted text-sm leading-relaxed">
+            <div className="pg-card">
+              <span className="text-accent text-base font-bold block mb-1">Month 2: On-Page Architecture & Local Optimization</span>
+              <h3 className="pg-h3">Content Re-optimization & Local 3-Pack Setup</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Rewriting page titles, meta descriptions, and header hierarchies for all primary service pages. Optimizing Google Business Profile, submitting verified directory citations, and embedding structured JSON-LD schemas.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <span className="text-accent font-mono text-xs font-bold uppercase tracking-wider block mb-1">Month 3: Content Expansion & Authority Building</span>
-              <h3 className="font-display text-lg font-bold text-white-soft mb-2">Topical Clusters & Editorial Outreach</h3>
-              <p className="text-muted text-sm leading-relaxed">
+            <div className="pg-card">
+              <span className="text-accent text-base font-bold block mb-1">Month 3: Content Expansion & Authority Building</span>
+              <h3 className="pg-h3">Topical Clusters & Editorial Outreach</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Publishing high-intent supporting articles, creating location-targeted landing pages, interlinking content clusters, and initiating targeted digital PR outreach for editorial backlinks.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <span className="text-accent font-mono text-xs font-bold uppercase tracking-wider block mb-1">Month 4+: Iteration & Conversion Optimization</span>
-              <h3 className="font-display text-lg font-bold text-white-soft mb-2">Rank Scaling & Lead Funnel Refinement</h3>
-              <p className="text-muted text-sm leading-relaxed">
+            <div className="pg-card">
+              <span className="text-accent text-base font-bold block mb-1">Month 4+: Iteration & Conversion Optimization</span>
+              <h3 className="pg-h3">Rank Scaling & Lead Funnel Refinement</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Analyzing Search Console impression data, expanding into secondary search variants, optimizing landing page conversion rates to capture higher enquiry volumes, and scaling backlink acquisition.
               </p>
             </div>
@@ -417,8 +393,8 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 9 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section">
+          <h2 className="pg-h2">
             Local SEO for Hyderabad Businesses Across Commercial Hubs
           </h2>
           <p className="mb-4">
@@ -427,21 +403,21 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
           <p className="mb-4">
             We engineer location-targeted signals across key commercial micro-markets:
           </p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 my-6 text-center text-xs font-medium">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 my-6 text-center text-base font-medium">
             {['Madhapur', 'Gachibowli', 'Hitech City', 'Kondapur', 'Kukatpally', 'Banjara Hills', 'Jubilee Hills', 'Secunderabad', 'Begumpet', 'Ameerpet'].map((locality, i) => (
-              <div key={i} className="p-3 rounded-lg bg-bg-secondary border border-border-soft text-white-soft/80">
+              <div key={i} className="pg-card">
                 {locality}
               </div>
             ))}
           </div>
-          <p className="text-muted text-sm">
+          <p className="text-muted text-base">
             By building authentic location pages, establishing local geo-tagged photo signals, and managing neighborhood citations, your business ranks when customers search with city-wide and locality-specific intent.
           </p>
         </section>
 
         {/* Section 10 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             How We Measure and Report
           </h2>
           <p className="mb-4">
@@ -459,8 +435,8 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 11 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section">
+          <h2 className="pg-h2">
             SEO Pricing in Hyderabad: Realistic Investment Expectations
           </h2>
           <p className="mb-4">
@@ -470,34 +446,34 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
             Realistic SEO in Hyderabad requires dedicated human hours from developers, writers, and technical strategists. Our pricing structures reflect real deliverable commitments:
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-4">
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-display text-lg font-bold text-white-soft mb-2">Local SEO Foundation</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹20,000 – ₹30,000 <span className="text-xs text-muted font-normal">/ month</span></p>
-              <p className="text-xs text-muted mb-4">Tailored for clinics, independent professionals, local consultants, and retail service outlets across Hyderabad.</p>
-              <ul className="text-xs space-y-2 text-white-soft/80">
+            <div className="pg-card">
+              <h3 className="pg-h3">Local SEO Foundation</h3>
+              <p className="text-2xl font-bold text-accent mb-3">₹20,000 – ₹30,000 <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-base text-muted mb-4">Tailored for clinics, independent professionals, local consultants, and retail service outlets across Hyderabad.</p>
+              <ul className="text-base space-y-2 text-white-soft">
                 <li>• Google Business Profile full management</li>
                 <li>• 15 targeted local search keywords</li>
                 <li>• Core technical site health maintenance</li>
                 <li>• Monthly progress review & reporting</li>
               </ul>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-accent/40 relative">
-              <span className="absolute -top-3 right-6 bg-accent text-white-soft text-[0.65rem] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Most Popular</span>
-              <h3 className="font-display text-lg font-bold text-white-soft mb-2">Commercial Growth</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹35,000 – ₹55,000 <span className="text-xs text-muted font-normal">/ month</span></p>
-              <p className="text-xs text-muted mb-4">Built for competitive businesses, B2B companies, real estate, and healthcare groups seeking city-wide dominance.</p>
-              <ul className="text-xs space-y-2 text-white-soft/80">
+            <div className="pg-card pg-card-pick relative">
+              <span className="pg-flag">Most Popular</span>
+              <h3 className="pg-h3">Commercial Growth</h3>
+              <p className="text-2xl font-bold text-accent mb-3">₹35,000 – ₹55,000 <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-base text-muted mb-4">Built for competitive businesses, B2B companies, real estate, and healthcare groups seeking city-wide dominance.</p>
+              <ul className="text-base space-y-2 text-white-soft">
                 <li>• 35–50 commercial keyword targets</li>
                 <li>• Ongoing technical schema & speed fixes</li>
                 <li>• 4 in-depth monthly content assets</li>
                 <li>• High-quality authoritative link outreach</li>
               </ul>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-display text-lg font-bold text-white-soft mb-2">Enterprise Market Leader</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹60,000 – ₹95,000+ <span className="text-xs text-muted font-normal">/ month</span></p>
-              <p className="text-xs text-muted mb-4">For large multi-location enterprises, regional institutes, and e-commerce portals scaling organic revenue nationally.</p>
-              <ul className="text-xs space-y-2 text-white-soft/80">
+            <div className="pg-card">
+              <h3 className="pg-h3">Enterprise Market Leader</h3>
+              <p className="text-2xl font-bold text-accent mb-3">₹60,000 – ₹95,000+ <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-base text-muted mb-4">For large multi-location enterprises, regional institutes, and e-commerce portals scaling organic revenue nationally.</p>
+              <ul className="text-base space-y-2 text-white-soft">
                 <li>• 100+ multi-cluster keyword strategies</li>
                 <li>• Comprehensive digital PR & editorial links</li>
                 <li>• Dedicated technical SEO engineer</li>
@@ -508,8 +484,8 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 12 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             How Long SEO Takes to Deliver Real ROI
           </h2>
           <p className="mb-4">
@@ -526,25 +502,25 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 13 */}
-        <section className="bg-bg-secondary/30 border border-border-soft p-8 rounded-3xl">
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-4 text-white-soft">
+        <section className="pg-section">
+          <h2 className="pg-h2">
             Claim Your Complimentary Hyderabad SEO Audit
           </h2>
           <p className="mb-6 text-muted">
             Before entering into any contract, allow us to prove our technical depth. Our senior search team will conduct a manual 25-point technical and competitive analysis of your website, showing you:
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8 text-sm">
-            <div className="p-4 rounded-xl bg-bg-secondary border border-border-soft">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8 text-base">
+            <div className="pg-card">
               <span className="text-accent font-bold block mb-1">01. Crawl Diagnostics</span>
-              <p className="text-muted text-xs">Exact technical indexing bugs, duplicate tags, and code-level speed bottlenecks.</p>
+              <p className="text-muted text-base">Exact technical indexing bugs, duplicate tags, and code-level speed bottlenecks.</p>
             </div>
-            <div className="p-4 rounded-xl bg-bg-secondary border border-border-soft">
+            <div className="pg-card">
               <span className="text-accent font-bold block mb-1">02. Competitor Gap Analysis</span>
-              <p className="text-muted text-xs">Keywords and content clusters your Hyderabad rivals are currently winning on.</p>
+              <p className="text-muted text-base">Keywords and content clusters your Hyderabad rivals are currently winning on.</p>
             </div>
-            <div className="p-4 rounded-xl bg-bg-secondary border border-border-soft">
+            <div className="pg-card">
               <span className="text-accent font-bold block mb-1">03. Actionable Roadmap</span>
-              <p className="text-muted text-xs">A sequenced list of prioritized fixes to immediately improve your search crawlability.</p>
+              <p className="text-muted text-base">A sequenced list of prioritized fixes to immediately improve your search crawlability.</p>
             </div>
           </div>
           <div className="flex flex-wrap gap-4">
@@ -552,13 +528,13 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
               href="https://wa.me/917684865330"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-accent text-white-soft font-semibold text-sm hover:bg-[#e33420] transition-all"
+              className="pg-btn pg-btn-solid"
             >
               <MessageCircle size={16} /> Request Audit on WhatsApp
             </a>
             <a
               href="tel:+919951112341"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-bg border border-border-soft text-white-soft font-medium text-sm hover:border-accent transition-colors"
+              className="pg-btn pg-btn-line"
             >
               <Phone size={16} /> +91 99511 12341
             </a>
@@ -566,19 +542,19 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 14: FAQs */}
-        <section id="faqs" className="pt-4">
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-8 text-white-soft">
+        <section id="faqs" className="pg-section">
+          <h2 className="pg-h2">
             Frequently Asked Questions
           </h2>
           <div className="space-y-4">
             {faqs.map((faq, index) => (
               <div 
                 key={index} 
-                className="border border-border-soft rounded-2xl bg-bg-secondary overflow-hidden transition-colors"
+                className="pg-faq"
               >
                 <button
                   onClick={() => toggleFaq(index)}
-                  className="w-full text-left p-6 flex items-center justify-between gap-4 font-display font-semibold text-lg text-white-soft hover:text-accent transition-colors"
+                  className="pg-faq-q"
                 >
                   <span>{faq.q}</span>
                   {openFaq === index ? (
@@ -588,7 +564,7 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
                   )}
                 </button>
                 {openFaq === index && (
-                  <div className="px-6 pb-6 text-muted text-sm leading-relaxed border-t border-border-soft/50 pt-4">
+                  <div className="pg-faq-a">
                     {faq.a}
                   </div>
                 )}
@@ -598,8 +574,8 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Internal Cross-Linking */}
-        <section className="pt-8 border-t border-border-soft">
-          <h2 className="font-display text-xl md:text-2xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section">
+          <h2 className="pg-h2">
             Explore Complementary Digital Solutions
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -607,17 +583,17 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
               <Link
                 key={idx}
                 to={service.path}
-                className="p-5 rounded-xl bg-bg-secondary border border-border-soft hover:border-accent/40 transition-all group flex flex-col justify-between"
+                className="pg-card pg-card-link flex flex-col justify-between"
                 onMouseEnter={handleMouseEnter}
                 onMouseLeave={handleMouseLeave}
               >
                 <div>
-                  <h3 className="font-display font-bold text-white-soft text-base mb-2 group-hover:text-accent transition-colors">
+                  <h3 className="pg-h3">
                     {service.title}
                   </h3>
-                  <p className="text-muted text-xs leading-relaxed mb-4">{service.desc}</p>
+                  <p className="text-muted text-base leading-relaxed mb-4">{service.desc}</p>
                 </div>
-                <span className="text-accent text-xs font-semibold inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                <span className="text-accent text-base font-semibold inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
                   Learn more <ArrowRight size={14} />
                 </span>
               </Link>
@@ -627,10 +603,9 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
       </main>
 
       {/* Final Bottom CTA */}
-      <section className="px-[5vw] max-w-5xl mx-auto mt-20">
-        <div className="bg-bg-secondary border border-border-soft p-10 md:p-14 rounded-[2.5rem] text-center relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
-          <h2 className="font-display text-[length:min(1.875rem,5.6vw)] md:text-4xl font-extrabold text-white-soft mb-4">
+      <section className="pg-end">
+        <div className="pg-cta pg-cta-end text-center">
+          <h2 className="pg-h2">
             Put Your Website at the Top of Google Search
           </h2>
           <p className="text-muted text-base max-w-2xl mx-auto mb-8 leading-relaxed">
@@ -641,7 +616,7 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
               href="https://wa.me/917684865330"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-accent text-white-soft font-semibold text-sm hover:bg-[#e33420] transition-all shadow-[0_0_30px_rgba(249,69,45,0.3)]"
+              className="pg-btn pg-btn-solid"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -649,7 +624,7 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
             </a>
             <a
               href="tel:+919951112341"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-bg-tertiary border border-border-soft text-white-soft font-medium text-sm hover:border-accent transition-colors"
+              className="pg-btn pg-btn-line"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -657,7 +632,7 @@ export default function SeoServicesHyderabadPage({ handleMouseEnter, handleMouse
             </a>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-transparent border border-border-soft text-muted hover:text-white-soft hover:border-white-soft/40 transition-colors text-sm"
+              className="pg-btn pg-btn-line"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >

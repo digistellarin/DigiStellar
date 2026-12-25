@@ -1,28 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO.tsx';
-import { 
-  CheckCircle2, 
-  ChevronDown, 
-  ChevronUp, 
-  ArrowRight, 
-  Phone, 
-  MessageCircle, 
-  Sparkles, 
-  Search, 
-  Clock, 
-  MapPin, 
-  Target, 
-  TrendingUp, 
-  ShieldAlert, 
-  Sliders, 
-  BarChart3, 
-  DollarSign, 
-  Layers, 
-  Eye, 
-  Zap, 
-  FileCheck 
-} from 'lucide-react';
+import { CheckCircle2, ChevronDown, ChevronUp, ArrowRight, Phone, MessageCircle, Search, Clock, MapPin } from 'lucide-react';
 
 interface PageProps {
   handleMouseEnter?: () => void;
@@ -145,7 +124,7 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
   ];
 
   const cityLinks = [
-    { name: 'Hyderabad (Spoke Page)', path: '/google-ads-agency-in-hyderabad' },
+    { name: 'Hyderabad', path: '/google-ads-management-hyderabad' },
     { name: 'Bangalore', path: '/contact' },
     { name: 'Mumbai', path: '/contact' },
     { name: 'Delhi NCR', path: '/contact' },
@@ -158,7 +137,7 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
   ];
 
   return (
-    <main className="min-h-screen bg-bg text-white-soft pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto selection:bg-accent selection:text-white">
+    <main className="pg pg-coral">
       <SEO
         title="Google Ads Management Services | Digistellar"
         description="Google Ads management that stops wasted spend and delivers qualified leads. Search, Display, Remarketing and Performance Max campaigns for businesses across India and worldwide."
@@ -167,32 +146,29 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       />
 
       {/* Header & Meta Info */}
-      <header className="mb-12 border-b border-border-soft pb-8">
+      <header className="pg-hero">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/25 text-accent text-xs font-semibold tracking-wide uppercase">
-            <Target size={13} /> High-Intent PPC Advertising
-          </div>
-          <div className="flex items-center gap-2 text-xs text-muted">
+          <div className="flex items-center gap-2 text-base text-muted">
             <Clock size={14} />
             <span>Last updated: September 2026</span>
           </div>
         </div>
 
-        <h1 className="font-display text-[length:min(1.875rem,8.2vw)] sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] mb-6 text-white-soft">
+        <h1 className="pg-title">
           Google Ads Management Services
         </h1>
 
         {/* 40-60 Word Direct Answer Block */}
-        <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft/80 shadow-inner max-w-4xl">
-          <p className="text-base sm:text-lg text-white-soft/95 leading-relaxed font-normal">
+        <div className="pg-lead">
+          <p className="text-base sm:text-lg text-white-soft leading-relaxed font-normal">
             Google Ads management encompasses precision keyword targeting, rigorous negative match structuring, dedicated landing page conversion rate optimization, and automated bidding management. Digistellar eliminates wasted ad spend and connects your business with active commercial buyers searching on Google, delivering measurable returns for clients across India and worldwide.
           </p>
         </div>
       </header>
 
       {/* SECTION 1: Why most Google Ads campaigns waste money */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Why Most Google Ads Campaigns Waste Money
         </h2>
         <div className="space-y-4 text-muted text-base sm:text-[1.05rem] leading-relaxed max-w-4xl">
@@ -209,8 +185,8 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       </section>
 
       {/* SECTION 2: What our management includes */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           What Our Google Ads Management Includes
         </h2>
         <p className="text-muted text-base leading-relaxed mb-8 max-w-4xl">
@@ -218,50 +194,44 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <Search size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Search Intent Architecture</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Search Intent Architecture</h3>
+            <p className="text-base text-muted leading-relaxed">
               Granular ad group segmentation using exact and phrase match types targeting strictly commercial, high-intent buyer searches.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <ShieldAlert size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Negative Keyword Library</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Negative Keyword Library</h3>
+            <p className="text-base text-muted leading-relaxed">
               Exhaustive universal and campaign-level negative keyword lists preventing wasted clicks on job seekers, student research, and bargain hunters.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <Zap size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Landing Page Optimization</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Landing Page Optimization</h3>
+            <p className="text-base text-muted leading-relaxed">
               Dedicated, friction-free landing page consultation and A/B split testing to increase visitor-to-lead conversion rates and lower CPA.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <Eye size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Remarketing & Display</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Remarketing & Display</h3>
+            <p className="text-base text-muted leading-relaxed">
               Dynamic retargeting banners reminding past website visitors of your solutions as they browse trusted media publications and YouTube.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <Layers size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Performance Max (PMax)</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Performance Max (PMax)</h3>
+            <p className="text-base text-muted leading-relaxed">
               Precision asset groups, customer audience signals, and brand exclusion parameters to scale conversions across YouTube, Discover, and Maps.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <BarChart3 size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Server-Side Tracking</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Server-Side Tracking</h3>
+            <p className="text-base text-muted leading-relaxed">
               Google Tag Manager, GA4 event validation, offline conversion imports, and enhanced conversion tracking for 100% data integrity.
             </p>
           </div>
@@ -269,8 +239,8 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       </section>
 
       {/* SECTION 3: Search campaigns */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Search Campaigns: Capturing High-Intent Demand
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -284,8 +254,8 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       </section>
 
       {/* SECTION 4: Negative keywords */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Negative Keywords: The Ultimate Budget Protection
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -299,8 +269,8 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       </section>
 
       {/* SECTION 5: Landing page optimization */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Landing Page Optimization and Quality Score Engineering
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -314,8 +284,8 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       </section>
 
       {/* SECTION 6: Remarketing campaigns */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Remarketing Campaigns: Re-Engaging High-Value Visitors
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -329,9 +299,9 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       </section>
 
       {/* MID-PAGE CTA */}
-      <section className="my-16 p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-bg-secondary to-bg-tertiary border border-border-soft relative overflow-hidden">
+      <section className="pg-cta pg-cta-ink">
         <div className="relative z-10 max-w-3xl">
-          <h3 className="font-display text-2xl sm:text-3xl font-bold mb-4 text-white-soft">
+          <h3 className="pg-h3">
             Get a Free Google Ads Account Audit
           </h3>
           <p className="text-muted text-base sm:text-lg mb-8 leading-relaxed">
@@ -342,7 +312,7 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
               href="https://wa.me/917684865330"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-accent text-white font-semibold text-sm hover:bg-accent-hover transition-all shadow-lg shadow-accent/20"
+              className="pg-btn pg-btn-solid"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -350,7 +320,7 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
             </a>
             <a
               href="tel:+919951112341"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-bg border border-border-soft hover:border-accent text-white-soft font-semibold text-sm transition-all"
+              className="pg-btn pg-btn-line"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -361,8 +331,8 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       </section>
 
       {/* SECTION 7: Performance Max campaigns */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Performance Max (PMax) Campaigns Done Right
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -376,8 +346,8 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       </section>
 
       {/* SECTION 8: Campaign structure */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Granular Campaign Structuring for Maximum Control
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -385,34 +355,34 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
             We never lump all services into one giant campaign. Our account architecture separates campaigns by commercial intent, geographic market, and margin profile:
           </p>
           <ul className="space-y-2 pt-2">
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> <strong>High-Intent Commercial Search:</strong> Exact/phrase keywords representing urgent customer needs.</li>
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> <strong>Brand Protection:</strong> Safeguarding your company name against competitors bidding on your brand.</li>
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> <strong>Competitor Conquesting:</strong> Carefully targeted campaigns presenting your advantages when buyers search alternatives.</li>
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> <strong>Remarketing:</strong> Re-engaging past visitors who left the site without converting.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> <strong>High-Intent Commercial Search:</strong> Exact/phrase keywords representing urgent customer needs.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> <strong>Brand Protection:</strong> Safeguarding your company name against competitors bidding on your brand.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> <strong>Competitor Conquesting:</strong> Carefully targeted campaigns presenting your advantages when buyers search alternatives.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> <strong>Remarketing:</strong> Re-engaging past visitors who left the site without converting.</li>
           </ul>
         </div>
       </section>
 
       {/* SECTION 9: Search vs Display vs Performance Max Comparison Table */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           Campaign Types: Search vs Display vs Performance Max
         </h2>
         <p className="text-muted text-base leading-relaxed mb-8 max-w-4xl">
           Compare the primary campaign mechanisms to determine how your marketing budget should be allocated:
         </p>
 
-        <div className="overflow-x-auto rounded-2xl border border-border-soft bg-bg-secondary">
+        <div className="pg-table">
           <table className="w-full text-left border-collapse min-w-[640px]">
             <thead>
-              <tr className="border-b border-border-soft bg-bg-tertiary/70 text-xs font-bold uppercase tracking-wider text-muted">
+              <tr className="border-b border-white-soft text-base font-bold text-muted">
                 <th className="p-4 sm:p-5">Campaign Format</th>
                 <th className="p-4 sm:p-5 text-accent">Search Ads</th>
                 <th className="p-4 sm:p-5">Display Network</th>
                 <th className="p-4 sm:p-5">Performance Max</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-border-soft/60 text-sm text-muted">
+            <tbody className="divide-y divide-border-soft/60 text-base text-muted">
               <tr>
                 <td className="p-4 sm:p-5 font-semibold text-white-soft">Primary Buyer Intent</td>
                 <td className="p-4 sm:p-5 text-white-soft">Very High (Actively searching to purchase)</td>
@@ -443,8 +413,8 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       </section>
 
       {/* SECTION 10: Our optimization cadence */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Our Weekly and Monthly Optimization Cadence
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -452,18 +422,18 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
             Campaign performance decays if left unattended. We execute a disciplined management routine:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-            <div className="p-5 rounded-xl bg-bg-secondary border border-border-soft">
+            <div className="pg-card">
               <p className="font-bold text-white-soft text-base mb-2">Weekly Actions</p>
-              <ul className="text-xs text-muted space-y-1.5">
+              <ul className="text-base text-muted space-y-1.5">
                 <li>• Search term query audit & negative keyword additions</li>
                 <li>• Bid strategy adjustment & device bid modifier tuning</li>
                 <li>• Ad copy split testing & headline rotation</li>
                 <li>• Anomaly detection to stop sudden click surges</li>
               </ul>
             </div>
-            <div className="p-5 rounded-xl bg-bg-secondary border border-border-soft">
+            <div className="pg-card">
               <p className="font-bold text-white-soft text-base mb-2">Monthly Actions</p>
-              <ul className="text-xs text-muted space-y-1.5">
+              <ul className="text-base text-muted space-y-1.5">
                 <li>• Comprehensive search impression share evaluation</li>
                 <li>• Competitor auction insights breakdown</li>
                 <li>• Landing page conversion rate optimization review</li>
@@ -475,8 +445,8 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       </section>
 
       {/* SECTION 11: Tracking and attribution */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Conversion Tracking and Closed-Loop Attribution
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -484,17 +454,17 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
             Without accurate conversion tracking, running Google Ads is gambling. We implement rigorous tracking mechanisms using Google Tag Manager and GA4:
           </p>
           <ul className="space-y-2 pt-2">
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> Tracking phone calls generated from ad call assets and website call triggers.</li>
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> WhatsApp chat click event triggers passing unique UTM campaign parameters.</li>
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> Contact form submissions and appointment bookings registered as primary conversions.</li>
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> Enhanced conversions passing hashed user data to restore visibility post-cookie restrictions.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> Tracking phone calls generated from ad call assets and website call triggers.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> WhatsApp chat click event triggers passing unique UTM campaign parameters.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> Contact form submissions and appointment bookings registered as primary conversions.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> Enhanced conversions passing hashed user data to restore visibility post-cookie restrictions.</li>
           </ul>
         </div>
       </section>
 
       {/* SECTION 12: Where we work */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Where We Work: Serving Clients Across India and Worldwide
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -506,48 +476,48 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
               <Link
                 key={idx}
                 to={city.path}
-                className="px-3.5 py-1.5 rounded-lg bg-bg-secondary border border-border-soft hover:border-accent hover:text-accent transition-all text-xs font-medium text-white-soft/80 inline-flex items-center gap-1.5"
+                className="pg-chip"
               >
                 <MapPin size={12} className="text-accent" />
                 {city.name}
               </Link>
             ))}
           </div>
-          <p className="pt-2 text-sm">
+          <p className="pt-2 text-base">
             We also manage PPC campaigns targeting buyers in the United States, UK, UAE, Canada, and Australia, handling international bidding currencies and timezone-specific dayparting.
           </p>
         </div>
       </section>
 
       {/* SECTION 13: Management fees */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           Transparent Google Ads Management Fees
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <h3 className="font-display text-lg font-bold text-white-soft mb-1">Starter PPC Campaign</h3>
-            <p className="text-2xl font-extrabold text-accent mb-3">₹15,000 – ₹25,000<span className="text-xs text-muted font-normal"> /mo</span></p>
-            <p className="text-xs text-muted leading-relaxed mb-4">
+          <div className="pg-card">
+            <h3 className="pg-h3">Starter PPC Campaign</h3>
+            <p className="text-2xl font-extrabold text-accent mb-3">₹15,000 – ₹25,000<span className="text-base text-muted font-normal"> /mo</span></p>
+            <p className="text-base text-muted leading-relaxed mb-4">
               For local service providers with monthly ad spend up to ₹1,00,000. Covers targeted Google Search campaigns and conversion setup.
             </p>
-            <ul className="text-xs text-muted space-y-2">
+            <ul className="text-base text-muted space-y-2">
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Google Search Campaigns</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Pre-built Negative Keyword List</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Call & Form Conversion Tracking</li>
             </ul>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-accent/40 relative">
-            <div className="absolute -top-3 right-4 px-2.5 py-0.5 rounded-full bg-accent text-[0.65rem] font-bold uppercase tracking-wider text-white">
+          <div className="pg-card pg-card-pick relative">
+            <div className="pg-flag">
               Most Popular
             </div>
-            <h3 className="font-display text-lg font-bold text-white-soft mb-1">Growth & Remarketing</h3>
-            <p className="text-2xl font-extrabold text-accent mb-3">₹35,000 – ₹50,000<span className="text-xs text-muted font-normal"> /mo</span></p>
-            <p className="text-xs text-muted leading-relaxed mb-4">
+            <h3 className="pg-h3">Growth & Remarketing</h3>
+            <p className="text-2xl font-extrabold text-accent mb-3">₹35,000 – ₹50,000<span className="text-base text-muted font-normal"> /mo</span></p>
+            <p className="text-base text-muted leading-relaxed mb-4">
               For expanding businesses with monthly ad spend between ₹1,00,000 and ₹3,00,000. Includes remarketing and landing page CRO.
             </p>
-            <ul className="text-xs text-muted space-y-2">
+            <ul className="text-base text-muted space-y-2">
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Multi-Campaign Search & PMax</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Dynamic Display Remarketing</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Landing Page A/B Testing</li>
@@ -555,13 +525,13 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
             </ul>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <h3 className="font-display text-lg font-bold text-white-soft mb-1">Enterprise Scale</h3>
-            <p className="text-2xl font-extrabold text-accent mb-3">12% – 15%<span className="text-xs text-muted font-normal"> of spend</span></p>
-            <p className="text-xs text-muted leading-relaxed mb-4">
+          <div className="pg-card">
+            <h3 className="pg-h3">Enterprise Scale</h3>
+            <p className="text-2xl font-extrabold text-accent mb-3">12% – 15%<span className="text-base text-muted font-normal"> of spend</span></p>
+            <p className="text-base text-muted leading-relaxed mb-4">
               For high-volume accounts spending ₹3,00,000+ monthly. Dedicated senior media buyer, custom reporting, and offline conversion sync.
             </p>
-            <ul className="text-xs text-muted space-y-2">
+            <ul className="text-base text-muted space-y-2">
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Full Omnichannel Campaign Suite</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> CRM Offline Conversion Sync</li>
               <li className="flex items-center gap-2"><CheckCircle2 size={13} className="text-accent" /> Dedicated PPC Lead Strategist</li>
@@ -571,11 +541,11 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       </section>
 
       {/* SECTION 14: Free account audit */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Claim Your Free, In-Depth Google Ads Audit
         </h2>
-        <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl bg-bg-secondary/70 p-6 sm:p-8 rounded-2xl border border-border-soft">
+        <div className="pg-card max-w-4xl space-y-4">
           <p>
             Are your current campaigns delivering high click costs with few closed sales? We offer a confidential, manual audit of your active Google Ads account.
           </p>
@@ -585,7 +555,7 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
           <div className="pt-2">
             <button
               onClick={() => openContactModal?.('Free Google Ads Audit')}
-              className="px-6 py-3 rounded-xl bg-accent text-white font-semibold text-sm hover:bg-accent-hover transition-all inline-flex items-center gap-2"
+              className="pg-btn pg-btn-solid"
             >
               Request Confidential PPC Audit <ArrowRight size={16} />
             </button>
@@ -594,8 +564,8 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       </section>
 
       {/* SECTION 15: Frequently Asked Questions */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           Frequently Asked Questions About Google Ads Management
         </h2>
         <div className="space-y-4 max-w-4xl">
@@ -629,22 +599,22 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
           ].map((faq, i) => (
             <div
               key={i}
-              className="rounded-2xl bg-bg-secondary border border-border-soft overflow-hidden transition-colors"
+              className="pg-faq"
             >
               <button
                 type="button"
                 onClick={() => toggleFaq(i)}
-                className="w-full text-left p-5 sm:p-6 flex items-center justify-between gap-4 font-semibold text-white-soft hover:text-accent transition-colors"
+                className="pg-faq-q"
               >
                 <span className="text-base sm:text-lg">{faq.q}</span>
                 {openFaq === i ? <ChevronUp size={18} className="text-accent shrink-0" /> : <ChevronDown size={18} className="text-muted shrink-0" />}
               </button>
               {openFaq === i && (
-                <div className="px-5 sm:px-6 pb-6 text-sm sm:text-base text-muted leading-relaxed border-t border-border-soft/60 pt-4">
+                <div className="pg-faq-a">
                   <p>{faq.a}</p>
                   {faq.link && (
                     <div className="mt-3">
-                      <Link to={faq.link.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-sm">
+                      <Link to={faq.link.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-base">
                         <span>{faq.link.text}</span>
                         <ArrowRight size={13} />
                       </Link>
@@ -657,16 +627,15 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
         </div>
 
         {/* Google Ads Case Studies Linkage */}
-        <div className="mt-8 p-6 rounded-2xl bg-bg-secondary border border-border-soft max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="pg-card mt-8 max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
-            <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Conversion Proof</div>
-            <div className="text-sm font-semibold text-white-soft">
+            <div className="text-base font-semibold text-white-soft">
               See how conversion landing pages convert for <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic</Link> and high-throughput systems like <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Quick Bite</Link>.
             </div>
           </div>
           <Link
             to="/portfolio"
-            className="px-4 py-2 rounded-xl text-xs font-semibold bg-bg border border-border-soft text-white-soft hover:border-accent transition-all shrink-0"
+            className="pg-btn pg-btn-line shrink-0"
           >
             Explore Case Studies →
           </Link>
@@ -674,8 +643,8 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
       </section>
 
       {/* Cross-Service Hub Navigation */}
-      <section className="mb-16 pt-8 border-t border-border-soft">
-        <h3 className="font-display text-xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h3 className="pg-h3">
           Explore Other Core Disciplines
         </h3>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -683,21 +652,21 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
             <Link
               key={idx}
               to={srv.path}
-              className="p-5 rounded-xl bg-bg-secondary/70 border border-border-soft hover:border-accent hover:bg-bg-secondary transition-all group"
+              className="pg-card pg-card-link"
             >
-              <h4 className="font-display font-bold text-white-soft group-hover:text-accent flex items-center justify-between text-base mb-1.5 transition-colors">
+              <h4 className="pg-h3 flex items-center justify-between">
                 <span>{srv.name}</span>
                 <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </h4>
-              <p className="text-xs text-muted leading-relaxed">{srv.desc}</p>
+              <p className="text-base text-muted leading-relaxed">{srv.desc}</p>
             </Link>
           ))}
         </div>
       </section>
 
       {/* FINAL END-OF-PAGE CTA */}
-      <footer className="p-8 sm:p-12 rounded-3xl bg-bg-secondary border border-border-soft text-center max-w-4xl mx-auto">
-        <h2 className="font-display text-[length:min(1.5rem,7vw)] sm:text-4xl font-extrabold mb-4 text-white-soft">
+      <footer className="pg-cta pg-cta-end text-center">
+        <h2 className="pg-h2">
           Start Capturing High-Intent Buyers on Google
         </h2>
         <p className="text-muted text-base sm:text-lg mb-8 max-w-2xl mx-auto leading-relaxed">
@@ -708,7 +677,7 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
             href="https://wa.me/917684865330"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-accent text-white font-bold text-sm hover:bg-accent-hover transition-all shadow-xl shadow-accent/25"
+            className="pg-btn pg-btn-solid"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
@@ -716,14 +685,14 @@ export default function GoogleAdsHubPage({ handleMouseEnter, handleMouseLeave, o
           </a>
           <a
             href="tel:+919951112341"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-bg border border-border-soft hover:border-accent text-white font-semibold text-sm transition-all"
+            className="pg-btn pg-btn-line"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
             <Phone size={18} /> Call +91 99511 12341
           </a>
         </div>
-        <p className="text-xs text-muted mt-6">
+        <p className="text-base text-muted mt-6">
           Office in Hyderabad, Telangana • Managing High-ROI Google Ads Accounts Across India & Worldwide
         </p>
       </footer>

@@ -1,30 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO.tsx';
-import { 
-  CheckCircle2, 
-  ChevronDown, 
-  ChevronUp, 
-  ArrowRight, 
-  Phone, 
-  MessageCircle, 
-  Sparkles, 
-  Layout, 
-  Zap, 
-  ShieldCheck, 
-  Smartphone, 
-  Clock, 
-  MapPin, 
-  Code2, 
-  ShoppingBag, 
-  RefreshCw, 
-  Layers, 
-  Search, 
-  Server, 
-  Headphones,
-  ExternalLink,
-  Globe 
-} from 'lucide-react';
+import { CheckCircle2, ChevronDown, ChevronUp, ArrowRight, Phone, MessageCircle, Clock, MapPin, Server, ExternalLink } from 'lucide-react';
 
 interface PageProps {
   handleMouseEnter?: () => void;
@@ -147,7 +124,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
   ];
 
   const cityLinks = [
-    { name: 'Hyderabad (Spoke Page)', path: '/website-design-company-in-hyderabad' },
+    { name: 'Hyderabad', path: '/website-design-company-in-hyderabad' },
     { name: 'Bangalore', path: '/contact' },
     { name: 'Mumbai', path: '/contact' },
     { name: 'Delhi NCR', path: '/contact' },
@@ -160,7 +137,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
   ];
 
   return (
-    <main className="min-h-screen bg-bg text-white-soft pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto selection:bg-accent selection:text-white">
+    <main className="pg pg-sun">
       <SEO
         title="Website Design & Development Services | Digistellar"
         description="Fast, mobile-friendly, SEO-ready websites built to convert visitors into customers. Business sites, e-commerce and redesigns. Packages from ₹25,000. Clients across India and worldwide."
@@ -169,32 +146,29 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       />
 
       {/* Header & Meta Info */}
-      <header className="mb-12 border-b border-border-soft pb-8">
+      <header className="pg-hero">
         <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/25 text-accent text-xs font-semibold tracking-wide uppercase">
-            <Layout size={13} /> High-Performance Web Engineering
-          </div>
-          <div className="flex items-center gap-2 text-xs text-muted">
+          <div className="flex items-center gap-2 text-base text-muted">
             <Clock size={14} />
             <span>Last updated: September 2026</span>
           </div>
         </div>
 
-        <h1 className="font-display text-[length:min(1.875rem,8.2vw)] sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] mb-6 text-white-soft">
+        <h1 className="pg-title">
           Website Design and Development Services
         </h1>
 
         {/* 40-60 Word Direct Answer Block */}
-        <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft/80 shadow-inner max-w-4xl">
-          <p className="text-base sm:text-lg text-white-soft/95 leading-relaxed font-normal">
+        <div className="pg-lead">
+          <p className="text-base sm:text-lg text-white-soft leading-relaxed font-normal">
             Website design and development services involve creating responsive, fast-loading, and conversion-optimized websites engineered to turn casual visitors into paying customers. At Digistellar, we build SEO-ready corporate websites, e-commerce stores, and custom web applications that combine modern aesthetic design with robust technical architecture, serving clients across India and worldwide.
           </p>
         </div>
       </header>
 
       {/* SECTION 1: Websites that do more than look good */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Websites That Do More Than Look Good: Building Conversion Engines
         </h2>
         <div className="space-y-4 text-muted text-base sm:text-[1.05rem] leading-relaxed max-w-4xl">
@@ -208,8 +182,8 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* SECTION 2: What is included in every website */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           What Is Included in Every Website We Build
         </h2>
         <p className="text-muted text-base leading-relaxed mb-8 max-w-4xl">
@@ -217,50 +191,44 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <Smartphone size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">100% Mobile Responsive</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">100% Mobile Responsive</h3>
+            <p className="text-base text-muted leading-relaxed">
               Tailored viewport layouts specifically optimized for mobile phones, tablets, laptops, and ultra-wide desktop monitors.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <Zap size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Sub-Second Load Times</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Sub-Second Load Times</h3>
+            <p className="text-base text-muted leading-relaxed">
               Clean code architectures, modern image compression (WebP/AVIF), and optimized bundle sizes passing Google Core Web Vitals.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <Search size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">SEO-Ready Infrastructure</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">SEO-Ready Infrastructure</h3>
+            <p className="text-base text-muted leading-relaxed">
               Structured JSON-LD schemas, automated XML sitemaps, semantic H1-H3 tagging, Open Graph tags, and robots.txt pre-configured.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <ShieldCheck size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">SSL & Security Hardening</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">SSL & Security Hardening</h3>
+            <p className="text-base text-muted leading-relaxed">
               HTTPS encryption, security headers, form anti-spam protection (honeypot/reCAPTCHA), and clean sanitize routines.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <MessageCircle size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Direct Lead Capture</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">Direct Lead Capture</h3>
+            <p className="text-base text-muted leading-relaxed">
               One-click WhatsApp chat triggers, click-to-call buttons, validated enquiry forms, and automated email notifications.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-            <Code2 size={22} className="text-accent mb-4" />
-            <h3 className="font-display text-xl font-bold mb-2 text-white-soft">100% Code Ownership</h3>
-            <p className="text-sm text-muted leading-relaxed">
+          <div className="pg-card">
+            <h3 className="pg-h3">100% Code Ownership</h3>
+            <p className="text-base text-muted leading-relaxed">
               You receive full intellectual property ownership, source files, and repository access upon project completion with zero vendor lock-in.
             </p>
           </div>
@@ -268,8 +236,8 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* SECTION 3: Responsive, mobile-first design */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Responsive, Mobile-First Design
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -283,8 +251,8 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* SECTION 4: Built for speed */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Built for Speed and Core Web Vitals
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -298,8 +266,8 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* SECTION 5: SEO-ready from day one */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           SEO-Ready from Day One
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -313,8 +281,8 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* SECTION 6: Content management */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Effortless Content Management (CMS)
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -328,8 +296,8 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* SECTION 7: E-commerce development */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           E-Commerce Development Built for Transactions
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -343,9 +311,9 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* MID-PAGE CTA */}
-      <section className="my-16 p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-bg-secondary to-bg-tertiary border border-border-soft relative overflow-hidden">
+      <section className="pg-cta pg-cta-ink">
         <div className="relative z-10 max-w-3xl">
-          <h3 className="font-display text-2xl sm:text-3xl font-bold mb-4 text-white-soft">
+          <h3 className="pg-h3">
             Need a Modern, High-Converting Website?
           </h3>
           <p className="text-muted text-base sm:text-lg mb-8 leading-relaxed">
@@ -356,7 +324,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
               href="https://wa.me/917684865330"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-accent text-white font-semibold text-sm hover:bg-accent-hover transition-all shadow-lg shadow-accent/20"
+              className="pg-btn pg-btn-solid"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -364,7 +332,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
             </a>
             <a
               href="tel:+919951112341"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-bg border border-border-soft hover:border-accent text-white-soft font-semibold text-sm transition-all"
+              className="pg-btn pg-btn-line"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -375,8 +343,8 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* SECTION 8: Website redesign and migration */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Website Redesign and Seamless Migration
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -390,47 +358,47 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* SECTION 9: Our design and build process */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Our Design and Build Process: From Wireframe to Launch
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
+          <div className="pg-card">
             <div className="flex items-center gap-3 mb-3">
-              <span className="w-8 h-8 rounded-full bg-accent/20 text-accent font-bold text-sm flex items-center justify-center">1</span>
-              <h3 className="font-display text-lg font-bold text-white-soft">Discovery & Information Architecture</h3>
+              <span className="w-8 h-8 rounded-full bg-accent text-white font-bold text-base flex items-center justify-center">1</span>
+              <h3 className="pg-h3">Discovery & Information Architecture</h3>
             </div>
-            <p className="text-sm text-muted leading-relaxed">
+            <p className="text-base text-muted leading-relaxed">
               We define page sitemaps, user buyer journeys, commercial conversion goals, and content requirements before writing a single line of code.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
+          <div className="pg-card">
             <div className="flex items-center gap-3 mb-3">
-              <span className="w-8 h-8 rounded-full bg-accent/20 text-accent font-bold text-sm flex items-center justify-center">2</span>
-              <h3 className="font-display text-lg font-bold text-white-soft">UI/UX Wireframing & Design</h3>
+              <span className="w-8 h-8 rounded-full bg-accent text-white font-bold text-base flex items-center justify-center">2</span>
+              <h3 className="pg-h3">UI/UX Wireframing & Design</h3>
             </div>
-            <p className="text-sm text-muted leading-relaxed">
+            <p className="text-base text-muted leading-relaxed">
               We craft high-fidelity desktop and mobile layouts showcasing color palettes, typography, button treatments, and interactive states for your approval.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
+          <div className="pg-card">
             <div className="flex items-center gap-3 mb-3">
-              <span className="w-8 h-8 rounded-full bg-accent/20 text-accent font-bold text-sm flex items-center justify-center">3</span>
-              <h3 className="font-display text-lg font-bold text-white-soft">Frontend Engineering & Integration</h3>
+              <span className="w-8 h-8 rounded-full bg-accent text-white font-bold text-base flex items-center justify-center">3</span>
+              <h3 className="pg-h3">Frontend Engineering & Integration</h3>
             </div>
-            <p className="text-sm text-muted leading-relaxed">
+            <p className="text-base text-muted leading-relaxed">
               We code the validated designs into ultra-fast, responsive web interfaces, hooking up contact forms, tracking pixels, and schema data.
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
+          <div className="pg-card">
             <div className="flex items-center gap-3 mb-3">
-              <span className="w-8 h-8 rounded-full bg-accent/20 text-accent font-bold text-sm flex items-center justify-center">4</span>
-              <h3 className="font-display text-lg font-bold text-white-soft">Cross-Browser QA & Deployment</h3>
+              <span className="w-8 h-8 rounded-full bg-accent text-white font-bold text-base flex items-center justify-center">4</span>
+              <h3 className="pg-h3">Cross-Browser QA & Deployment</h3>
             </div>
-            <p className="text-sm text-muted leading-relaxed">
+            <p className="text-base text-muted leading-relaxed">
               Rigorous testing across Safari, Chrome, Edge, iOS, and Android viewports, speed benchmarking, SSL setup, and seamless production launch.
             </p>
           </div>
@@ -438,8 +406,8 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* SECTION 10: Technologies we use */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           Modern Technologies We Use
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -453,9 +421,9 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
               { name: 'Next.js & Node', desc: 'Server-side rendering & robust APIs' },
               { name: 'Cloud Edge Hosting', desc: 'Vercel, AWS & Cloudflare CDNs' }
             ].map((tech, i) => (
-              <div key={i} className="p-4 rounded-xl bg-bg-secondary border border-border-soft text-center">
-                <p className="font-bold text-white-soft text-sm mb-1">{tech.name}</p>
-                <p className="text-xs text-muted">{tech.desc}</p>
+              <div key={i} className="pg-card text-center">
+                <p className="font-bold text-white-soft text-base mb-1">{tech.name}</p>
+                <p className="text-base text-muted">{tech.desc}</p>
               </div>
             ))}
           </div>
@@ -463,11 +431,11 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* SECTION 10B: Featured Client Projects & Architectural Case Studies */}
-      <section className="mb-16">
+      <section className="pg-section">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Verified Real-World Execution</p>
-            <h2 className="font-display text-2xl sm:text-3xl font-bold text-white-soft">
+            <p className="text-base font-semibold text-accent mb-2">Verified Real-World Execution</p>
+            <h2 className="pg-h2">
               Featured Web Engineering Case Studies
             </h2>
           </div>
@@ -475,7 +443,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
             to="/portfolio"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
-            className="inline-flex items-center gap-2 text-sm font-semibold text-accent hover:underline shrink-0"
+            className="inline-flex items-center gap-2 text-base font-semibold text-accent hover:underline shrink-0"
           >
             <span>View All Projects</span>
             <ArrowRight size={15} />
@@ -500,7 +468,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
               desc: 'Corporate pharmaceutical platform featuring organized therapeutic catalog schemas and institutional procurement inquiry funnels.',
               stack: 'Next.js · React · Tailwind CSS · SSR',
               liveUrl: 'https://www.reymedic.com/',
-              imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20230047.png'
+              imageUrl: '/images/home/reymedic.webp'
             },
             {
               slug: 'websynix',
@@ -509,7 +477,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
               desc: 'Modern digital consultancy website engineered for rapid initial paint, high conversion fidelity, and interactive case studies.',
               stack: 'Next.js · Tailwind CSS · Motion',
               liveUrl: 'https://www.webscynix.com/',
-              imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20230125.png'
+              imageUrl: '/images/home/websynix.webp'
             },
             {
               slug: 'satyanarayan-group-of-institutions',
@@ -518,7 +486,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
               desc: 'Higher education portal with custom admin controls allowing non-technical campus staff to publish examination circulars autonomously.',
               stack: 'React · Vite · TypeScript · Custom CMS',
               liveUrl: 'https://www.satyanarayancollege.in/',
-              imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225721.png'
+              imageUrl: '/images/home/satyanarayan.webp'
             },
             {
               slug: 'rapid-care-pharma',
@@ -527,12 +495,12 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
               desc: 'Therapeutic pharmaceutical website built for clean formulation discovery and direct commercial stockist inquiry routing.',
               stack: 'React · Vite · Tailwind CSS',
               liveUrl: 'https://rapidcarepharma.com/',
-              imageUrl: 'https://ik.imagekit.io/sravanth/Screenshot%202026-09-05%20225845.png'
+              imageUrl: '/images/home/rapid-care.webp'
             }
           ].map((item) => (
             <div
               key={item.slug}
-              className="bg-bg-secondary border border-border-soft rounded-2xl overflow-hidden flex flex-col justify-between hover:border-accent/50 transition-all group"
+              className="pg-card pg-card-media flex flex-col justify-between"
             >
               <div>
                 <div className="relative aspect-[16/10] bg-bg-tertiary overflow-hidden border-b border-border-soft">
@@ -544,7 +512,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
                     className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute top-2.5 left-2.5">
-                    <span className="text-[10px] uppercase tracking-wider font-semibold text-accent bg-bg/90 backdrop-blur-md px-2.5 py-0.5 rounded-full border border-accent/30 shadow-md">
+                    <span className="text-base font-semibold text-accent bg-bg/90 backdrop-blur-md px-2.5 py-0.5 rounded-full border border-accent/30">
                       {item.tag}
                     </span>
                   </div>
@@ -552,7 +520,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
 
                 <div className="p-6">
                   <div className="flex items-center justify-between gap-2 mb-2">
-                    <h3 className="font-display font-bold text-lg text-white-soft group-hover:text-accent transition-colors">
+                    <h3 className="pg-h3">
                       {item.client}
                     </h3>
                     {item.liveUrl && (
@@ -567,10 +535,10 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
                       </a>
                     )}
                   </div>
-                  <p className="text-xs text-muted leading-relaxed mb-4">
+                  <p className="text-base text-muted leading-relaxed mb-4">
                     {item.desc}
                   </p>
-                  <div className="text-[11px] font-mono text-white-soft/70">
+                  <div className="text-base text-white-soft">
                     {item.stack}
                   </div>
                 </div>
@@ -582,7 +550,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
                     to={`/portfolio/${item.slug}`}
                     onMouseEnter={handleMouseEnter}
                     onMouseLeave={handleMouseLeave}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-accent hover:underline"
+                    className="inline-flex items-center gap-1.5 text-base font-semibold text-accent hover:underline"
                   >
                     <span>Read Case Study</span>
                     <ArrowRight size={13} className="group-hover:translate-x-1 transition-transform" />
@@ -595,25 +563,25 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* SECTION 11: Starter vs Business vs E-commerce Comparison Table */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           Website Packages: Starter vs Business vs E-Commerce
         </h2>
         <p className="text-muted text-base leading-relaxed mb-8 max-w-4xl">
           Compare our clear package tiers to determine the appropriate scope for your enterprise:
         </p>
 
-        <div className="overflow-x-auto rounded-2xl border border-border-soft bg-bg-secondary">
+        <div className="pg-table">
           <table className="w-full text-left border-collapse min-w-[640px]">
             <thead>
-              <tr className="border-b border-border-soft bg-bg-tertiary/70 text-xs font-bold uppercase tracking-wider text-muted">
+              <tr className="border-b border-white-soft text-base font-bold text-muted">
                 <th className="p-4 sm:p-5">Feature</th>
                 <th className="p-4 sm:p-5">Starter Site</th>
                 <th className="p-4 sm:p-5 text-accent">Business Platform</th>
                 <th className="p-4 sm:p-5">E-Commerce Store</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-border-soft/60 text-sm text-muted">
+            <tbody className="divide-y divide-border-soft/60 text-base text-muted">
               <tr>
                 <td className="p-4 sm:p-5 font-semibold text-white-soft">Starting Investment</td>
                 <td className="p-4 sm:p-5 text-white-soft">₹25,000</td>
@@ -656,8 +624,8 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* SECTION 12: How long a website takes */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           How Long Does a Website Take to Build?
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -665,17 +633,17 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
             Project timelines depend strictly on technical complexity and client feedback speed. A standard 5-to-10 page professional business website requires <strong>2 to 4 weeks</strong> on average. We break this down into predictable phases:
           </p>
           <ul className="space-y-2 pt-2">
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> Days 1–5: Discovery, sitemap planning, and wireframe sign-off.</li>
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> Days 6–15: Full UI design and responsive frontend coding.</li>
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> Days 16–22: Content placement, schema markup, and speed optimization.</li>
-            <li className="flex items-center gap-2 text-sm text-white-soft/90"><CheckCircle2 size={16} className="text-accent" /> Days 23–28: Cross-device testing, client revision round, and domain launch.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> Days 1–5: Discovery, sitemap planning, and wireframe sign-off.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> Days 6–15: Full UI design and responsive frontend coding.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> Days 16–22: Content placement, schema markup, and speed optimization.</li>
+            <li className="flex items-center gap-2 text-base text-white-soft"><CheckCircle2 size={16} className="text-accent" /> Days 23–28: Cross-device testing, client revision round, and domain launch.</li>
           </ul>
         </div>
       </section>
 
       {/* SECTION 13: Support after launch */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Ongoing Support and Maintenance After Launch
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -689,8 +657,8 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* SECTION 14: Where we work */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section pg-split">
+        <h2 className="pg-h2">
           Where We Work: National & Global Web Development
         </h2>
         <div className="space-y-4 text-muted text-base leading-relaxed max-w-4xl">
@@ -702,22 +670,22 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
               <Link
                 key={idx}
                 to={city.path}
-                className="px-3.5 py-1.5 rounded-lg bg-bg-secondary border border-border-soft hover:border-accent hover:text-accent transition-all text-xs font-medium text-white-soft/80 inline-flex items-center gap-1.5"
+                className="pg-chip"
               >
                 <MapPin size={12} className="text-accent" />
                 {city.name}
               </Link>
             ))}
           </div>
-          <p className="pt-2 text-sm">
+          <p className="pt-2 text-base">
             We also serve overseas enterprises in North America, Europe, Australia, and the UAE, using modern staging links, Figma collaborative canvases, and rapid video check-ins.
           </p>
         </div>
       </section>
 
       {/* SECTION 15: Frequently Asked Questions */}
-      <section className="mb-16">
-        <h2 className="font-display text-2xl sm:text-3xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h2 className="pg-h2">
           Frequently Asked Questions About Website Design & Development
         </h2>
         <div className="space-y-4 max-w-4xl">
@@ -753,23 +721,23 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
           ].map((faq, i) => (
             <div
               key={i}
-              className="rounded-2xl bg-bg-secondary border border-border-soft overflow-hidden transition-colors"
+              className="pg-faq"
             >
               <button
                 type="button"
                 onClick={() => toggleFaq(i)}
-                className="w-full text-left p-5 sm:p-6 flex items-center justify-between gap-4 font-semibold text-white-soft hover:text-accent transition-colors"
+                className="pg-faq-q"
               >
                 <span className="text-base sm:text-lg">{faq.q}</span>
                 {openFaq === i ? <ChevronUp size={18} className="text-accent shrink-0" /> : <ChevronDown size={18} className="text-muted shrink-0" />}
               </button>
               {openFaq === i && (
-                <div className="px-5 sm:px-6 pb-6 text-sm sm:text-base text-muted leading-relaxed border-t border-border-soft/60 pt-4">
+                <div className="pg-faq-a">
                   <p>{faq.a}</p>
                   {faq.links && (
                     <div className="mt-3 flex flex-wrap gap-4">
                       {faq.links.map((lnk, lIdx) => (
-                        <Link key={lIdx} to={lnk.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-sm">
+                        <Link key={lIdx} to={lnk.to} className="text-accent hover:underline font-semibold inline-flex items-center gap-1 text-base">
                           <span>{lnk.text}</span>
                           <ArrowRight size={13} />
                         </Link>
@@ -783,16 +751,15 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
         </div>
 
         {/* Web Design Case Studies Linkage */}
-        <div className="mt-8 p-6 rounded-2xl bg-bg-secondary border border-border-soft max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="pg-card mt-8 max-w-4xl flex flex-col sm:flex-row items-center justify-between gap-4">
           <div>
-            <div className="text-xs uppercase tracking-wider text-accent font-bold mb-1">Live Technical References</div>
-            <div className="text-sm font-semibold text-white-soft">
+            <div className="text-base font-semibold text-white-soft">
               Explore our custom builds: <Link to="/portfolio/cravio-food-delivery-platform" className="text-accent hover:underline">Quick Bite Multi-City Console</Link>, <Link to="/portfolio/reymedic" className="text-accent hover:underline">Reymedic Healthcare</Link>, and <Link to="/portfolio/rapid-care-pharma" className="text-accent hover:underline">Rapid Care Pharma</Link>.
             </div>
           </div>
           <Link
             to="/portfolio"
-            className="px-4 py-2 rounded-xl text-xs font-semibold bg-bg border border-border-soft text-white-soft hover:border-accent transition-all shrink-0"
+            className="pg-btn pg-btn-line shrink-0"
           >
             Explore Case Studies →
           </Link>
@@ -800,8 +767,8 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
       </section>
 
       {/* Cross-Service Hub Navigation */}
-      <section className="mb-16 pt-8 border-t border-border-soft">
-        <h3 className="font-display text-xl font-bold mb-6 text-white-soft">
+      <section className="pg-section">
+        <h3 className="pg-h3">
           Explore Other Core Disciplines
         </h3>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -809,21 +776,21 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
             <Link
               key={idx}
               to={srv.path}
-              className="p-5 rounded-xl bg-bg-secondary/70 border border-border-soft hover:border-accent hover:bg-bg-secondary transition-all group"
+              className="pg-card pg-card-link"
             >
-              <h4 className="font-display font-bold text-white-soft group-hover:text-accent flex items-center justify-between text-base mb-1.5 transition-colors">
+              <h4 className="pg-h3 flex items-center justify-between">
                 <span>{srv.name}</span>
                 <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </h4>
-              <p className="text-xs text-muted leading-relaxed">{srv.desc}</p>
+              <p className="text-base text-muted leading-relaxed">{srv.desc}</p>
             </Link>
           ))}
         </div>
       </section>
 
       {/* FINAL END-OF-PAGE CTA */}
-      <footer className="p-8 sm:p-12 rounded-3xl bg-bg-secondary border border-border-soft text-center max-w-4xl mx-auto">
-        <h2 className="font-display text-[length:min(1.5rem,7vw)] sm:text-4xl font-extrabold mb-4 text-white-soft">
+      <footer className="pg-cta pg-cta-end text-center">
+        <h2 className="pg-h2">
           Turn Your Website Into an Inbound Lead Generator
         </h2>
         <p className="text-muted text-base sm:text-lg mb-8 max-w-2xl mx-auto leading-relaxed">
@@ -834,7 +801,7 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
             href="https://wa.me/917684865330"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-accent text-white font-bold text-sm hover:bg-accent-hover transition-all shadow-xl shadow-accent/25"
+            className="pg-btn pg-btn-solid"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
@@ -842,14 +809,14 @@ export default function WebsiteDesignHubPage({ handleMouseEnter, handleMouseLeav
           </a>
           <a
             href="tel:+919951112341"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-bg border border-border-soft hover:border-accent text-white font-semibold text-sm transition-all"
+            className="pg-btn pg-btn-line"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
             <Phone size={18} /> Call +91 99511 12341
           </a>
         </div>
-        <p className="text-xs text-muted mt-6">
+        <p className="text-base text-muted mt-6">
           Office in Hyderabad, Telangana • Crafting Ultra-Fast Websites Across India & Worldwide
         </p>
       </footer>

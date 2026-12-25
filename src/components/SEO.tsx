@@ -10,7 +10,6 @@ export interface SEOProps {
   ogType?: 'website' | 'article' | 'service';
   schema?: Record<string, any> | Array<Record<string, any>>;
   noindex?: boolean;
-  themeColor?: string;
 }
 
 export default function SEO({
@@ -21,7 +20,6 @@ export default function SEO({
   ogType = 'website',
   schema,
   noindex = false,
-  themeColor = '#0c0c0e',
 }: SEOProps) {
   const { pathname } = useLocation();
 
@@ -63,7 +61,7 @@ export default function SEO({
       <meta name="description" content={description} />
       <link rel="canonical" href={canonicalUrl} />
       <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow"} />
-      <meta name="theme-color" content={themeColor} />
+      <meta name="theme-color" content="#f7f3e8" />
 
       {/* Open Graph / Facebook / LinkedIn / WhatsApp */}
       <meta property="og:type" content={ogType} />

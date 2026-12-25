@@ -1,29 +1,12 @@
-/* Light "paper and cobalt" theme. Set on <html> by App.tsx, for the homepage only,
-   so the shared header, menu, footer and forms pick it up without separate copies. */
-:root.theme-paper {
-  --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
-  --font-body: "Archivo", "Helvetica Neue", Arial, sans-serif;
-  --color-accent: #c9341a;
-  --color-accent-hover: #a92a14;
-  --color-bg: #f7f3e8;
-  --color-bg-secondary: #ffffff;
-  --color-bg-tertiary: #f7f3e8;
-  --color-white-soft: #141414;
-  --color-muted: #57534a;
-  --color-border-soft: rgba(20, 20, 20, 0.22);
-  scroll-behavior: smooth;
-  scroll-padding-top: 90px;
-}
-
 .site-logo { font-family: "Syne", sans-serif; }
 
 /* Filled accent buttons keep light text on the light theme. */
-.theme-paper .bg-accent { color: #ffffff; }
-.theme-paper .bg-accent .text-white-soft { color: #ffffff; }
-.theme-paper .text-red-200 { color: #8f1d0c; }
+.bg-accent { color: #ffffff; }
+.bg-accent .text-white-soft { color: #ffffff; }
+.text-red-200 { color: #8f1d0c; }
 
 /* The footer stays dark. */
-.theme-paper #main-footer {
+#main-footer {
   --color-accent: #fb5a3c;
   --color-bg-secondary: #141414;
   --color-bg-tertiary: #262521;
@@ -31,7 +14,7 @@
   --color-muted: #c9c4b6;
   --color-border-soft: rgba(247, 243, 232, 0.22);
 }
-.theme-paper #main-footer h3 { text-transform: none; letter-spacing: 0; font-size: 1.125rem; font-weight: 800; }
+#main-footer h3 { text-transform: none; letter-spacing: 0; font-size: 1.125rem; font-weight: 800; }
 .footer-wordmark {
   margin: clamp(32px, 5vw, 64px) 0 0;
   font-family: "Syne", sans-serif; font-weight: 800;
@@ -64,7 +47,7 @@
 .hp .hp-hero { padding-top: clamp(104px, 9vw, 136px); padding-bottom: clamp(40px, 5vw, 72px); }
 .hp-hero .hp-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 24px 56px; }
 .hp-hero-copy { flex: 1.25 1 480px; min-width: min(100%, 280px); }
-.hp-hero h1 { font-weight: 900; font-stretch: 118%; font-size: clamp(42px, 7.6vw, 112px); line-height: .93; letter-spacing: -0.04em; }
+
 .hp-hero-copy > p { margin-top: 28px; max-width: 520px; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.5; }
 .hp-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 .hp-rocket { flex: 1 1 380px; min-width: min(100%, 280px); max-width: 560px; margin: 0 auto; }
@@ -143,3 +126,48 @@
 .hp-faq details p { margin-bottom: 20px; max-width: 640px; font-size: 18px; line-height: 1.55; }
 
 @media (min-width: 768px) { .hp summary, .hp button { cursor: none; } }
+
+/* Inner pages built from the homepage pieces */
+.hp .hp-top { padding-top: clamp(120px, 11vw, 168px); }
+.hp h1 { font-weight: 900; font-stretch: 116%; font-size: clamp(34px, 9.2vw, 52px); line-height: .98; letter-spacing: -0.035em; text-wrap: balance; }
+@media (min-width: 800px) { .hp h1 { font-size: clamp(52px, 6.4vw, 92px); max-width: 14em; } }
+.hp .hp-hero h1 { font-size: clamp(42px, 7.6vw, 112px); font-stretch: 118%; line-height: .93; letter-spacing: -0.04em; text-wrap: wrap; }
+.hp .hp-intro { margin-top: 24px; max-width: 640px; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.5; }
+.hp-tall { min-height: 78vh; display: flex; align-items: center; }
+.hp-tall .hp-wrap { width: 100%; }
+.hp-sun { background: var(--sun); }
+.hp-lilac { background: #ddd3f2; }
+.hp-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.pg-chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.hp-cards-top { margin-top: 28px; }
+.hp-card-tone { background: var(--tone); color: var(--on-tone); }
+.hp .hp-card h2 { font-weight: 800; font-stretch: 110%; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.02; letter-spacing: -0.02em; }
+.hp-service-name { flex: 1.2 1 340px; min-width: 0; }
+.hp .hp-service-name h2 { font-stretch: 112%; font-size: clamp(28px, 4.2vw, 58px); line-height: 1.04; }
+.hp-service-name a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; }
+.hp-service-info { flex: 1 1 320px; }
+.hp-service .hp-service-info p { font-size: 20px; }
+.hp-services .hp-ticks { border: 0; margin-top: 14px; columns: 2 180px; column-gap: 28px; font-size: 17px; line-height: 1.5; }
+.hp-ticks li { padding: 3px 0; break-inside: avoid; }
+.hp-contact .hp-wrap { align-items: flex-start; }
+.hp-contacts { margin-top: 36px !important; border-bottom: 1.5px solid var(--ink); max-width: 560px; }
+.hp-contacts li { display: flex; flex-wrap: wrap; gap: 2px 24px; align-items: baseline; border-top: 1.5px solid var(--ink); padding: 14px 0; }
+.hp-contacts span { flex: 0 0 110px; font-size: 17px; }
+.hp-contacts a { font-weight: 800; font-size: clamp(19px, 1.7vw, 23px); overflow-wrap: anywhere; }
+.hp-contacts a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.hp-form :is(select, textarea) { width: 100%; min-height: 54px; border: 1.5px solid #141414; border-radius: 10px; background: #fff; color: #141414; padding: 12px 16px; font-size: 17px; }
+
+/* The contact form that opens over a page */
+.lead-modal {
+  --ink: #141414; --paper: #f7f3e8; --blue: #2b4be0;
+  position: relative; z-index: 20; display: flex; flex-wrap: wrap; width: 100%; max-width: 860px; max-height: 92vh; overflow-y: auto;
+  background: #fff; color: #141414; border-radius: 20px;
+}
+.lead-modal-close { position: absolute; top: 10px; right: 10px; z-index: 2; display: grid; place-items: center; width: 44px; height: 44px; }
+.lead-modal-side { flex: 1 1 260px; background: #fb5a3c; padding: clamp(22px, 4vw, 40px); }
+.lead-modal-side h2 { max-width: 9em; font-weight: 800; font-stretch: 112%; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.02; letter-spacing: -0.02em; }
+.lead-modal-side ul { margin-top: 20px; font-size: 17px; font-weight: 600; }
+.lead-modal-side a { display: inline-block; padding: 6px 0; text-decoration: underline; text-underline-offset: 3px; }
+.lead-modal .hp-form { flex: 1.5 1 320px; padding: clamp(22px, 4vw, 40px); gap: 14px; }
+@media (max-width: 700px) { .lead-modal-side ul { display: none; } }
+@media (min-width: 900px) { .hp-cards-top > .hp-card:first-child:nth-last-child(odd) { flex-basis: 100%; } }

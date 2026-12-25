@@ -1,26 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  CheckCircle2, 
-  ArrowRight, 
-  Phone, 
-  MessageCircle, 
-  ChevronDown, 
-  ChevronUp, 
-  Smartphone, 
-  Instagram, 
-  Linkedin, 
-  Facebook, 
-  TrendingUp, 
-  Users, 
-  Video, 
-  BarChart, 
-  HelpCircle,
-  Clock,
-  Layers,
-  Sparkles,
-  Building2
-} from 'lucide-react';
+import { CheckCircle2, ArrowRight, Phone, MessageCircle, ChevronDown, ChevronUp, Instagram, Linkedin, Facebook, Video } from 'lucide-react';
 import SEO from '../components/SEO.tsx';
 
 interface PageProps {
@@ -127,7 +107,7 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
   ];
 
   return (
-    <div className="min-h-screen bg-bg text-white-soft pt-24 pb-20">
+    <div className="pg pg-lilac">
       <SEO 
         title="Social Media Marketing Services in Hyderabad | Digistellar"
         description="Social media marketing in Hyderabad — content, community management and paid social on Instagram, Facebook and LinkedIn. Turn followers into customers."
@@ -136,7 +116,7 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
       />
 
       {/* Breadcrumb Navigation */}
-      <nav aria-label="Breadcrumb" className="px-[5vw] max-w-7xl mx-auto py-4 text-xs text-muted flex items-center gap-2">
+      <nav aria-label="Breadcrumb" className="pg-crumb">
         <Link to="/" className="hover:text-white-soft transition-colors">Home</Link>
         <span>/</span>
         <Link to="/services" className="hover:text-white-soft transition-colors">Services</Link>
@@ -145,23 +125,20 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
       </nav>
 
       {/* Hero Header */}
-      <header className="px-[5vw] max-w-6xl mx-auto pt-10 pb-16 text-center md:text-left">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-semibold uppercase tracking-widest mb-6">
-          <Smartphone size={14} /> Social Media Marketing
-        </div>
-        <h1 className="font-display text-[clamp(min(2.5rem,8.2vw),5.5vw,4.2rem)] font-extrabold tracking-tight leading-[1.08] mb-6">
+      <header className="pg-hero">
+        <h1 className="pg-title">
           Social Media Marketing Services in Hyderabad
         </h1>
         <p className="text-muted text-lg md:text-xl leading-[1.7] max-w-3xl mb-8">
           Transform your social channels into commercial acquisition engines. We combine bespoke graphic design, short-form Reels production, executive LinkedIn positioning, and paid social funnels to turn social followers into paying clients.
         </p>
 
-        <div className="flex flex-wrap items-center gap-4 justify-center md:justify-start">
+        <div className="flex flex-wrap items-center gap-4">
           <a
             href="https://wa.me/917684865330"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-accent text-white-soft font-semibold text-sm hover:bg-[#e33420] transition-all shadow-[0_0_24px_rgba(249,69,45,0.3)]"
+            className="pg-btn pg-btn-solid"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
@@ -169,7 +146,7 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
           </a>
           <a
             href="tel:+919951112341"
-            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-bg-secondary border border-border-soft text-white-soft font-medium text-sm hover:border-accent transition-colors"
+            className="pg-btn pg-btn-line"
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
@@ -179,11 +156,11 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
       </header>
 
       {/* Main Narrative Content */}
-      <main className="px-[5vw] max-w-5xl mx-auto space-y-20 text-[1.02rem] leading-[1.8] text-white-soft/90">
+      <main className="pg-body">
 
         {/* Section 1 */}
-        <section className="bg-bg-secondary/40 border border-border-soft p-8 md:p-12 rounded-3xl">
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Beyond Posting: What Commercial Social Media Actually Requires
           </h2>
           <p className="mb-4">
@@ -198,32 +175,32 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 2 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section">
+          <h2 className="pg-h2">
             Platforms We Specialize In
           </h2>
           <p className="mb-6">
             Instead of spreading your brand thin across every newly launched network, we dominate the specific platforms that generate commercial returns for Hyderabad enterprises:
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
+            <div className="pg-card">
               <Instagram className="text-accent mb-4" size={28} />
-              <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Instagram Marketing</h3>
-              <p className="text-muted text-sm leading-relaxed">
+              <h3 className="pg-h3">Instagram Marketing</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Visual brand elevation, lifestyle positioning, carousels, and algorithmic short-form Reels capturing consumer attention and local cultural trends across Hyderabad.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
+            <div className="pg-card">
               <Linkedin className="text-accent mb-4" size={28} />
-              <h3 className="font-display text-xl font-bold mb-2 text-white-soft">LinkedIn for B2B</h3>
-              <p className="text-muted text-sm leading-relaxed">
+              <h3 className="pg-h3">LinkedIn for B2B</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Executive personal branding, corporate thought leadership, B2B whitepapers, and targeted client prospecting across IT, manufacturing, and real estate sectors.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
+            <div className="pg-card">
               <Facebook className="text-accent mb-4" size={28} />
-              <h3 className="font-display text-xl font-bold mb-2 text-white-soft">Facebook & Meta Ads</h3>
-              <p className="text-muted text-sm leading-relaxed">
+              <h3 className="pg-h3">Facebook & Meta Ads</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Hyper-targeted demographic reach, community groups, event promotions, and sophisticated Meta conversion campaigns across family and mature consumer segments.
               </p>
             </div>
@@ -231,8 +208,8 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 3 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Instagram Marketing & Reels Production
           </h2>
           <p className="mb-4">
@@ -249,8 +226,8 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 4 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             LinkedIn for B2B Hyderabad Companies
           </h2>
           <p className="mb-4">
@@ -262,24 +239,24 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Mid-Page CTA */}
-        <div className="bg-gradient-to-r from-bg-secondary via-bg-tertiary to-bg-secondary border border-border-soft p-8 md:p-10 rounded-3xl text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="pg-cta pg-cta-ink pg-cta-row text-center md:text-left flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <p className="text-accent text-xs font-bold uppercase tracking-wider mb-2">Build a Social Media Strategy That Works</p>
-            <h3 className="font-display text-2xl md:text-3xl font-bold text-white-soft">Want authentic engagement instead of empty likes?</h3>
-            <p className="text-muted text-sm mt-1 max-w-xl">Let us conduct a free audit of your social channels and show you where you are leaking audience attention.</p>
+            <p className="text-accent text-base font-bold mb-2">Build a Social Media Strategy That Works</p>
+            <h3 className="pg-h3">Want authentic engagement instead of empty likes?</h3>
+            <p className="text-muted text-base mt-1 max-w-xl">Let us conduct a free audit of your social channels and show you where you are leaking audience attention.</p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3 shrink-0">
             <a
               href="https://wa.me/917684865330"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-accent text-white-soft font-semibold text-sm hover:bg-[#e33420] transition-all"
+              className="pg-btn pg-btn-solid"
             >
               <MessageCircle size={16} /> WhatsApp Us
             </a>
             <a
               href="tel:+919951112341"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-bg border border-border-soft text-white-soft font-medium text-sm hover:border-accent transition-colors"
+              className="pg-btn pg-btn-line"
             >
               <Phone size={16} /> +91 99511 12341
             </a>
@@ -287,8 +264,8 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         </div>
 
         {/* Section 5 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Facebook & Meta Advertising Campaigns
           </h2>
           <p className="mb-4">
@@ -300,23 +277,23 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 6 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Content Creation & Creative Production
           </h2>
           <p className="mb-4">
             High-converting social media cannot be created from generic Canva templates used by thousands of other businesses. Our internal design and editorial studio produces custom, on-brand creative collateral:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-4">
-            <div className="p-5 rounded-xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-bold text-white-soft text-base mb-1">Custom Graphic Typography</h3>
-              <p className="text-muted text-xs leading-relaxed">
+            <div className="pg-card">
+              <h3 className="pg-h3">Custom Graphic Typography</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Brand-aligned typographic posters, data charts, client testimonials, and product feature highlights with bespoke color palettes.
               </p>
             </div>
-            <div className="p-5 rounded-xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-bold text-white-soft text-base mb-1">Short-Form Motion & Video</h3>
-              <p className="text-muted text-xs leading-relaxed">
+            <div className="pg-card">
+              <h3 className="pg-h3">Short-Form Motion & Video</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Video clip formatting, kinetic subtitles, background scoring, and pacing calibrated to hook viewers in the first 1.5 seconds.
               </p>
             </div>
@@ -324,8 +301,8 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 7 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Community Management & Inbound Enquiry Routing
           </h2>
           <p className="mb-4">
@@ -337,14 +314,14 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 8 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Monthly Deliverables & Operational Workflow
           </h2>
           <p className="mb-4">
             We work through a structured, predictable monthly cadence so you are never left guessing what is being published:
           </p>
-          <div className="space-y-3 pl-2 mb-4 text-sm">
+          <div className="space-y-3 pl-2 mb-4 text-base">
             <div className="flex items-start gap-3">
               <CheckCircle2 size={18} className="text-accent shrink-0 mt-1" />
               <div><strong className="text-white-soft">Last Week of Month N-1:</strong> Monthly content calendar submitted for your review, including visual mockups, copy, and hashtag strategy.</div>
@@ -365,35 +342,35 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 9 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             Hyderabad Industry Fit: Real Estate, Healthcare, Education, and Tech
           </h2>
           <p className="mb-4">
             We have tailored playbooks for Hyderabad’s most prominent commercial verticals:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
-            <div className="p-5 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-bold text-white-soft mb-1 text-base">Real Estate & Architecture</h3>
-              <p className="text-muted text-xs leading-relaxed">
+            <div className="pg-card">
+              <h3 className="pg-h3">Real Estate & Architecture</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Virtual property tours, walkthrough Reels, site progress updates, and gated floor-plan downloads for premium developments across Tellapur, Mokila, and Gachibowli.
               </p>
             </div>
-            <div className="p-5 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-bold text-white-soft mb-1 text-base">Healthcare & Specialist Clinics</h3>
-              <p className="text-muted text-xs leading-relaxed">
+            <div className="pg-card">
+              <h3 className="pg-h3">Healthcare & Specialist Clinics</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Doctor credentialing, patient education videos, myth-busting carousels, and discreet treatment explanations for clinics in Banjara Hills and Secunderabad.
               </p>
             </div>
-            <div className="p-5 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-bold text-white-soft mb-1 text-base">Education & Overseas Consultancies</h3>
-              <p className="text-muted text-xs leading-relaxed">
+            <div className="pg-card">
+              <h3 className="pg-h3">Education & Overseas Consultancies</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Visa success stories, university intake deadlines, student testimonial videos, and direct webinar sign-up funnels for institutions in Ameerpet and Dilsukhnagar.
               </p>
             </div>
-            <div className="p-5 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-bold text-white-soft mb-1 text-base">B2B SaaS & Technology Services</h3>
-              <p className="text-muted text-xs leading-relaxed">
+            <div className="pg-card">
+              <h3 className="pg-h3">B2B SaaS & Technology Services</h3>
+              <p className="text-muted text-base leading-relaxed">
                 Feature teardowns, founder podcasts, technical architecture diagrams, and LinkedIn thought leadership targeting enterprise procurement officers in Hitech City.
               </p>
             </div>
@@ -401,42 +378,42 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 10 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section">
+          <h2 className="pg-h2">
             Social Media Marketing Packages & Pricing in Hyderabad
           </h2>
           <p className="mb-6">
             Our social media retainers reflect actual production volume and strategic depth:
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-4">
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-display text-lg font-bold text-white-soft mb-2">Essential Presence</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹18,000 – ₹25,000 <span className="text-xs text-muted font-normal">/ month</span></p>
-              <p className="text-xs text-muted mb-4">For local service businesses, clinics, and professionals seeking a consistent, polished social presence.</p>
-              <ul className="text-xs space-y-2 text-white-soft/80">
+            <div className="pg-card">
+              <h3 className="pg-h3">Essential Presence</h3>
+              <p className="text-2xl font-bold text-accent mb-3">₹18,000 – ₹25,000 <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-base text-muted mb-4">For local service businesses, clinics, and professionals seeking a consistent, polished social presence.</p>
+              <ul className="text-base space-y-2 text-white-soft">
                 <li>• 12 custom designed posts / month</li>
                 <li>• 2 edited short-form Reels</li>
                 <li>• Platforms: Instagram & Facebook</li>
                 <li>• Monthly performance review</li>
               </ul>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-accent/40 relative">
-              <span className="absolute -top-3 right-6 bg-accent text-white-soft text-[0.65rem] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Most Popular</span>
-              <h3 className="font-display text-lg font-bold text-white-soft mb-2">Growth & Conversion</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹30,000 – ₹45,000 <span className="text-xs text-muted font-normal">/ month</span></p>
-              <p className="text-xs text-muted mb-4">For ambitious brands, real estate firms, and growing consultancies actively acquiring clients on social.</p>
-              <ul className="text-xs space-y-2 text-white-soft/80">
+            <div className="pg-card pg-card-pick relative">
+              <span className="pg-flag">Most Popular</span>
+              <h3 className="pg-h3">Growth & Conversion</h3>
+              <p className="text-2xl font-bold text-accent mb-3">₹30,000 – ₹45,000 <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-base text-muted mb-4">For ambitious brands, real estate firms, and growing consultancies actively acquiring clients on social.</p>
+              <ul className="text-base space-y-2 text-white-soft">
                 <li>• 16–20 posts (including 6 edited Reels)</li>
                 <li>• Instagram, Facebook & LinkedIn</li>
                 <li>• Active community & DM management</li>
                 <li>• Meta ad campaign structuring</li>
               </ul>
             </div>
-            <div className="p-6 rounded-2xl bg-bg-secondary border border-border-soft">
-              <h3 className="font-display text-lg font-bold text-white-soft mb-2">Authority Domination</h3>
-              <p className="text-2xl font-bold text-accent mb-3">₹50,000 – ₹80,000+ <span className="text-xs text-muted font-normal">/ month</span></p>
-              <p className="text-xs text-muted mb-4">For regional enterprises, multi-chain practices, and high-growth startups dominating category share.</p>
-              <ul className="text-xs space-y-2 text-white-soft/80">
+            <div className="pg-card">
+              <h3 className="pg-h3">Authority Domination</h3>
+              <p className="text-2xl font-bold text-accent mb-3">₹50,000 – ₹80,000+ <span className="text-base text-muted font-normal">/ month</span></p>
+              <p className="text-base text-muted mb-4">For regional enterprises, multi-chain practices, and high-growth startups dominating category share.</p>
+              <ul className="text-base space-y-2 text-white-soft">
                 <li>• Daily multi-format publishing & Reels</li>
                 <li>• Full executive LinkedIn personal branding</li>
                 <li>• Multi-variant paid social funnel design</li>
@@ -447,14 +424,14 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 11 */}
-        <section>
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section pg-split">
+          <h2 className="pg-h2">
             How We Measure Performance Beyond Vanity Metrics
           </h2>
           <p className="mb-4">
             Follower counts and arbitrary likes do not pay your payroll. While audience growth is healthy, we prioritize commercial indicators:
           </p>
-          <ul className="list-disc pl-6 space-y-2 text-muted text-sm">
+          <ul className="list-disc pl-6 space-y-2 text-muted text-base">
             <li><strong className="text-white-soft">Engagement Quality:</strong> Saves and shares—metrics indicating high value and intent to revisit.</li>
             <li><strong className="text-white-soft">Click-Through Velocity:</strong> Profile visits, website taps, and links clicked to view product portfolios.</li>
             <li><strong className="text-white-soft">Inbound Conversations:</strong> Qualified direct messages, WhatsApp clicks, and phone calls initiated from social content.</li>
@@ -462,19 +439,19 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Section 12: FAQs */}
-        <section id="faqs" className="pt-4">
-          <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight mb-8 text-white-soft">
+        <section id="faqs" className="pg-section">
+          <h2 className="pg-h2">
             Frequently Asked Questions
           </h2>
           <div className="space-y-4">
             {faqs.map((faq, index) => (
               <div 
                 key={index} 
-                className="border border-border-soft rounded-2xl bg-bg-secondary overflow-hidden transition-colors"
+                className="pg-faq"
               >
                 <button
                   onClick={() => toggleFaq(index)}
-                  className="w-full text-left p-6 flex items-center justify-between gap-4 font-display font-semibold text-lg text-white-soft hover:text-accent transition-colors"
+                  className="pg-faq-q"
                 >
                   <span>{faq.q}</span>
                   {openFaq === index ? (
@@ -484,7 +461,7 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
                   )}
                 </button>
                 {openFaq === index && (
-                  <div className="px-6 pb-6 text-muted text-sm leading-relaxed border-t border-border-soft/50 pt-4">
+                  <div className="pg-faq-a">
                     {faq.a}
                   </div>
                 )}
@@ -494,8 +471,8 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
         </section>
 
         {/* Internal Cross-Linking */}
-        <section className="pt-8 border-t border-border-soft">
-          <h2 className="font-display text-xl md:text-2xl font-bold tracking-tight mb-6 text-white-soft">
+        <section className="pg-section">
+          <h2 className="pg-h2">
             Explore Complementary Digital Solutions
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -503,17 +480,17 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
               <Link
                 key={idx}
                 to={service.path}
-                className="p-5 rounded-xl bg-bg-secondary border border-border-soft hover:border-accent/40 transition-all group flex flex-col justify-between"
+                className="pg-card pg-card-link flex flex-col justify-between"
                 onMouseEnter={handleMouseEnter}
                 onMouseLeave={handleMouseLeave}
               >
                 <div>
-                  <h3 className="font-display font-bold text-white-soft text-base mb-2 group-hover:text-accent transition-colors">
+                  <h3 className="pg-h3">
                     {service.title}
                   </h3>
-                  <p className="text-muted text-xs leading-relaxed mb-4">{service.desc}</p>
+                  <p className="text-muted text-base leading-relaxed mb-4">{service.desc}</p>
                 </div>
-                <span className="text-accent text-xs font-semibold inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                <span className="text-accent text-base font-semibold inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
                   Learn more <ArrowRight size={14} />
                 </span>
               </Link>
@@ -523,10 +500,9 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
       </main>
 
       {/* Final Bottom CTA */}
-      <section className="px-[5vw] max-w-5xl mx-auto mt-20">
-        <div className="bg-bg-secondary border border-border-soft p-10 md:p-14 rounded-[2.5rem] text-center relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
-          <h2 className="font-display text-[length:min(1.875rem,5.6vw)] md:text-4xl font-extrabold text-white-soft mb-4">
+      <section className="pg-end">
+        <div className="pg-cta pg-cta-end text-center">
+          <h2 className="pg-h2">
             Elevate Your Social Presence in Hyderabad
           </h2>
           <p className="text-muted text-base max-w-2xl mx-auto mb-8 leading-relaxed">
@@ -537,7 +513,7 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
               href="https://wa.me/917684865330"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-accent text-white-soft font-semibold text-sm hover:bg-[#e33420] transition-all shadow-[0_0_30px_rgba(249,69,45,0.3)]"
+              className="pg-btn pg-btn-solid"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -545,7 +521,7 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
             </a>
             <a
               href="tel:+919951112341"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-bg-tertiary border border-border-soft text-white-soft font-medium text-sm hover:border-accent transition-colors"
+              className="pg-btn pg-btn-line"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
@@ -553,7 +529,7 @@ export default function SocialMediaHyderabadPage({ handleMouseEnter, handleMouse
             </a>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-transparent border border-border-soft text-muted hover:text-white-soft hover:border-white-soft/40 transition-colors text-sm"
+              className="pg-btn pg-btn-line"
               onMouseEnter={handleMouseEnter}
               onMouseLeave={handleMouseLeave}
             >
